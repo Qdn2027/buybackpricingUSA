@@ -188,29 +188,25 @@ section.band{background:var(--paper-2)}
 @keyframes fade{from{opacity:.3;transform:translateY(4px)}}
 @media (max-width:979px){.panel{position:static}}
 
-/* path timeline */
-.tl{border-top:1px solid var(--line)}
-.tl-head,.tl-row{display:grid;grid-template-columns:1fr;gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
-@media (min-width:820px){.tl-head,.tl-row{grid-template-columns:300px 1fr}}
-.tl-head{padding-block:10px;color:var(--ink-2)}
-.tl-head .lbl{display:none}
-@media (min-width:820px){.tl-head .lbl{display:block}}
-.tl-who{display:grid;grid-template-columns:1fr auto;gap:2px 12px}
-.tl-who b{font-weight:500;font-size:16px}
-.tl-who span.role{grid-column:1/-1;color:var(--ink-2);font-size:14px}
-.tl-who .yrs{color:var(--ink-2);font:400 12px/1.9 var(--mono)}
-.track{position:relative;height:28px}
-.track::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--line)}
-.track .tick{position:absolute;top:4px;bottom:4px;border-left:1px solid var(--line)}
-.track .mark{position:absolute;top:0;bottom:0;border-left:1px dashed color-mix(in srgb,var(--accent) 60%,transparent)}
-.bar{position:absolute;top:50%;height:10px;transform:translateY(-50%);border-radius:2px;background:color-mix(in srgb,var(--accent) 35%,transparent)}
-.bar.past{background:color-mix(in srgb,var(--ink-2) 35%,transparent)}
-.bar.now{background:var(--accent)}
-.bar.now::after{content:"";position:absolute;right:-6px;top:50%;width:10px;height:10px;transform:translateY(-50%);border-radius:50%;background:var(--paper);border:2px solid var(--accent)}
-.axis{position:relative;height:30px}
-.axis span{position:absolute;bottom:2px;transform:translateX(-50%);font:400 12px var(--mono);color:var(--ink-2)}
-.axis span:last-child{transform:translateX(-100%);color:var(--accent)}
-.axis .web3{bottom:auto;top:-6px;transform:none;color:var(--accent);white-space:nowrap;padding-left:6px;border-left:1px dashed var(--accent)}
+/* highlights */
+.hls{display:grid}
+.hl-item{display:grid;gap:24px;padding-block:36px;border-top:1px solid var(--line)}
+.hl-item:first-child{border-top:0}
+@media (min-width:920px){.hl-item{grid-template-columns:340px 1fr;gap:48px}}
+.hl-copy{display:grid;gap:8px;align-content:start;min-width:0}
+.hl-copy h3{font-size:clamp(26px,3vw,34px);margin-top:4px}
+.hl-role{font-weight:500}
+.hl-d{color:var(--ink-2);margin-top:6px}
+.hl-copy ul{margin:4px 0 6px;padding-left:18px;color:var(--ink-2);font-size:15px;display:grid;gap:4px}
+.hl-copy a{justify-self:start}
+.mosaic{display:grid;gap:8px;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:clamp(110px,13vw,170px);min-width:0}
+.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:4px;background:var(--paper-2)}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.mosaic figure:hover img{transform:scale(1.04)}
+.mosaic figure:first-child{grid-row:span 2}
+.mosaic.n3{grid-template-columns:1.4fr 1fr}
+.mosaic figcaption{position:absolute;left:8px;bottom:8px;padding:4px 7px;border-radius:3px;background:color-mix(in srgb,var(--paper) 88%,transparent);color:var(--ink)}
+@media (max-width:600px){.mosaic,.mosaic.n3{grid-template-columns:1fr 1fr;grid-auto-rows:120px}.mosaic figure:first-child{grid-column:span 2;grid-row:span 2}.mosaic.n5 figure:last-child{grid-column:span 2}}
 .edu{display:grid;gap:12px 32px;margin-top:28px;padding:22px 24px;background:var(--card);border:1px solid var(--line);border-left:2px solid var(--ink);border-radius:4px}
 @media (min-width:820px){.edu{grid-template-columns:160px 1fr 1fr}}
 .edu b{font-weight:500;font-size:18px;display:block}
@@ -306,7 +302,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </a>
     <nav aria-label="Main"><ul>
       <li><a href="#work">Work</a></li>
-      <li><a href="#path">Path</a></li>
+      <li><a href="#highlights">Highlights</a></li>
       <li><a href="#coaching">Coaching</a></li>
       <li><a href="#capabilities">Capabilities</a></li>
       <li><a href="#record">Record</a></li>
@@ -426,12 +422,59 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </div>
   </section>
 
-  <section id="path" class="band">
+  <section id="highlights" class="band">
     <div class="wrap">
-      <p class="kicker mono"><b>03</b><span class="dim">/ Path</span></p>
-      <h2 class="h2" style="margin-bottom:36px">15 years, <span class="dim">from a tax franchise in Texas to onchain payment rails.</span></h2>
-      <div class="tl" id="tl">
-        <div class="tl-head"><span class="lbl mono">Company · role</span><div class="axis" id="axis"></div></div>
+      <p class="kicker mono"><b>03</b><span class="dim">/ Highlights</span></p>
+      <h2 class="h2" style="margin-bottom:12px">Where the work happened. <span class="dim">Companies, cities and the rooms in between.</span></h2>
+      <div class="hls">
+        <article class="hl-item">
+          <div class="hl-copy">
+            <p class="mono"><span class="acc">01</span> <span class="dim">· Data × Web3</span></p>
+            <h3>canow Co., Ltd.</h3>
+            <p class="hl-role">Chief Marketing Officer</p>
+            <p class="mono dim">Tokyo, Japan · 2023–2025</p>
+            <p class="hl-d">I built the partnerships and go-to-market strategy around canow’s token generation event: a platform that lets people earn from the personal data they own.</p>
+            <ul><li>Partnerships and GTM around the TGE</li><li>Self-sovereign identity (SSID/DID) model</li></ul>
+            <a class="ul mono" href="https://www.canow-jp.com/en" target="_blank" rel="noopener">canow-jp.com ↗</a>
+          </div>
+          <div class="mosaic n5"><figure><img src="images/field/tokyo.jpg" alt="Night street crossing in Tokyo" width="640" height="480" loading="lazy"><figcaption class="mono">Tokyo</figcaption></figure><figure><img src="images/field/japan-akihabara.jpg" alt="Neon signs in Akihabara at night" width="480" height="640" loading="lazy"></figure><figure><img src="images/field/team-dinner.jpg" alt="Team dinner in Japan" width="640" height="480" loading="lazy"></figure><figure><img src="images/field/japan-yakitori.jpg" alt="Yakitori skewers on a wooden board" width="480" height="640" loading="lazy"></figure><figure><img src="images/field/japan-station.jpg" alt="Walking through a Tokyo station" width="640" height="360" loading="lazy"></figure></div>
+        </article>
+        <article class="hl-item">
+          <div class="hl-copy">
+            <p class="mono"><span class="acc">02</span> <span class="dim">· PR × Web3</span></p>
+            <h3>PolyGrowth</h3>
+            <p class="hl-role">Head of Business Strategy</p>
+            <p class="mono dim">Conferences worldwide · 2021–now</p>
+            <p class="hl-d">PolyGrowth helps blockchain founders build reputation and attract investment. Much of that work happens on conference floors: on stage, in fireside chats, and in the hallway conversations that turn into placements and partnerships.</p>
+            <ul><li>Placements in Forbes, Inc., Entrepreneur, Cointelegraph and CoinDesk</li><li>Speaker at WAIB Summit Monaco</li></ul>
+            
+          </div>
+          <div class="mosaic n5"><figure><img src="images/waib-summit-monaco.jpg" alt="Speaking on stage at WAIB Summit Monaco" width="1000" height="1500" loading="lazy"><figcaption class="mono">WAIB Summit · Monaco</figcaption></figure><figure><img src="images/field/summit-london.jpg" alt="At a summit in London" width="640" height="480" loading="lazy"><figcaption class="mono">London</figcaption></figure><figure><img src="images/field/fireside.jpg" alt="Fireside conversation on stage" width="640" height="480" loading="lazy"><figcaption class="mono">Fireside</figcaption></figure><figure><img src="images/field/conference.jpg" alt="Conference selfie with attendees" width="640" height="480" loading="lazy"></figure><figure><img src="images/field/conference-2.jpg" alt="With a colleague at a conference" width="480" height="640" loading="lazy"></figure></div>
+        </article>
+        <article class="hl-item">
+          <div class="hl-copy">
+            <p class="mono"><span class="acc">03</span> <span class="dim">· Network</span></p>
+            <h3>Monaco</h3>
+            <p class="hl-role">Car shows &amp; summits</p>
+            <p class="mono dim">Monte Carlo</p>
+            <p class="hl-d">Monaco’s car shows and summits put founders, investors and collectors in the same room. It’s where a lot of my relationships start.</p>
+            <ul><li>Car shows and private events</li><li>WAIB Summit at One Monte-Carlo</li></ul>
+            
+          </div>
+          <div class="mosaic n3"><figure><img src="images/field/expo.jpg" alt="Standing beside a classic car at a Monaco car show" width="640" height="480" loading="lazy"><figcaption class="mono">Car show</figcaption></figure><figure><img src="images/field/monochrome.jpg" alt="In a light suit among supercars in Monaco, black and white" width="427" height="640" loading="lazy"></figure><figure><img src="images/field/harbor.jpg" alt="Walking along the harbor with yachts" width="480" height="640" loading="lazy"></figure></div>
+        </article>
+        <article class="hl-item">
+          <div class="hl-copy">
+            <p class="mono"><span class="acc">04</span> <span class="dim">· Blockchain brands</span></p>
+            <h3>BlockGroup</h3>
+            <p class="hl-role">Chief Operations Officer</p>
+            <p class="mono dim">Germany · 2019–2020</p>
+            <p class="hl-d">At BlockGroup we built blockchain brands. I ran operations for the studio, with time on the ground in Germany.</p>
+            <ul><li>Operations for a blockchain brand studio</li><li>Brand building for blockchain projects</li></ul>
+            
+          </div>
+          <div class="mosaic n3"><figure><img src="images/field/blockgroup.jpg" alt="BlockGroup sign at a coworking space" width="480" height="640" loading="lazy"><figcaption class="mono">BlockGroup</figcaption></figure><figure><img src="images/field/germany-beer-hall.jpg" alt="Raising a beer with a colleague in a German beer hall" width="640" height="480" loading="lazy"><figcaption class="mono">Germany</figcaption></figure><figure><img src="images/field/germany-hall.jpg" alt="A packed beer hall, black and white" width="640" height="480" loading="lazy"></figure></div>
+        </article>
       </div>
       <div class="edu">
         <span class="mono acc">Education</span>
@@ -520,26 +563,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       </div>
       <div class="field">
         <figure><img src="images/field/whiteboard.jpg" alt="Mapping a plan on a whiteboard in a meeting room" width="640" height="550" loading="lazy"><figcaption class="mono">Strategy session</figcaption></figure>
-        <figure><img src="images/field/tokyo.jpg" alt="Night street crossing in Tokyo" width="640" height="480" loading="lazy"><figcaption class="mono">Tokyo</figcaption></figure>
-        <figure><img src="images/field/fireside.jpg" alt="Fireside conversation on stage" width="640" height="480" loading="lazy"><figcaption class="mono">Fireside</figcaption></figure>
         <figure><img src="images/field/blue-suit.jpg" alt="Johnathan King in a navy suit" width="480" height="640" loading="lazy"></figure>
-        <figure><img src="images/field/summit-london.jpg" alt="Two people in front of a summit sign in London" width="640" height="480" loading="lazy"><figcaption class="mono">London</figcaption></figure>
-        <figure><img src="images/field/conference.jpg" alt="Selfie with conference attendees" width="640" height="480" loading="lazy"></figure>
         <figure><img src="images/field/rome.jpg" alt="Selfie in front of the Colosseum" width="481" height="640" loading="lazy"><figcaption class="mono">Rome</figcaption></figure>
         <figure><img src="images/field/strategy-session.jpg" alt="Two people discussing at a whiteboard" width="640" height="480" loading="lazy"></figure>
-        <figure><img src="images/field/blockgroup.jpg" alt="BlockGroup sign at a coworking space" width="480" height="640" loading="lazy"><figcaption class="mono">BlockGroup</figcaption></figure>
         <figure><img src="images/field/beijing.jpg" alt="Tiananmen gate lit up at night" width="640" height="480" loading="lazy"><figcaption class="mono">Beijing</figcaption></figure>
-        <figure><img src="images/field/monochrome.jpg" alt="Johnathan King in a light suit, black and white" width="427" height="640" loading="lazy"></figure>
-        <figure><img src="images/field/team-dinner.jpg" alt="Team dinner around a table" width="640" height="480" loading="lazy"></figure>
         <figure><img src="images/field/florence.jpg" alt="Portrait by the river in Florence" width="640" height="480" loading="lazy"><figcaption class="mono">Florence</figcaption></figure>
         <figure><img src="images/field/meeting.jpg" alt="Smiling with a business contact" width="640" height="480" loading="lazy"></figure>
         <figure><img src="images/field/brussels.jpg" alt="The Atomium in Brussels" width="480" height="640" loading="lazy"><figcaption class="mono">Brussels</figcaption></figure>
-        <figure><img src="images/field/expo.jpg" alt="Standing beside a classic car at an exhibition" width="640" height="480" loading="lazy"></figure>
         <figure><img src="images/field/plaza.jpg" alt="Johnathan King in a light suit on a palm-lined plaza" width="480" height="640" loading="lazy"></figure>
         <figure><img src="images/field/london.jpg" alt="Horse Guards riders in London" width="640" height="360" loading="lazy"><figcaption class="mono">London</figcaption></figure>
         <figure><img src="images/field/vatican.jpg" alt="Spiral staircase seen from above" width="640" height="480" loading="lazy"><figcaption class="mono">Vatican City</figcaption></figure>
-        <figure><img src="images/field/conference-2.jpg" alt="Selfie with a colleague outside a tower" width="480" height="640" loading="lazy"></figure>
-        <figure><img src="images/field/harbor.jpg" alt="Walking along a harbor with yachts" width="480" height="640" loading="lazy"></figure>
       </div>
     </div>
   </section>
@@ -668,34 +701,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     if(innerWidth<980) $(".panel").scrollIntoView({behavior:"smooth",block:"nearest"});
   }
   btns.forEach(function(b){b.addEventListener("click",function(){show(+b.dataset.i)})});
-
-  // career timeline, drawn to one scale
-  var START=2011, END=2026.95, WEB3=2019;
-  var P=[
-    {n:"Quality Device Network",r:"Founder & CEO",a:2023.17,b:null},
-    {n:"PolyGrowth",r:"Head of Business Strategy",a:2021.42,b:null},
-    {n:"canow Co., Ltd.",r:"Chief Marketing Officer",a:2023.58,b:2025.0},
-    {n:"Yoki Finance",r:"Advisor",a:2023.5,b:2024.8},
-    {n:"Urbie Inc.",r:"Lead investor & advisor",a:2021.75,b:2025.5},
-    {n:"Mad Metaverse",r:"Head of Investor Relations",a:2022.42,b:2023.5},
-    {n:"Highwire Ventures",r:"Partner",a:2020.67,b:2024.4},
-    {n:"BlockGroup",r:"Chief Operations Officer",a:2019.67,b:2020.5},
-    {n:"SERVE Consultants",r:"CEO, social lead-generation agency",a:2017.25,b:2021.9},
-    {n:"Dr. Smart Phones",r:"Franchisee",a:2014.25,b:2015.7},
-    {n:"Liberty Tax Service",r:"Owner & partner, sold 2015",a:2011.83,b:2015.3}
-  ];
-  function x(y){return ((y-START)/(END-START)*100).toFixed(2)+"%"}
-  var years=[2011,2014,2017,2020,2023], axis=$("#axis");
-  axis.innerHTML=years.map(function(y){return'<span style="left:'+x(y)+'">'+y+'</span>'}).join("")+'<span class="web3" style="left:'+x(WEB3)+'">Web3 since 2019</span><span style="left:100%">Now</span>';
-  var ticks=years.map(function(y){return'<span class="tick" style="left:'+x(y)+'"></span>'}).join("")+'<span class="mark" style="left:'+x(WEB3)+'"></span>';
-  var tl=$("#tl");
-  P.forEach(function(p){
-    var end=p.b||END, cls=p.b?(p.a>=WEB3?"":"past"):"now";
-    var yrs=Math.floor(p.a)+" · "+(p.b?Math.floor(p.b):"Now");
-    var row=document.createElement("div"); row.className="tl-row";
-    row.innerHTML='<div class="tl-who"><b>'+esc(p.n)+'</b><span class="yrs">'+yrs+'</span><span class="role">'+esc(p.r)+'</span></div><div class="track" aria-hidden="true">'+ticks+'<span class="bar '+cls+'" style="left:'+x(p.a)+';width:calc('+x(end)+' - '+x(p.a)+')"></span></div>';
-    tl.appendChild(row);
-  });
 
   // Netlify Forms: submit in place; without script the form posts to /thanks/
   var f=$("#contact-form"), st=$("#f-status");
