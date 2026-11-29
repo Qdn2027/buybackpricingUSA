@@ -178,6 +178,24 @@ section.band{background:var(--paper-2)}
 .award{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;color:var(--ink)}
 .client-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
 
+/* about */
+.about{display:grid;gap:clamp(32px,5vw,64px);align-items:start}
+@media (min-width:920px){.about{grid-template-columns:360px 1fr}}
+.about-lead{display:grid;gap:24px}
+.pull{margin:0;font-size:clamp(22px,2.4vw,28px);line-height:1.3;letter-spacing:-.015em;font-weight:500;color:var(--ink);padding-left:18px;border-left:3px solid var(--gold)}
+.about-photo{margin:0}
+.about-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:6px}
+@media (max-width:919px){.about-photo{display:none}}
+.about-body{display:grid;gap:16px;min-width:0}
+.about-body > p{color:var(--ink-2);max-width:62ch}
+.about-body .h2{margin:0 0 6px}
+.steps{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.steps b{font-weight:500;font-size:17px}
+.steps p{color:var(--ink-2);font-size:15px;margin-top:2px}
+.offclock{margin-top:12px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.offclock ul{margin:10px 0 0;padding-left:18px;display:grid;gap:8px;color:var(--ink-2);font-size:15px}
+
 /* work index */
 .work{display:grid;gap:32px;align-items:start}
 @media (min-width:980px){.work{grid-template-columns:1.15fr 1fr}}
@@ -340,6 +358,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </a>
     <nav aria-label="Main"><ul>
       <li><a href="#how">How I help</a></li>
+      <li><a href="#about">About</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#highlights">Highlights</a></li>
       <li><a href="#coaching">Coaching</a></li>
@@ -367,7 +386,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
   <div class="wrap overlay">
     <div class="hero-row rise d3">
-      <p class="lede">I work with founders of early and growth-stage companies. I build your <b>go-to-market</b>, open doors to the right <b>partners and investors</b>, and <b>coach you</b> through whatever is holding growth back. 15 years as a founder, operator and advisor across the US, Europe and Asia.</p>
+      <p class="lede">Bring me the problem. I give you back <b>a clear plan</b> and <b>introductions to the right people</b> to make it happen. I work with founders on go-to-market, partnerships, fundraising and the barriers that stall growth, drawing on 15 years as a founder, operator and advisor across the US, Europe and Asia.</p>
       <div class="hero-cta">
         <a class="btn" href="#contact">Book a 30 min call <span class="arr" aria-hidden="true">→</span></a>
         <a class="ul" href="#how">See how I help</a>
@@ -421,11 +440,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </div>
   </section>
 
+  <section id="about" class="band">
+    <div class="wrap">
+      <p class="kicker mono"><b>02</b><span class="dim">/ About</span></p>
+      <div class="about">
+        <div class="about-lead">
+          <blockquote class="pull">“My brain is the original AI. Put a founder’s problems in, and a clear plan comes out, with the right introductions attached.”</blockquote>
+          <figure class="about-photo">
+            <img src="images/field/granada-street.jpg" alt="Johnathan King in a cream sweater on an old stone bridge in Granada" width="519" height="900" loading="lazy">
+          </figure>
+        </div>
+        <div class="about-body">
+          <h2 class="h2">I connect people. <span class="dim">It’s what I’ve always done.</span></h2>
+          <p>I was the overweight teenager who became the kid who knew everyone. That taught me something I still work by: if you care enough to build something, almost anything is possible.</p>
+          <p>Since then I’ve built an international network the slow way, by leading with my heart and trying to create real value for people. My strongest skill is turning a messy situation into clarity. You tell me what’s going on with your business or your go-to-market. I tell you what to do next, and who can help.</p>
+          <ol class="steps">
+            <li><span class="mono acc">01</span><div><b>You bring the problem</b><p>Market, product, team, money. All of it, unfiltered.</p></div></li>
+            <li><span class="mono acc">02</span><div><b>I turn it into a clear plan</b><p>A direction you can act on this week, not a 60-page deck.</p></div></li>
+            <li><span class="mono acc">03</span><div><b>I introduce you to the right people</b><p>Hand-picked from long-term relationships with people who are vetted and proven in their fields.</p></div></li>
+          </ol>
+          <div class="offclock">
+            <p class="mono dim">It doesn’t stop at business</p>
+            <ul>
+              <li>A friend wanted to travel through Africa. I knew the person to plan it, at any level.</li>
+              <li>A friend said online dating wasn’t working. I rewrote her profile, and she met the love of her life within 21 days.</li>
+              <li>I introduced a fraternity brother to a mutual friend over drinks at a wine bar. They’ve been married for nearly ten years.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="work" style="border-top:1px solid var(--line)">
     <div class="wrap">
       <div class="sec-top">
         <div>
-          <p class="kicker mono"><b>02</b><span class="dim">/ Work</span></p>
+          <p class="kicker mono"><b>03</b><span class="dim">/ Work</span></p>
           <h2 class="h2">The proof. <span class="dim">Companies I’ve built, and companies I’ve helped grow.</span></h2>
         </div>
       </div>
@@ -469,7 +520,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="highlights" class="band">
     <div class="wrap">
-      <p class="kicker mono"><b>03</b><span class="dim">/ Highlights</span></p>
+      <p class="kicker mono"><b>04</b><span class="dim">/ Highlights</span></p>
       <h2 class="h2" style="margin-bottom:12px">Highlights. <span class="dim">Where the work happened.</span></h2>
       <div class="hls">
         <article class="hl-item">
@@ -538,7 +589,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="coaching">
     <div class="wrap">
-      <p class="kicker mono"><b>04</b><span class="dim">/ Coaching</span></p>
+      <p class="kicker mono"><b>05</b><span class="dim">/ Coaching</span></p>
       <h2 class="h2" style="margin-bottom:40px">Founder coaching. <span class="dim">For when growth has stalled and you’re not sure why.</span></h2>
       <div class="coach">
         <figure>
@@ -575,7 +626,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="wrap">
       <div class="sec-top">
         <div>
-          <p class="kicker mono"><b>05</b><span class="dim">/ Field notes</span></p>
+          <p class="kicker mono"><b>06</b><span class="dim">/ Field notes</span></p>
           <h2 class="h2">Field notes. <span class="dim">Workshops, stages and the places in between.</span></h2>
         </div>
       </div>
@@ -595,7 +646,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <figure><img src="images/field/cappadocia-wall.jpg" alt="Walking past a wall hung with painted clay jars in Cappadocia" width="507" height="900" loading="lazy"></figure>
         <figure><img src="images/field/blue-suit.jpg" alt="Johnathan King in a navy suit" width="480" height="640" loading="lazy"></figure>
         <figure><img src="images/field/florence.jpg" alt="Portrait by the river in Florence" width="640" height="480" loading="lazy"><figcaption class="mono">Florence</figcaption></figure>
-        <figure><img src="images/field/granada-street.jpg" alt="Johnathan King in a cream sweater on an old stone bridge in Granada" width="519" height="900" loading="lazy"><figcaption class="mono">Granada</figcaption></figure>
         <figure><img src="images/field/nepal-monastery.jpg" alt="A monk walking past a painted Buddhist monastery" width="507" height="900" loading="lazy"></figure>
         <figure><img src="images/field/empanadas.jpg" alt="A plate of golden empanadas with salsa" width="506" height="900" loading="lazy"></figure>
         <figure><img src="images/field/plaza.jpg" alt="Johnathan King in a light suit on a palm-lined plaza" width="480" height="640" loading="lazy"></figure>
@@ -605,7 +655,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="contact" class="talk">
     <div class="wrap">
-      <p class="kicker mono"><b>06</b><span class="dim">/ Contact</span></p>
+      <p class="kicker mono"><b>07</b><span class="dim">/ Contact</span></p>
       <h2>Let’s <span>talk.</span></h2>
       <div class="talk-grid">
         <div class="talk-side">
