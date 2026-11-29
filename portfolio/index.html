@@ -89,6 +89,7 @@ header.top.scrolled{border-color:var(--line)}
 .btn .arr{transition:transform .2s}.btn:hover .arr{transform:translateX(3px)}
 @media (max-width:1320px){.clock{display:none}}
 .clock{white-space:nowrap}
+@media (max-width:1260px){.top nav{display:none}}
 @media (max-width:1180px){.top nav{display:none}}
 
 /* hero */
@@ -253,7 +254,12 @@ section.band{background:color-mix(in srgb,var(--paper-2) 92%,var(--violet))}
 .intros-mini{padding-block:clamp(40px,6vw,64px)}
 .intros-mini .wrap{max-width:860px}
 .mini-head{display:grid;gap:6px;margin:10px 0 16px}
-.mini-head h2{font-size:clamp(22px,2.6vw,28px)}
+.mini-head h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.03em}
+.kc-brand{display:flex;align-items:center;gap:14px;margin-bottom:4px}
+.kc-brand .kc-mark{width:46px;height:38px;color:var(--ink);flex:none}
+.kc-sub{color:var(--violet)!important;font-size:12.5px!important;letter-spacing:.14em;margin-top:4px}
+.intros-mini .wrap > .nw,.intros-mini .nw-req{position:relative}
+.intros-mini{background:color-mix(in srgb,var(--paper) 95%,var(--violet))}
 .mini-head p{color:var(--ink-2);font-size:15px}
 .mini-head b{color:var(--ink);font-weight:500}
 .intros-mini .nw{gap:10px}
@@ -477,7 +483,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <li><a href="#work">Work</a></li>
       <li><a href="#highlights">Highlights</a></li>
       <li><a href="#coaching">Coaching</a></li>
-      <li><a href="#intros">Intros</a></li>
+      <li><a href="#intros">King’s Circle</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
     <span class="mono clock" id="clock" title="Local time in Granada, Spain">GRX --:--</span>
@@ -793,10 +799,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="intros" class="intros-mini" style="border-top:1px solid var(--line)">
     <div class="wrap">
-      <p class="kicker mono"><b>07</b><span class="dim">/ Test drive</span></p>
+      <p class="kicker mono"><b>07</b><span class="dim">/ King’s Circle</span></p>
       <div class="mini-head">
-        <h2>Test drive my network.</h2>
-        <p>Get instant value before we ever work together. Search <b id="nw-total">5,500+</b> of my connections by role, company or industry and pick the person you most want to meet. Download my free ebook, and I’ll facilitate a personal introduction at no cost.</p>
+        <div class="kc-brand"><svg class="mark kc-mark" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="5"/><path d="M18 90 H102" stroke="currentColor" stroke-width="5"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="11"/><circle cx="60" cy="25" r="7" fill="var(--gold)"/></svg><div><h2>King’s Circle</h2><p class="mono kc-sub">Curated Connections</p></div></div>
+        <p>Test drive my network and get instant value before we ever work together. Search <b id="nw-total">5,500+</b> of my connections by role, company or industry and pick the person you most want to meet. Download my free ebook, and I’ll facilitate a personal introduction at no cost.</p>
       </div>
       <div class="nw">
         <div class="nw-search">
@@ -812,7 +818,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
       <div class="nw-req" id="nw-req" hidden>
         <div class="nw-picked">
-          <p class="mono acc">Free ebook + your introduction</p>
+          <p class="mono acc">King’s Circle · Free ebook + your introduction</p>
           <p id="nw-picked-text"></p>
           <button type="button" class="ul mono" id="nw-change">Choose someone else</button>
         </div>
