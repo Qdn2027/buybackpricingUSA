@@ -176,6 +176,10 @@ section.band{background:var(--paper-2)}
 .why{margin-top:clamp(40px,6vw,64px)}
 .why .rec{margin-top:12px}
 .award{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;color:var(--ink)}
+.course{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;background:var(--card);display:grid;gap:6px}
+.course p:last-child{color:var(--ink-2);font-size:15px}
+.course b{color:var(--ink);font-weight:500}
+.form-note{font-size:14px;color:var(--ink-2);padding:10px 12px;border-radius:4px;background:var(--accent-soft)}
 .client-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
 
 /* about */
@@ -383,7 +387,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <main id="top">
   <div class="hero-wrap">
   <div class="wrap hero">
-    <p class="eyebrow mono rise"><span class="acc"><span>For tech, fintech &amp; Web3 founders</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
+    <p class="eyebrow mono rise"><span class="acc"><span>For founders doing $20k+ a month</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
     <div class="hero-sig rise d2" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="jjk">JJK</span><span class="rule"></span><span class="mono">Founder · Advisor · Coach</span></div>
     <h1 class="rise d1">I help founders break into new markets <span class="hl">and grow past the ceiling.</span></h1>
   </div>
@@ -394,7 +398,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
   <div class="wrap overlay">
     <div class="hero-row rise d3">
-      <p class="lede">Bring me the problem. I give you back <b>a clear plan</b> and <b>introductions to the right people</b> to make it happen. I work with founders on go-to-market, partnerships, fundraising and the barriers that stall growth, drawing on 15 years as a founder, operator and advisor across the US, Europe and Asia.</p>
+      <p class="lede">Bring me the problem. I give you back <b>a clear plan</b> and <b>introductions to the right people</b> to make it happen. I work with founders generating over $20,000 a month on go-to-market, partnerships, fundraising and the barriers that stall growth, drawing on 15 years as a founder, operator and advisor across the US, Europe and Asia.</p>
       <div class="hero-cta">
         <a class="btn" href="#contact">Apply for a free intro interview <span class="arr" aria-hidden="true">→</span></a>
         <a class="ul" href="#how">See how I help</a>
@@ -619,7 +623,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <div class="engage">
             <p class="mono dim">How we work together</p>
             <ol>
-              <li><span class="mono acc">01</span><div><b>Free intro interview</b><p>Apply below. If it looks like a fit, we talk through you, your business and what’s in the way. If I can help, I’ll tell you how. If I can’t, I’ll tell you that too.</p></div><span class="mono acc">Free · by application</span></li>
+              <li><span class="mono acc">01</span><div><b>Free intro interview</b><p>For founders generating $20k+ a month. Apply below. If it looks like a fit, we talk through you, your business and what’s in the way. If I can help, I’ll tell you how. If I can’t, I’ll tell you that too.</p></div><span class="mono acc">Free · by application</span></li>
               <li><span class="mono acc">02</span><div><b>The Blueprint</b><p>A clear plan for your problem: what to do, in what order, and who to bring in. Yours to keep and run with.</p></div><span class="mono dim">One-time fee</span></li>
               <li><span class="mono acc">03</span><div><b>Execution</b><p>Want help making it happen? Hire me on a monthly engagement. Prefer to run it yourself? Add a few hours of consulting when you need it.</p></div><span class="mono dim">Monthly or hourly</span></li>
             </ol>
@@ -667,8 +671,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <h2>Let’s <span>talk.</span></h2>
       <div class="talk-grid">
         <div class="talk-side">
-          <p>The intro interview is free. Apply with a few lines about what you’re building and where you’re stuck: a new market, the right partner, a round to raise, or a ceiling you can’t get past. I read every application and reply within two business days.</p>
+          <p>The intro interview is free for founders generating over $20,000 a month. Apply with a few lines about what you’re building and where you’re stuck: a new market, the right partner, a round to raise, or a ceiling you can’t get past. I read every application and reply within two business days.</p>
           <p class="signoff"><svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></p>
+          <div class="course">
+            <p class="mono acc">Under $20k a month?</p>
+            <p>Start with my <b>free ebook</b>, then go deeper with my <b>paid course</b>. Together they walk you through the first steps of the process so you’re ready to scale. Choose “Under $20k” as your revenue and I’ll send you the ebook.</p>
+          </div>
           <ul class="ways mono">
             <li><span class="dim">LinkedIn</span><a href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">/in/johnathanking1 ↗</a></li>
             <li><span class="dim">QDN</span><a href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com ↗</a></li>
@@ -682,10 +690,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <div class="field-in"><label class="mono" for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
           <div class="field-in"><label class="mono" for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
           <div class="field-in"><label class="mono" for="f-company">Company or website</label><input id="f-company" name="company" autocomplete="organization"></div>
-          <div class="field-in"><label class="mono" for="f-stage">Stage</label><select id="f-stage" name="stage"><option>Idea or pre-launch</option><option>Early revenue</option><option>Growing and scaling</option><option>Established business</option></select></div>
+          <div class="field-in"><label class="mono" for="f-stage">Monthly revenue</label><select id="f-stage" name="revenue" required><option value="" disabled selected>Choose one</option><option>Under $20k</option><option>$20k – $50k</option><option>$50k – $100k</option><option>$100k – $500k</option><option>$500k+</option></select></div>
           <div class="field-in full"><label class="mono" for="f-topic">I’m interested in</label>
             <select id="f-topic" name="topic">
               <option>Intro interview</option>
+              <option>The free ebook</option>
+              <option>The paid course</option>
               <option>A Blueprint for my business</option>
               <option>Go-to-market strategy</option>
               <option>Partnerships or fundraising</option>
@@ -697,6 +707,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <div class="field-in full"><label class="mono" for="f-msg">What are you building, and where are you stuck?</label><textarea id="f-msg" name="message" required></textarea></div>
           <button class="btn" type="submit">Send application <span class="arr" aria-hidden="true">→</span></button>
           <p class="status" id="f-status" role="status"></p>
+          <p class="form-note full" id="f-note" hidden>Under $20k a month: I’ll send you my free ebook instead of an intro interview, along with details of my paid course. It’s the best place to start.</p>
         </form>
       </div>
     </div>
@@ -793,6 +804,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   // Netlify Forms: submit in place; without script the form posts to /thanks/
   var f=$("#contact-form"), st=$("#f-status");
+  var rev=$("#f-stage"), note=$("#f-note"), topic=$("#f-topic"), sendBtn=f.querySelector('button[type="submit"]');
+  rev.addEventListener("change",function(){
+    var low=rev.value==="Under $20k";
+    note.hidden=!low;
+    if(low){ topic.value="The free ebook"; }
+    sendBtn.firstChild.textContent=low?"Get the free ebook ":"Send application ";
+  });
   f.addEventListener("submit",function(e){
     e.preventDefault();
     var btn=f.querySelector("button"); btn.disabled=true; st.className="status"; st.textContent="Sending…";
