@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Johnathan King</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Johnathan King: Founder &amp; CEO of Quality Device Network (QDN), founder of Fingerprint and XB Bridge, investor and advisor.">
+<meta name="description" content="Johnathan King: Founder &amp; CEO of Quality Device Network (QDN), founder of MAIV (now Fingerprint) and XB Bridge, investor and advisor.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Johnathan King · Founder &amp; CEO, QDN">
 <meta property="og:description" content="Keeping devices out of drawers and value in people’s hands.">
@@ -105,7 +105,7 @@ section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
 .venture .btn{margin-top:28px}
 
 .logo-card{background:var(--logo-bg);border-radius:18px;aspect-ratio:16/10;display:grid;place-items:center;padding:clamp(24px,6vw,64px);position:relative;overflow:hidden;max-width:100%}
-.logo-card img{width:min(100%,440px);mix-blend-mode:multiply}
+.logo-card img{width:min(100%,440px)}
 .logo-card::after{content:"";position:absolute;inset:auto -20% -60% -20%;height:70%;background:radial-gradient(closest-side,rgba(47,69,255,.16),transparent);pointer-events:none}
 
 .product{display:grid;gap:4px;margin-top:24px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;max-width:460px;transition:border-color .2s, transform .2s}
@@ -181,6 +181,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .loop li{font:500 12px/1 var(--mono);padding:8px 11px;border-radius:999px;border:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
 .loop li:first-child{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 
+.vlogo{width:96px;margin-bottom:18px;padding:10px;border-radius:14px;background:var(--logo-bg)}
+.shot{display:block;border-radius:18px;overflow:hidden;transition:transform .3s;box-shadow:0 24px 60px -32px color-mix(in srgb,var(--fg) 45%,transparent)}
+.shot:hover{transform:translateY(-3px)}
+.venture .copy .tags + .btn, .venture .copy .facts + .btn{margin-top:28px}
+
 /* investing & advisory rows */
 .roles-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
 .roles-list li{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
@@ -247,14 +252,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
       <article class="venture">
         <div class="copy">
+          <img class="vlogo" src="images/qdn-logo.png" alt="QDN, Quality Device Network" width="360" height="330">
           <p class="label">Founder &amp; CEO · Since March 2023</p>
           <h3>Quality Device Network</h3>
           <p>QDN (Quiero Dinero Now!) is the world’s first decentralized device recycling and buyback network. It gives people a global network of points of sale where an idle device becomes cash, and uses blockchain to create new income streams, support charitable donations and produce the data that drives real sustainability in tech.</p>
           <p>Now QDN is launching the <b>Lifecycle Store</b>: we partner with the best independent phone stores and hand them the inventory, systems and products to own a customer’s whole device life. QDN carries the inventory risk. The store keeps the customer.</p>
+          <p>Customers can buy <b>QDN Certified</b> iPhones, unlocked and backed by a 12-month warranty, or sell an old phone for an instant quote and get paid in cash at a local store.</p>
           <ul class="facts">
-            <li><b>5B+</b><span>idle devices worldwide</span></li>
-            <li><b>US + ES</b><span>buyback markets</span></li>
-            <li><b>1</b><span>shared supply chain</span></li>
+            <li><b>12-mo</b><span>warranty on certified iPhones</span></li>
+            <li><b>~5%</b><span>more than other buyback sites</span></li>
+            <li><b>100-pt</b><span>inspection on every phone</span></li>
           </ul>
           <a class="btn ghost" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
@@ -268,32 +275,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
       <article class="venture">
         <div class="copy">
-          <p class="label">Founder · Formerly MAIV</p>
-          <h3>Fingerprint</h3>
-          <p>A real-world asset (RWA) project that grew out of MAIV, connecting traditional finance with blockchain-powered capital markets to bring liquidity and global access to private equity and cross-border payments.</p>
+          <p class="label">Founder · Now Fingerprint</p>
+          <h3>MAIV</h3>
+          <p>MAIV connected traditional finance with blockchain-powered capital markets, bringing liquidity and global access to private equity and cross-border payments. Its main product was Flow. MAIV has since become Fingerprint, a real-world asset (RWA) project.</p>
           <a class="product" href="https://flowonbase.com" target="_blank" rel="noopener">
             <span class="label">Flagship product</span>
             <span class="pname">Flow <span class="arrow" aria-hidden="true">↗</span></span>
             <span class="purl">flowonbase.com</span>
-            <span class="pdesc ph">Add one sentence on what Flow does for its users.</span>
+            <span class="pdesc">FX and liquidity operations for global businesses: multi-currency banking, payment processing, card issuance, digital asset access and on-chain cross-border payments on Base.</span>
           </a>
-          <ul class="tags"><li>Real-world assets</li><li>Private equity</li><li>Cross-border payments</li><li>Blockchain</li></ul>
+          <ul class="tags"><li>FX &amp; liquidity</li><li>Cross-border payments</li><li>On-chain settlement</li><li>Base</li></ul>
         </div>
-        <div class="logo-card"><img src="images/maiv-logo.png" alt="MAIV logo" width="1400" height="349"><span class="logo-note">MAIV, now Fingerprint</span></div>
+        <div class="logo-card"><img src="images/maiv-logo.png" alt="MAIV logo" width="1400" height="349"><span class="logo-note">MAIV · now Fingerprint</span></div>
       </article>
 
       <article class="venture">
         <div class="copy">
           <p class="label">Founder</p>
           <h3>XB Bridge</h3>
-          <p><span class="ph">One or two sentences on what XB Bridge does, who it serves and where it stands today.</span></p>
+          <p>A neutral matching hub for mid-market companies that move money across borders. Companies describe their corridors and volume, and XB Bridge introduces them to the best-fit provider in its network, with pricing and onboarding speed they couldn’t get by going direct.</p>
+          <ul class="facts">
+            <li><b>15</b><span>currencies covered</span></li>
+            <li><b>4</b><span>hard-to-serve regions</span></li>
+            <li><b>1</b><span>warm intro per match</span></li>
+          </ul>
+          <ul class="tags"><li>LatAm</li><li>Africa</li><li>Southeast Asia</li><li>Eastern Europe</li></ul>
           <a class="btn ghost" href="https://xbbridge.com" target="_blank" rel="noopener">Visit xbbridge.com <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
-        <a class="site-card" href="https://xbbridge.com" target="_blank" rel="noopener" aria-label="Open xbbridge.com">
-          <span class="label">Live site</span>
-          <span class="domain">xbbridge<span>.com</span></span>
-          <span class="go" aria-hidden="true">↗</span>
-        </a>
+        <a class="shot" href="https://xbbridge.com" target="_blank" rel="noopener"><img src="images/xb-bridge.jpg" alt="XB Bridge: Global banking solutions, matched. The rate you get shouldn’t depend on negotiating alone." width="1200" height="630" loading="lazy"></a>
       </article>
     </div>
   </section>
