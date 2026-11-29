@@ -180,6 +180,9 @@ section.band{background:var(--paper-2)}
 .course{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;background:var(--card);display:grid;gap:6px}
 .course p:last-child{color:var(--ink-2);font-size:15px}
 .course b{color:var(--ink);font-weight:500}
+.status{display:grid;gap:12px;justify-items:start}
+.form .status{grid-column:1/-1}
+.ebook-dl{margin-top:2px}
 .form-note{font-size:14px;color:var(--ink-2);padding:10px 12px;border-radius:4px;background:var(--accent-soft)}
 .client-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
 
@@ -807,7 +810,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <div class="field-in full"><label class="mono" for="f-msg">What are you building, and where are you stuck?</label><textarea id="f-msg" name="message" required></textarea></div>
           <button class="btn" type="submit">Send application <span class="arr" aria-hidden="true">→</span></button>
           <p class="status" id="f-status" role="status"></p>
-          <p class="form-note full" id="f-note" hidden>Under $20k a month: I’ll send you my free ebook instead of an intro interview, along with details of my paid course. It’s the best place to start.</p>
+          <p class="form-note full" id="f-note" hidden>Under $20k a month: you’ll get my free ebook to download straight away instead of an intro interview, plus details of my paid course by email. It’s the best place to start.</p>
         </form>
       </div>
     </div>
@@ -947,7 +950,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       e.preventDefault();
       var btn=iform.querySelector("button[type=submit]"); btn.disabled=true; ist.className="status"; ist.textContent="Sending…";
       fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(iform)).toString()})
-        .then(function(r){ if(!r.ok) throw 0; ist.className="status ok"; ist.textContent="Done. Your ebook is on its way to your inbox, and I’ll check in with your connection and reply within two business days."; try{localStorage.setItem("jk-intro","1")}catch(x){} })
+        .then(function(r){ if(!r.ok) throw 0; ist.className="status ok"; ist.innerHTML='<span>Done. Your ebook is ready below. I’ll check in with your connection and reply within two business days.</span><a class="btn ebook-dl" href="ebook.pdf" target="_blank" rel="noopener">Download the ebook <span class="arr" aria-hidden="true">↓</span></a>'; try{localStorage.setItem("jk-intro","1")}catch(x){} })
         .catch(function(){ ist.textContent="That didn’t send. Check your connection and try again."; btn.disabled=false; });
     });
     if("IntersectionObserver" in window){ new IntersectionObserver(function(en,o){ if(en[0].isIntersecting){load();o.disconnect();} },{rootMargin:"600px"}).observe($("#intros")); } else load();
@@ -966,7 +969,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     e.preventDefault();
     var btn=f.querySelector("button"); btn.disabled=true; st.className="status"; st.textContent="Sending…";
     fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
-      .then(function(r){ if(!r.ok) throw 0; f.reset(); st.className="status ok"; st.textContent="Thanks. Your application was sent. I’ll reply within two business days."; })
+      .then(function(r){ if(!r.ok) throw 0; var low=rev.value==="Under $20k"; f.reset(); st.className="status ok";
+        if(low){ st.innerHTML='<span>Thanks. Your ebook is ready below, and I’ll send details of the paid course to your inbox.</span>'+'<a class="btn ebook-dl" href="ebook.pdf" target="_blank" rel="noopener">Download the ebook <span class="arr" aria-hidden="true">↓</span></a>'; }
+        else { st.textContent="Thanks. Your application was sent. I’ll reply within two business days."; } })
       .catch(function(){ st.textContent="That didn’t send. Check your connection and try again, or message me on LinkedIn."; })
       .finally(function(){ btn.disabled=false; });
   });
