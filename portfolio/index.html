@@ -80,6 +80,45 @@ header.top.scrolled{border-color:var(--line)}
 .lede b{color:var(--ink);font-weight:500;background:linear-gradient(transparent 85%,var(--accent-soft) 85%)}
 .hero-cta{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 
+/* world map: full-bleed backdrop under the headline, intro card over the Pacific */
+.hero-wrap{position:relative;overflow:hidden;isolation:isolate}
+.hero{padding-bottom:8px!important;position:relative;z-index:2}
+.hero-wrap{padding-bottom:clamp(40px,6vw,64px)}
+.stage{position:relative}
+.map{position:relative;z-index:0;width:100%;aspect-ratio:240/88;pointer-events:none;margin-top:-10px}
+.map canvas,.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--paper),transparent 14%,transparent 86%,var(--paper))}
+.arc{fill:none;stroke:var(--accent);stroke-width:.22;stroke-dasharray:1.2 1;opacity:.75;animation:dash 30s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-60}}
+.city{position:absolute;z-index:2;transform:translate(-50%,-50%)}
+.city i{display:block;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent);animation:ping 2.8s ease-out infinite}
+.city.home i{width:12px;height:12px;background:var(--ink);box-shadow:0 0 0 4px var(--accent-soft)}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 45%,transparent)}80%,100%{box-shadow:0 0 0 12px transparent}}
+.city span{position:absolute;left:14px;top:50%;transform:translateY(-50%);white-space:nowrap;font:500 11px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink);background:color-mix(in srgb,var(--paper) 82%,transparent);padding:3px 5px;border-radius:2px}
+.city.l span{left:auto;right:14px}
+.city.u span,.city.d span{left:-4px;transform:none}
+.city.u span{top:auto;bottom:calc(100% + 7px)}
+.city.d span{top:calc(100% + 7px)}
+.city.l.u span,.city.l.d span{left:auto;right:-4px}
+.city em{font-style:normal;color:var(--ink-2);margin-left:6px}
+.overlay{position:relative;z-index:3}
+.hero-row{margin-top:0!important}
+.engaged{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:18px;color:var(--ink-2)}
+.engaged b{color:var(--accent);font-weight:500}
+@media (min-width:900px){
+  .overlay{position:absolute;left:0;right:0;bottom:0;padding-bottom:28px}
+  .hero-row{display:block!important;max-width:560px;padding:24px 26px;background:color-mix(in srgb,var(--paper) 84%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:6px}
+  .hero-row .hero-cta{margin-top:22px}
+  .lede{font-size:18px!important}
+  .hero-row .engaged{display:none}
+}
+@media (max-width:899px){
+  .map{width:230%;margin-left:-50%;margin-top:0}
+  .city em{display:none}
+  .overlay{padding-top:8px}
+}
+@media (max-width:899px) and (min-width:600px){.map{width:150%;margin-left:-25%}}
+
 /* sections */
 section{padding-block:clamp(56px,8vw,96px)}
 section.band{background:var(--paper-2)}
@@ -274,6 +313,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 </header>
 
 <main id="top">
+  <div class="hero-wrap">
   <div class="wrap hero">
     <p class="eyebrow mono rise"><span class="acc"><span>GTM strategy</span><span>Global consulting</span><span>Startups</span><span>Founder coaching</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
     <h1 class="rise d1">I take founders’ products to market, <span class="hl">across borders.</span></h1>
@@ -284,13 +324,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <a class="ul" href="https://www.canow-jp.com/en" target="_blank" rel="noopener">canow</a>
       <a class="ul" href="https://www.youtube.com/channel/UCfSUArK2lxoUQsfx5ou41IQ" target="_blank" rel="noopener">The J King Show</a>
     </p>
+  </div>
+  <div class="stage">
+  <div class="map" id="map" aria-hidden="true">
+    <canvas id="map-canvas"></canvas>
+    <svg id="map-arcs" viewBox="0 0 240 88" preserveAspectRatio="none"></svg>
+  </div>
+  <div class="wrap overlay">
     <div class="hero-row rise d3">
       <p class="lede">Go-to-market strategist, consultant and founder. <b>15 years</b> building and advising companies across the US, Europe and Asia, <b>7 in Web3</b>. I’ve built companies, raised money, invested in crypto and tech, and sold franchises. Now I help founders find the market, the partners and the clarity to scale.</p>
       <div class="hero-cta">
         <a class="btn" href="#contact">Book a 30 min call <span class="arr" aria-hidden="true">→</span></a>
         <a class="ul" href="#work">See the work</a>
       </div>
+      <p class="engaged mono"><b>Engaged in →</b><span id="city-list">Dallas · Granada · London · Monaco · Limassol · Istanbul · Bangkok · Singapore · Tokyo</span></p>
     </div>
+  </div>
+  </div>
   </div>
 
   <section id="how" style="padding-top:0">
@@ -387,8 +437,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <h2 class="h2" style="margin-bottom:40px">For founders who’ve hit a ceiling <span class="dim">they can’t see yet.</span></h2>
       <div class="coach">
         <figure>
-          <img src="images/field/keynote.jpg" alt="Johnathan King speaking with a microphone, wearing a white suit" width="426" height="640" loading="lazy">
-          <figcaption class="mono"><span>Founder coaching</span><span>1:1 · Remote</span></figcaption>
+          <img src="images/waib-summit-monaco.jpg" alt="Johnathan King speaking on stage at WAIB Summit Monaco" width="1000" height="1500" loading="lazy">
+          <figcaption class="mono"><span>WAIB Summit · Monaco</span><span>1:1 · Remote</span></figcaption>
         </figure>
         <div>
           <p class="lede" style="max-width:60ch">Growth usually stalls for reasons that don’t show up on a dashboard. I’ve been the founder, the operator, the CMO and the investor, so I know where those barriers hide. We find them, name them and build the plan to move past them.</p>
@@ -459,7 +509,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <p class="mono dim">Stages · Sessions · Cities</p>
       </div>
       <div class="field">
-        <figure><img src="images/waib-summit-monaco.jpg" alt="Speaking on stage at WAIB Summit Monaco" width="1000" height="1500" loading="lazy"><figcaption class="mono">WAIB Summit · Monaco</figcaption></figure>
         <figure><img src="images/field/whiteboard.jpg" alt="Mapping a plan on a whiteboard in a meeting room" width="640" height="550" loading="lazy"><figcaption class="mono">Strategy session</figcaption></figure>
         <figure><img src="images/field/tokyo.jpg" alt="Night street crossing in Tokyo" width="640" height="480" loading="lazy"><figcaption class="mono">Tokyo</figcaption></figure>
         <figure><img src="images/field/fireside.jpg" alt="Fireside conversation on stage" width="640" height="480" loading="lazy"><figcaption class="mono">Fireside</figcaption></figure>
@@ -542,6 +591,46 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   function tick(){ try{ $("#clock").textContent="GRX "+new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Madrid"}).format(new Date()); }catch(e){} }
   tick(); setInterval(tick,30000);
   addEventListener("scroll",function(){ $("#hdr").classList.toggle("scrolled",scrollY>8); },{passive:true});
+
+  // dotted world map with the cities I've worked in
+  var MASK="AAAAAAD8Zf8HAP7//wsAAAAAAMABAPj/DwD4DwAAAAAAAOAHYk4AAPj//wMAAAAAADAAAP//DgBAAAAAAAAAAPD+47A7APj//wAAAAAAABjAkP///x/gBgAAAOADAAD+B+P/A9D/XwMAAIAPADDgfv///////wMAAPj/7//xz5TbD8D/fwAAAPj/AAHn/v/////////8+P///////////////////wMA2AEAAgAAAAAAAAAAgf///////////////////wGACQAAAAAAAAAAAAAAEO7////////xD6AfAH4AAD9/+/////////////9/wPD//////w8AH8AfAAAA4J////////////////9/AP7//////wPwAIAPAAAA+M////////////////kPAP47/////wHwBwAAAAAA+I/5////////////fzACAMAD8P///wPwMQAAAAAAsAf///////////9/AAwAAMAC4P///wPgfwAAAABwQEf///////////8fAB4AABAAgP///z/g/wAAAABgYMD///////////8HAA8AAAAAAP7////5/wEAAADOQPn///////////8XAAcAAAAAAPz////5/wcAAADs+f////////////+/AAMAAAAAAPj//////wUAAADA/f////////////+/AAEAAAAAAPj/////JwYAAAAA//////////////+/AAAAAAAAAMD/////Hw4AAADg//////////////8fAAAAAAAAAOD/////nxAAAACA/////fn///////+PAAAAAAAAAOD///+/bwAAAACA//7P/vz///////9HAAAAAAAAAOD/////EQAAAACAn/kH/Pz////////DAQAAAAAAAOD/////AQAAAAD8A+MH8Pj//////3+gAAAAAAAAAOD///9/AAAAAAD8Iezz//n//////z8gAAAAAAAAAOD///8/AAAAAAD8AMD+//H/////fxBgAAAAAAAAAID///8/AAAAAAB8AEP8//H/////fzEgAAAAAAAAAID///8fAAAAAAAAfwBA/////////zA4AAAAAAAAAAD///8fAAAAAADw/wAA////////fxAHAAAAAAAAAAD8//8HAAAAAAD8fwCA/////////8ABAAAAAAAAAAD8//8DAAAAAAD8/+OB/////////8EAAAAAAAAAAADo/48DAAAAAAD8/////////////wAAAAAAAAAAAADw/wACAAAAAAD+//////z//////wEAAAAAAAAAAADQfwAGAAAAAID///9///n//////wAAAAAAAAAAAACgfwAEAAAAAMD///9//uH//////wAAAAAAAAAAAABAfwAAAAAAAMD//////jfg////fwEAAAAAAAAAAAAAfgBHAAAAAOD//////P+A/+//HwEAAAAAAAAAAAAAfDAQAAAAAOD//////X+A/+P/AgAAAAAAAAABAAAA/DCAAQAAAOD/////+T8A/8F/AgAAAAAAAAAAAAAA+B+QCQAAAOD/////8z8A/oB/AAMAAAAAAAAAAAAAwB8AAAAAAOD/////8w8AfoD/AAMAAAAAAAAAAAAAAPwAAAAAAOD/////8wMAHgD+AQEAAAAAAAAAAAAAAPAAAAAAAOD//////wAAHAD+AQYAAAAAAAAAAAAAAMAAAQAAAOD/////HwAAHAD0AQwAAAAAAAAAAAAAAIDAAwAAAMD/////3wMAGADiAAIAAAAAAAAAAAAAAADpfgAAAID//////wMAOABEAAAAAAAAAAAAAAAAAAD0/wEAAAD//////wEAIAAEAAoAAAAAAAAAAAAAAADw/wMAAAD++f///wEAIAAIIAgAAAAAAAAAAAAAAADw/x8AAAAM8P///wAAAAAZcAAAAAAAAAAAAAAAAADw/z8AAAAAgP//fwAAAAASOAAAAAAAAAAAAAAAAAD4/38AAAAAwP//PwAAAAAMfAAAAAAAAAAAAAAAAAD4/z8AAAAAwP//HwAAAAAMPgAAAAAAAAAAAAAAAAD8/38BAAAAwP//DwAAAAA4PoIBAAAAAAAAAAAAAAD4//8PAAAAgP//BwAAAABwvgA6AAAAAAAAAAAAAAD8//9/AAAAAP//AwAAAABwAAL8AQAAAAAAAAAAAAD8////AQAAAP//AwAAAABAAADzGwAAAAAAAAAAAAD4////AQAAAP7/AwAAAACABwDwAwAAAAAAAAAAAAD4////AQAAAP7/AwAAAAAAYBnABAAAAAAAAAAAAADw////AAAAAP7/BwAAAAAAAAQAGAAAAAAAAAAAAADg//9/AAAAAP7/BwAAAAAAAAABAAAAAAAAAAAAAADg//8/AAAAAP//BwAAAAAAAIDHAAAAAAAAAAAAAADg//8/AAAAAP//BwEAAAAAANjDAQAAAAAAAAAAAACA//8/AAAAAP//xwEAAAAAAPzPAQAAAAAQAAAAAAAA/v8/AAAAAP//4QEAAAAAAP7/AQBAAAAAAAAAAAAA/v8/AAAAAP//wAEAAAAAAP7/AwAAAAAAAAAAAAAA/v8fAAAAAP5/4AAAAAAAwP//B4AAAAAAAAAAAAAA/v8PAAAAAPz/4AAAAAAA8P//DwAAAAAAAAAAAAAA/v8DAAAAAPz/4AAAAAAA8P//HwAAAAAAAAAAAAAA/v8AAAAAAPw/QAAAAAAA8P//PwAAAAAAAAAAAAAA/v8AAAAAAPw/AAAAAAAA8P//PwAAAAAAAAAAAAAA/v8AAAAAAPg/AAAAAAAA8P//PwAAAAAAAAAAAAAA/38AAAAAAPgfAAAAAAAA4P//PwAAAAAAAAAAAAAA/z8AAAAAAPAPAAAAAAAA4P//PwAAAAAAAAAAAAAA/x8AAAAAAPAHAAAAAAAA4Af+HwAAAAAAAAAAAAAA/w8AAAAAAGAAAAAAAAAA4AD0HwAAAAAAAAAAAAAA/wMAAAAAAAAAAAAAAAAAAADoDwAAAAAAAAAAAACA/wMAAAAAAAAAAAAAAAAAAADgDwAQAAAAAAAAAACA/wAAAAAAAAAAAAAAAAAAAAAAAABwAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAHwAAAAAAAAAAAAAAAAAAAAAABgAMAAAAAAAAAADAHwAAAAAAAAAAAAAAAAAAAAAAAgAGAAAAAAAAAADADwAAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAADABwAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAADADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADABwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACABwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", COLS=240, ROWS=88, STEP=1.5, LAT0=76;
+  var CITIES=[
+    {n:"Dallas",w:"QDN · SERVE · Liberty Tax",lat:32.78,lon:-96.8,home:1,cls:"u"},
+    {n:"Granada",w:"Home base · Highwire · BlockGroup",lat:37.18,lon:-3.6,home:1,cls:"l d"},
+    {n:"London",w:"Summit",lat:51.51,lon:-0.13,cls:"l u"},
+    {n:"Monaco",w:"WAIB Summit",lat:43.74,lon:7.42,cls:"l u"},
+    {n:"Limassol",w:"PolyGrowth",lat:34.68,lon:33.04,cls:"d"},
+    {n:"Istanbul",w:"Urbie",lat:41.01,lon:28.98,cls:"u"},
+    {n:"Bangkok",w:"Yoki Finance",lat:13.76,lon:100.5,cls:"l"},
+    {n:"Singapore",w:"Mad Metaverse",lat:1.35,lon:103.82},
+    {n:"Tokyo",w:"canow",lat:35.68,lon:139.69,cls:"l"}
+  ];
+  var bits=Uint8Array.from(atob(MASK),function(c){return c.charCodeAt(0)});
+  function px(lon){return (lon+180)/STEP} function py(lat){return (LAT0-lat)/STEP}
+  var map=$("#map"), cv=$("#map-canvas"), svg=$("#map-arcs");
+  CITIES.forEach(function(c){
+    var el=document.createElement("div"); el.className="city"+(c.home?" home":"")+(c.cls?" "+c.cls:"");
+    el.style.left=(px(c.lon)/COLS*100)+"%"; el.style.top=(py(c.lat)/ROWS*100)+"%"; el.title=c.n+": "+c.w;
+    el.innerHTML='<i></i><span>'+esc(c.n)+'<em>'+esc(c.w)+'</em></span>'; map.appendChild(el);
+  });
+  var g=CITIES[1], gx=px(g.lon), gy=py(g.lat);
+  svg.innerHTML=CITIES.filter(function(c){return c!==g}).map(function(c){
+    var x=px(c.lon), y=py(c.lat), mx=(gx+x)/2, my=Math.min(gy,y)-Math.abs(x-gx)*.18-2;
+    return '<path class="arc" d="M'+gx.toFixed(1)+' '+gy.toFixed(1)+' Q'+mx.toFixed(1)+' '+my.toFixed(1)+' '+x.toFixed(1)+' '+y.toFixed(1)+'"/>';
+  }).join("");
+  function drawMap(){
+    var r=cv.getBoundingClientRect(), d=Math.min(devicePixelRatio||1,2); if(!r.width) return;
+    cv.width=r.width*d; cv.height=r.height*d; var ctx=cv.getContext("2d"); ctx.scale(d,d);
+    var cw=r.width/COLS, ch=r.height/ROWS, rad=Math.max(.8,Math.min(cw,ch)*.3);
+    ctx.fillStyle=getComputedStyle(root).getPropertyValue("--ink").trim(); ctx.globalAlpha=.2;
+    ctx.beginPath();
+    for(var i=0;i<COLS*ROWS;i++){ if(bits[i>>3]&(1<<(i&7))){ var x=(i%COLS+.5)*cw, y=((i/COLS|0)+.5)*ch; ctx.moveTo(x+rad,y); ctx.arc(x,y,rad,0,6.2832);} }
+    ctx.fill();
+  }
+  drawMap(); addEventListener("resize",drawMap);
+  new MutationObserver(drawMap).observe(root,{attributes:true,attributeFilter:["data-theme"]});
+  try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",drawMap);}catch(e){}
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawMap);
 
   // work index -> detail panel
   var W=[
