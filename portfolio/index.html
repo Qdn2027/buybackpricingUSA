@@ -1,6 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Johnathan King</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Johnathan King — selected work, background and contact.">
+<meta name="description" content="Johnathan King builds data-driven web products. Selected work, background and contact.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Johnathan King">
+<meta property="og:description" content="Selected work, background and contact.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#EDEFF3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1218" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -124,6 +136,17 @@ section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
 .contact h2 a{text-decoration:none;background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 6px no-repeat;transition:background-size .5s}
 .contact h2 a:hover{background-size:100% 6px}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.form{display:grid;gap:16px;margin-top:48px;max-width:720px}
+@media (min-width:720px){.form{grid-template-columns:1fr 1fr}.form .full{grid-column:1/-1}}
+.field{display:grid;gap:8px;min-width:0}
+.field label{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.field input,.field textarea{width:100%;font:400 16px/1.5 var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:border-color .2s}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.field textarea{min-height:140px;resize:vertical}
+.form .btn{justify-self:start;cursor:pointer}
+.status{margin:0;font-size:15px;color:var(--muted);align-self:center}
+.status.ok{color:var(--good)}
+.hp{position:absolute;left:-9999px}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:24px;font-size:14px;color:var(--muted)}
 
@@ -133,6 +156,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 @keyframes rise{from{transform:translateY(14px);opacity:.4}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+</head>
+<body>
 
 <header class="top">
   <div class="wrap">
@@ -227,8 +252,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <h2 style="margin-top:20px">Let’s build<br>something <a href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">useful.</a></h2>
       <div class="links">
         <a class="btn primary" href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">Message me on LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
-        <span class="btn ghost ph" style="border-style:dashed">your@email.com</span>
       </div>
+      <form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" id="contact-form">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hp"><label>Leave this empty <input name="bot-field" id="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field full"><label for="f-msg">What can I help with?</label><textarea id="f-msg" name="message" required></textarea></div>
+        <button class="btn primary" type="submit">Send message <span class="arrow" aria-hidden="true">→</span></button>
+        <p class="status" id="f-status" role="status"></p>
+      </form>
     </div>
   </section>
 </main>
@@ -245,6 +278,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     li.innerHTML='<span class="rk">'+String(i+1).padStart(2,"0")+'</span><div><div>'+o[0]+'</div><div class="bar"><i style="width:'+(o[1]/max*100).toFixed(1)+'%;animation-delay:'+(i*.07)+'s"></i></div></div><span class="px">$'+o[1]+'</span>';
     ol.appendChild(li);
   });
+  // Netlify Forms: submit in place, fall back to a normal POST if script fails
+  var f=document.getElementById("contact-form"), st=document.getElementById("f-status");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var btn=f.querySelector("button"); btn.disabled=true; st.className="status"; st.textContent="Sending…";
+    fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
+      .then(function(r){ if(!r.ok) throw 0; f.reset(); st.className="status ok"; st.textContent="Thanks. Your message was sent and I’ll reply soon."; })
+      .catch(function(){ st.textContent="That didn’t send. Check your connection and try again, or message me on LinkedIn."; })
+      .finally(function(){ btn.disabled=false; });
+  });
   document.getElementById("yr").textContent=new Date().getFullYear();
 })();
 </script>
+</body>
+</html>

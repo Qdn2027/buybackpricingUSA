@@ -1,0 +1,21 @@
+# Netlify settings for the portfolio site.
+# In Netlify: Import from Git -> this repo, Base directory = portfolio (publish dir is set below).
+[build]
+  publish = "."
+  # No build step. Skip deploys when nothing inside portfolio/ changed
+  # (so the weekly price refresh on main doesn't redeploy the portfolio).
+  command = ""
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/favicon.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
