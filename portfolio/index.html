@@ -153,7 +153,8 @@ section.band{background:var(--paper-2)}
 
 /* how I work */
 .flow3{display:grid;gap:16px}
-@media (min-width:900px){.flow3{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:700px){.flow3{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.flow3{grid-template-columns:repeat(4,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .card svg{width:22px;height:22px;color:var(--ink)}
 .card h3{font-size:18px;line-height:1.35;letter-spacing:-.01em}
@@ -468,7 +469,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <section id="how" style="padding-top:0">
     <div class="wrap">
       <p class="kicker mono"><b>01</b><span class="dim">/ How I help</span></p>
-      <h2 class="h2" style="margin-bottom:28px">Three ways I can help. <span class="dim">Pick one, or combine them.</span></h2>
+      <h2 class="h2" style="margin-bottom:28px">Four ways I can help. <span class="dim">Pick one, or combine them.</span></h2>
       <div class="flow3">
         <article class="card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
@@ -478,7 +479,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         </article>
         <article class="card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="16" r="3"/><path d="M10.5 10.5l3 3M16 5h3v3M8 19H5v-3"/></svg>
-          <p class="mono dim">02 / Partnerships &amp; fundraising</p>
+          <p class="mono dim">02 / Partners &amp; capital</p>
           <h3>Get in front of the right partners and investors</h3>
           <p class="body">Warm introductions to distribution partners, payment providers and investors, through a network I’ve built across 7 countries.</p>
         </article>
@@ -488,6 +489,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <h3>Break through the barriers you can’t see</h3>
           <p class="body">1:1 coaching on the blind spots, habits and team patterns that stall growth. Direct, practical and confidential.</p>
           <div class="links mono"><a href="#coaching">How coaching works ↓</a></div>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 1.5V4M15 1.5V4M9 20v2.5M15 20v2.5M1.5 9H4M1.5 15H4M20 9h2.5M20 15h2.5"/></svg>
+          <p class="mono dim">04 / AI &amp; automation</p>
+          <h3>Automate the work that slows you down</h3>
+          <p class="body">AI automation, business systems and integrations. My team designs and deploys high-level solutions for any industry, so you spend your time on clients, not admin.</p>
         </article>
       </div>
 
@@ -802,6 +809,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
               <option>A Blueprint for my business</option>
               <option>Go-to-market strategy</option>
               <option>Partnerships or fundraising</option>
+              <option>AI automation or integrations</option>
               <option>Founder coaching</option>
               <option>Monthly engagement or fractional CMO</option>
               <option>Speaking invitation</option>
