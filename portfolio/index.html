@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Johnathan King</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Johnathan King: founder of Fingerprint (maker of Flow), investor and advisor bridging traditional finance and blockchain-powered capital markets.">
+<meta name="description" content="Johnathan King: Founder &amp; CEO of Quality Device Network (QDN), founder of Fingerprint and XB Bridge, investor and advisor.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Johnathan King · Tech Founder, Investor, Advisor">
-<meta property="og:description" content="Bridging the gap between tradFi and blockchain-powered capital markets.">
+<meta property="og:title" content="Johnathan King · Founder &amp; CEO, QDN">
+<meta property="og:description" content="Keeping devices out of drawers and value in people’s hands.">
 <meta property="og:image" content="images/johnathan-king.jpg">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#EDEFF3" media="(prefers-color-scheme: light)">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: oversized name beside a portrait, then ventures (MAIV first), a stage photo for speaking, background, and a contact form. */
+/* Layout: oversized name beside a portrait, then ventures (QDN first), investing & advisory rows, a stage photo, background timeline, contact form. */
 :root{
   --bg:#EDEFF3; --surface:#F7F8FA; --fg:#14171F; --muted:#5B6270; --line:#CDD2DB;
   --accent:#2F45FF; --accent-ink:#FFFFFF; --good:#0E8A5F; --logo-bg:#FAFAFA;
@@ -122,18 +122,6 @@ section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
 .site-card .go{position:absolute;top:clamp(20px,4vw,36px);right:clamp(20px,4vw,36px);font-size:24px;transition:transform .3s}
 .site-card:hover{transform:translateY(-3px)}
 .site-card:hover .go{transform:translate(4px,-4px)}
-.board{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0;box-shadow:0 24px 60px -32px color-mix(in srgb,var(--fg) 35%,transparent);margin:0}
-.board-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.board-top strong{font:600 16px/1.2 var(--display)}
-.rows{list-style:none;margin:0;padding:0;font-variant-numeric:tabular-nums}
-.rows li{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
-.rows .rk{font:500 12px var(--mono);color:var(--muted)}
-.rows .bar{height:4px;border-radius:2px;background:var(--line);margin-top:6px;overflow:hidden}
-.rows .bar i{display:block;height:100%;background:var(--accent);transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.7,.2,1) both}
-.rows li:first-child .bar i{background:var(--good)}
-.rows .px{font:500 15px var(--mono)}
-@keyframes grow{from{transform:scaleX(.15)}}
-.board-foot{margin-top:12px;font:400 12px/1.4 var(--mono);color:var(--muted)}
 
 /* speaking */
 .stage{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
@@ -183,13 +171,43 @@ section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:24px;font-size:14px;color:var(--muted)}
 
+/* QDN drawer card: the 5 billion figure is the signature detail */
+.drawer{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:clamp(22px,4vw,40px);border-radius:18px;background:var(--fg);color:var(--bg);overflow:hidden;min-width:0}
+.drawer .label{color:color-mix(in srgb,var(--bg) 65%,transparent)}
+.drawer .big{font:800 clamp(30px,5vw,62px)/.95 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.drawer .big span{color:var(--accent)}
+.drawer p.sub{font-size:16px;color:color-mix(in srgb,var(--bg) 75%,transparent);max-width:36ch}
+.loop{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.loop li{font:500 12px/1 var(--mono);padding:8px 11px;border-radius:999px;border:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
+.loop li:first-child{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+
+/* investing & advisory rows */
+.roles-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.roles-list li{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
+@media (min-width:760px){.roles-list li{grid-template-columns:130px 1.1fr 1fr 150px}}
+.roles-list .yr{font:500 13px var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.roles-list h3{font-size:clamp(20px,2.2vw,26px);font-weight:600;letter-spacing:-.015em}
+.roles-list .role{color:var(--muted);font-size:15px}
+.roles-list .city{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:760px){.roles-list .city{text-align:right}}
+.roles-list .note{grid-column:1/-1;font-size:15px;color:var(--muted);max-width:70ch}
+@media (min-width:760px){.roles-list .note{grid-column:2/4}}
+.roles-list a{text-decoration-color:var(--line);text-underline-offset:3px}
+.roles-list a:hover{text-decoration-color:var(--accent)}
+
+/* superpowers */
+.powers{display:grid;gap:20px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.powers div{padding-top:14px;border-top:2px solid var(--fg)}
+.powers b{font:600 18px/1.2 var(--display);display:block}
+.powers p{color:var(--muted);font-size:15px;margin-top:6px}
+.powers a{color:var(--accent)}
+
 /* entrance from a visible resting state */
 .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}
 @keyframes rise{from{transform:translateY(14px);opacity:.4}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-</head>
 <body>
 
 <header class="top">
@@ -197,6 +215,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <a class="mark" href="#top">JK<span>.</span></a>
     <nav aria-label="Main"><ul>
       <li><a href="#ventures">Ventures</a></li>
+      <li class="opt"><a href="#investing">Investing</a></li>
       <li class="opt"><a href="#speaking">Speaking</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -207,24 +226,45 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <main id="top">
   <div class="wrap hero">
     <div>
-      <p class="label rise"><span class="dot" aria-hidden="true"></span>Granada, Spain · Hybrid &amp; remote</p>
+      <p class="label rise"><span class="dot" aria-hidden="true"></span>Granada, Spain · Dallas, Texas</p>
       <h1 class="name rise d1"><span class="l">Johnathan</span><span class="l">King<em>.</em></span></h1>
-      <p class="roles rise d2"><span>Tech founder</span><span>Investor</span><span>Advisor</span></p>
-      <p class="thesis rise d2">Bridging the gap between <b>traditional finance</b> and <b>blockchain-powered capital markets</b>, bringing liquidity, efficiency and global access to private equity and cross-border payments.</p>
+      <p class="roles rise d2"><span>Founder &amp; CEO</span><span>Investor</span><span>Advisor</span></p>
+      <p class="thesis rise d2">On a mission to keep devices <b>out of drawers</b> and value <b>in people’s hands</b>. Fair payouts for what you sell, certified quality with a warranty for what you buy. Circular tech, built on trust.</p>
       <div class="cta rise d3">
-        <a class="btn primary" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn primary" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">Visit QDN <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn ghost" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
     <figure class="portrait rise d1">
       <img src="images/johnathan-king.jpg" alt="Johnathan King in a navy blazer" width="800" height="800">
-      <figcaption><span>Founder, Fingerprint</span><span>ES · EU</span></figcaption>
+      <figcaption><span>Founder &amp; CEO, QDN</span><span>US · ES</span></figcaption>
     </figure>
   </div>
 
   <section id="ventures">
     <div class="wrap">
-      <div class="sec-head"><h2>Ventures</h2><p class="label">Building &amp; backing</p></div>
+      <div class="sec-head"><h2>Ventures</h2><p class="label">Founded &amp; leading</p></div>
+
+      <article class="venture">
+        <div class="copy">
+          <p class="label">Founder &amp; CEO · Since March 2023</p>
+          <h3>Quality Device Network</h3>
+          <p>QDN (Quiero Dinero Now!) is the world’s first decentralized device recycling and buyback network. It gives people a global network of points of sale where an idle device becomes cash, and uses blockchain to create new income streams, support charitable donations and produce the data that drives real sustainability in tech.</p>
+          <p>Now QDN is launching the <b>Lifecycle Store</b>: we partner with the best independent phone stores and hand them the inventory, systems and products to own a customer’s whole device life. QDN carries the inventory risk. The store keeps the customer.</p>
+          <ul class="facts">
+            <li><b>5B+</b><span>idle devices worldwide</span></li>
+            <li><b>US + ES</b><span>buyback markets</span></li>
+            <li><b>1</b><span>shared supply chain</span></li>
+          </ul>
+          <a class="btn ghost" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="drawer">
+          <p class="label">Sitting unused in drawers today</p>
+          <p class="big" id="count">5,000,000,000<span>+</span></p>
+          <p class="sub">The Lifecycle Store puts every stage of a device’s life under one roof:</p>
+          <ul class="loop"><li>Buyback</li><li>Certified renewed</li><li>Repair</li><li>Protection</li><li>Accessories</li></ul>
+        </div>
+      </article>
 
       <article class="venture">
         <div class="copy">
@@ -238,7 +278,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
             <span class="pdesc ph">Add one sentence on what Flow does for its users.</span>
           </a>
           <ul class="tags"><li>Real-world assets</li><li>Private equity</li><li>Cross-border payments</li><li>Blockchain</li></ul>
-          <a class="btn ghost" href="#contact">Talk about Fingerprint <span class="arrow" aria-hidden="true">→</span></a>
         </div>
         <div class="logo-card"><img src="images/maiv-logo.png" alt="MAIV logo" width="1400" height="349"><span class="logo-note">MAIV, now Fingerprint</span></div>
       </article>
@@ -256,27 +295,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <span class="go" aria-hidden="true">↗</span>
         </a>
       </article>
+    </div>
+  </section>
 
-      <article class="venture">
-        <div class="copy">
-          <p class="label">Side project · Data product</p>
-          <h3>iPhone Buyback Radar USA</h3>
-          <p>A price-comparison site that shows sellers which buyback company pays the most for their iPhone, by model, storage and condition. Prices are scraped from the major marketplaces and the site rebuilds and redeploys itself every week.</p>
-          <ul class="facts">
-            <li><b>20+</b><span>buyers tracked</span></li>
-            <li><b>Weekly</b><span>automatic refresh</span></li>
-            <li><b>0</b><span>manual deploys</span></li>
-          </ul>
-        </div>
-        <figure class="board" aria-label="Sample of the price board">
-          <div class="board-top">
-            <strong>iPhone 18 Pro Max · 256GB</strong>
-            <span class="label">Good condition</span>
-          </div>
-          <ol class="rows" id="rows"></ol>
-          <figcaption class="board-foot">Top offers, scrape of 9 Nov 2026</figcaption>
-        </figure>
-      </article>
+  <section id="investing">
+    <div class="wrap">
+      <div class="sec-head"><h2>Investing &amp; advisory</h2><p class="label">Web3 · Fintech · Hardware</p></div>
+      <ul class="roles-list">
+        <li><span class="yr">2021 — Now</span><h3>PolyGrowth</h3><span class="role">Head of Business Strategy</span><span class="city">Cyprus</span>
+          <p class="note">PR, content and guaranteed placements that help blockchain startups and brands build reputation and attract investment, in outlets like Forbes, Inc., Entrepreneur, Yahoo Finance, Cointelegraph and CoinDesk.</p></li>
+        <li><span class="yr">2021 — 2025</span><h3>Urbie Inc.</h3><span class="role">Lead Investor &amp; Advisor</span><span class="city">Istanbul</span>
+          <p class="note">A 4-in-1 indoor micro-climate that purifies air, regulates humidity, self-waters plants and removes odours. Private round closed Q4 2022; first orders shipped Q2 2023.</p></li>
+        <li><span class="yr">2023 — 2025</span><h3><a href="https://www.canow-jp.com/en" target="_blank" rel="noopener">canow Co., Ltd.</a></h3><span class="role">Chief Marketing Officer</span><span class="city">Tokyo</span>
+          <p class="note">Built the partnerships and go-to-market strategy around the TGE for a platform that lets people earn from the personal data they own (SSID/DID).</p></li>
+        <li><span class="yr">2023 — 2024</span><h3>Yoki Finance</h3><span class="role">Advisor</span><span class="city">Bangkok</span></li>
+        <li><span class="yr">2020 — 2024</span><h3><a href="https://www.highwire.ventures/who-we-are" target="_blank" rel="noopener">Highwire Ventures</a></h3><span class="role">Partner</span><span class="city">Granada</span></li>
+        <li><span class="yr">2022 — 2023</span><h3>Mad Metaverse</h3><span class="role">Head of Investor Relations</span><span class="city">Singapore</span>
+          <p class="note">Helped fundraise by finding strategic partners and investors aligned with the project’s vision.</p></li>
+        <li><span class="yr">Ongoing</span><h3>Rome3</h3><span class="role">Boutique Web3 marketing agency</span><span class="city">Global</span></li>
+      </ul>
     </div>
   </section>
 
@@ -286,11 +323,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="stage">
         <figure><img src="images/waib-summit-monaco.jpg" alt="Johnathan King speaking on stage at WAIB Summit Monaco" width="1000" height="1500" loading="lazy"></figure>
         <div>
-          <blockquote>I speak about tokenized private markets, liquidity, and moving money across borders.</blockquote>
-          <p class="label" style="margin-top:14px"><span class="ph">Or swap in a quote from one of your talks</span></p>
+          <blockquote>I speak about circular tech, Web3 go-to-market, and building networks that put value back in people’s hands.</blockquote>
           <ul class="talks">
             <li><div><b>WAIB Summit Monaco</b><br><span>One Monte-Carlo · Speaker</span></div><span class="when">9–10 June</span></li>
-            <li><div><b class="ph">Event name</b><br><span>City · Panel or keynote</span></div><span class="when ph">Date</span></li>
           </ul>
           <a class="btn primary" href="#contact" style="margin-top:28px">Invite me to speak <span class="arrow" aria-hidden="true">→</span></a>
         </div>
@@ -303,22 +338,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="sec-head"><h2>About</h2><p class="label">Background</p></div>
       <div class="about">
         <div>
-          <p class="lead">I build and back companies that move capital faster, cheaper and across more borders.</p>
-          <p><span class="ph">Two or three sentences in your own words: how you got into fintech, what you invest in, and the kind of founders you advise.</span></p>
+          <p class="lead">I’m the guy who always has a guy. I connect purpose-driven people with the people and organizations that can help them.</p>
+          <p>I’m from New Orleans, based between Granada and Dallas, and I’ve spent my career attacking problems across industries: I’ve built companies, raised money, invested in crypto and tech, and sold franchises. Today I lead a set of businesses that complement each other, from QDN to advising Web3 projects, with one goal: help people share what they create with the world.</p>
+          <div class="powers">
+            <div><b>Connection</b><p>An international network, and I make it my business to know what each person does well.</p></div>
+            <div><b>Empathy</b><p>There’s always a reason behind things. Slowing down to understand it leads to better outcomes.</p></div>
+            <div><b>Impact</b><p>I use my work to improve other people’s lives and help their plans come true.</p></div>
+            <div><b>Food &amp; travel</b><p>Food is the best connector. I started <a href="https://www.youtube.com/channel/UCfSUArK2lxoUQsfx5ou41IQ" target="_blank" rel="noopener">The J King Show</a> in Granada, inspired by Anthony Bourdain.</p></div>
+          </div>
           <ul class="skills">
-            <li>Fintech</li><li>Tokenization</li><li>Private equity</li><li>Payments</li><li>Fundraising</li><li>Go-to-market</li>
+            <li>Early-stage ventures</li><li>Business ownership</li><li>Team management</li><li>Fundraising</li><li>Go-to-market</li><li>English &amp; Spanish</li>
           </ul>
           <div class="reach">
             <div><b>6,200+</b><span>LinkedIn followers</span></div>
             <div><b>500+</b><span>connections</span></div>
           </div>
         </div>
-        <ol class="xp" aria-label="Experience and education">
-          <li><span class="when ph">Year — Now</span><div><b>Founder</b><span>Fingerprint (formerly MAIV) · maker of Flow</span></div></li>
-          <li><span class="when ph">Year — Now</span><div><b>Founder</b><span>XB Bridge</span></div></li>
-          <li><span class="when">2025 — Now</span><div><b>Founder</b><span>iPhone Buyback Radar USA</span></div></li>
-          <li><span class="when ph">Year — Now</span><div><b>Investor &amp; advisor</b><span class="ph">Companies you back or advise</span></div></li>
-          <li><span class="when ph">Year</span><div><b class="ph">Degree</b><span>Abilene Christian University</span></div></li>
+        <ol class="xp" aria-label="Earlier career and education">
+          <li><span class="when">2019 — 2020</span><div><b>Chief Operations Officer</b><span>BlockGroup, building blockchain brands · Granada</span></div></li>
+          <li><span class="when">2017 — 2021</span><div><b>CEO</b><span>SERVE Consultants, social lead-generation agency · Dallas</span></div></li>
+          <li><span class="when">2014 — 2015</span><div><b>Franchisee</b><span>Dr. Smart Phones · Carrollton, TX</span></div></li>
+          <li><span class="when">2011 — 2015</span><div><b>Owner &amp; Partner</b><span>Liberty Tax Service · Frisco, TX. Top first-year location, revenue up 110% in 2012, sold in 2015.</span></div></li>
+          <li><span class="when">2006 — 2010</span><div><b>BBA, Marketing &amp; Management</b><span>Abilene Christian University</span></div></li>
         </ol>
       </div>
     </div>
@@ -327,9 +368,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <section id="contact" class="contact">
     <div class="wrap">
       <p class="label">Contact</p>
-      <h2>Let’s move capital<br>without <em>borders.</em></h2>
+      <h2>Let’s put value back<br>in people’s <em>hands.</em></h2>
       <div class="links">
         <a class="btn primary" href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">Message me on LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn ghost" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
       <form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" id="contact-form">
         <input type="hidden" name="form-name" value="contact">
@@ -338,7 +380,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
         <div class="field full"><label for="f-topic">Topic</label>
           <select id="f-topic" name="topic">
-            <option>Investment or partnership</option>
+            <option>QDN partnership or Lifecycle Store</option>
+            <option>Investment</option>
             <option>Advisory</option>
             <option>Speaking invitation</option>
             <option>Something else</option>
@@ -355,14 +398,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <script>
 (function(){
-  // Real offers from the Buyback Radar scrape (iPhone 18 Pro Max)
-  var offers=[["Cell Tech",902],["GadgetPickup",901],["Buyback Surgeon",901],["BuyBackWorld",890],["ItsWorthMore",885],["GadgetGone",865]];
-  var max=offers[0][1], ol=document.getElementById("rows");
-  offers.forEach(function(o,i){
-    var li=document.createElement("li");
-    li.innerHTML='<span class="rk">'+String(i+1).padStart(2,"0")+'</span><div><div>'+o[0]+'</div><div class="bar"><i style="width:'+(o[1]/max*100).toFixed(1)+'%;animation-delay:'+(i*.07)+'s"></i></div></div><span class="px">$'+o[1]+'</span>';
-    ol.appendChild(li);
-  });
+  // Count up the idle-device figure once; the final number is already in the HTML.
+  var el=document.getElementById("count"), target=5e9;
+  if(el && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var t0=null, plus=el.querySelector("span").outerHTML;
+    function step(t){ if(!t0)t0=t; var k=Math.min((t-t0)/1600,1), e=1-Math.pow(1-k,3);
+      el.innerHTML=Math.round(target*e).toLocaleString("en-US")+plus; if(k<1)requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
 
   // Netlify Forms: submit in place; without script the form posts to /thanks/
   var f=document.getElementById("contact-form"), st=document.getElementById("f-status");
