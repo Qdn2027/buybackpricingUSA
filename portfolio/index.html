@@ -78,7 +78,7 @@ header.top.scrolled{border-color:var(--line)}
 .foot-sig .jjk{font-size:clamp(26px,3.4vw,36px);margin-top:-4px}
 .foot-sig .name{font-size:clamp(13px,1.6vw,16px)!important;font-weight:400!important;letter-spacing:.34em!important;padding-left:.34em!important;color:var(--ink-2)}
 .top nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
-.top nav a{text-decoration:none;font-size:15px;color:var(--ink-2);transition:color .2s}
+.top nav a{white-space:nowrap;text-decoration:none;font-size:15px;color:var(--ink-2);transition:color .2s}
 .top nav a:hover{color:var(--ink)}
 .clock{color:var(--ink-2)}
 .icon-btn{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
@@ -87,7 +87,9 @@ header.top.scrolled{border-color:var(--line)}
 .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
 .btn.sm{padding:10px 14px;font-size:14px}
 .btn .arr{transition:transform .2s}.btn:hover .arr{transform:translateX(3px)}
-@media (max-width:980px){.top nav,.clock{display:none}}
+@media (max-width:1320px){.clock{display:none}}
+.clock{white-space:nowrap}
+@media (max-width:1180px){.top nav{display:none}}
 
 /* hero */
 .hero{padding-block:clamp(40px,7vw,72px) clamp(48px,7vw,88px)}
@@ -451,7 +453,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <button class="icon-btn" id="theme" type="button" aria-label="Switch light or dark theme">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
     </button>
-    <a class="btn sm" href="#contact">Apply</a>
+    <a class="btn sm" href="#contact">Speak with Johnathan</a>
   </div>
 </header>
 
@@ -471,7 +473,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="hero-row rise d3">
       <p class="lede">Then we attract <b>the clients that pull you into action</b>: the ones you’re excited to wake up and serve. You grow your business by <b>growing your presence</b> and spreading your light. I work with founders who have a product, service or unique solution and are generating over $20,000 a month, and I bring 15 years as a founder, operator and advisor across the US, Europe and Asia.</p>
       <div class="hero-cta">
-        <a class="btn" href="#contact">Apply for a free intro interview <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn" href="#contact">Speak with Johnathan <span class="arr" aria-hidden="true">→</span></a>
         <a class="ul" href="#how">See how I help</a>
       </div>
       <p class="signoff" aria-label="Johnathan J. King"><svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></p>
@@ -721,7 +723,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
               <li><span class="mono acc">03</span><div><b>Execution</b><p>Want help making it happen? Hire me on a monthly engagement. Prefer to run it yourself? Add a few hours of consulting when you need it.</p></div><span class="mono dim">Monthly or hourly</span></li>
             </ol>
           </div>
-          <a class="btn" href="#contact" style="margin-top:28px">Apply for a free intro interview <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="#contact" style="margin-top:28px">Speak with Johnathan <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
