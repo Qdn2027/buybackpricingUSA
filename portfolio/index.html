@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Johnathan King</title>
+<title>Johnathan J. King</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Johnathan King: go-to-market strategist, global and startup consultant, founder coach. Founder & CEO of QDN, founder of XB Bridge.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Johnathan King · GTM, consulting and founder coaching">
+<meta property="og:title" content="Johnathan J. King · GTM, consulting and founder coaching">
 <meta property="og:description" content="I help founders take products to market across borders, and break through the barriers they can't see.">
 <meta property="og:image" content="images/johnathan-king.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Mrs+Saint+Delafield&display=swap">
 <style>
 /* Layout: paper-toned operator portfolio. Numbered sections, two-tone headlines, a work index with a detail panel, a career timeline drawn to scale, a record grid, a photo field journal. */
 :root{
@@ -53,7 +53,25 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;backgroun
 header.top.scrolled{border-color:var(--line)}
 .top .wrap{display:flex;align-items:center;gap:20px;padding-block:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px;letter-spacing:-.01em;margin-right:auto}
-.brand svg{width:24px;height:24px}
+.brand svg{width:26px;height:26px}
+.sig{font-family:"Mrs Saint Delafield","Brush Script MT","Segoe Script",cursive;font-weight:400;letter-spacing:0;line-height:1;text-transform:none}
+.brand .sig{font-size:30px;margin-top:6px;white-space:nowrap}
+.btn.sm{white-space:nowrap}
+@media (max-width:440px){.top .btn.sm{display:none}.brand .sig{font-size:26px}}
+.hero-sig{display:none}
+@media (min-width:900px){
+  .hero{position:relative}
+  .hero-sig{display:flex;flex-direction:column;align-items:center;gap:6px;position:absolute;right:max(40px,env(safe-area-inset-right,0px));top:clamp(250px,23vw,290px);transform:rotate(-5deg);color:var(--ink)}
+  .hero-sig .sig{font-size:clamp(50px,5.4vw,72px)}
+  .hero-sig .mono{color:var(--ink-2);transform:rotate(6deg)}
+  .hero-row .signoff{display:none}
+}
+.signoff{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--ink)}
+.signoff .sig{font-size:44px}
+.signoff svg{width:28px;height:28px;color:var(--ink-2)}
+.foot-sig{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,20px);padding-block:clamp(36px,6vw,64px) 0;color:var(--ink);overflow:hidden}
+.foot-sig .sig{font-size:clamp(56px,11vw,136px);white-space:nowrap}
+.foot-sig svg{width:clamp(36px,5vw,60px);height:auto;color:var(--ink)}
 .top nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 .top nav a{text-decoration:none;font-size:15px;color:var(--ink-2);transition:color .2s}
 .top nav a:hover{color:var(--ink)}
@@ -301,9 +319,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <header class="top" id="hdr">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Johnathan King, home">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 18 L12 4 L20 18" stroke="currentColor" stroke-width="1.6"/><path d="M8 18 L12 11 L16 18" stroke="var(--accent)" stroke-width="1.6"/><circle cx="12" cy="4" r="1.8" fill="var(--accent)"/></svg>
-      Johnathan King
+    <a class="brand" href="#top" aria-label="Johnathan J. King, home">
+      <svg class="crown" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17 L5.2 8.2 L9 11.8 L12 5.5 L15 11.8 L18.8 8.2 L20 17 Z" fill="var(--accent-soft)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M4.5 20 H19.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="5.1" cy="7.4" r="1.2" fill="var(--accent)"/><circle cx="12" cy="4.6" r="1.2" fill="var(--accent)"/><circle cx="18.9" cy="7.4" r="1.2" fill="var(--accent)"/></svg>
+      <span class="sig">Johnathan J. King</span>
     </a>
     <nav aria-label="Main"><ul>
       <li><a href="#work">Work</a></li>
@@ -324,6 +342,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="hero-wrap">
   <div class="wrap hero">
     <p class="eyebrow mono rise"><span class="acc"><span>GTM strategy</span><span>Global consulting</span><span>Startups</span><span>Founder coaching</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
+    <div class="hero-sig rise d2" aria-hidden="true"><span class="sig">Johnathan J. King</span><span class="mono">Founder · Advisor · Coach</span></div>
     <h1 class="rise d1">I take founders’ products to market, <span class="hl">across borders.</span></h1>
     <p class="see mono rise d2">See →
       <a class="ul" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">QDN</a>
@@ -345,6 +364,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <a class="btn" href="#contact">Book a 30 min call <span class="arr" aria-hidden="true">→</span></a>
         <a class="ul" href="#work">See the work</a>
       </div>
+      <p class="signoff" aria-label="Signed, Johnathan J. King"><span class="sig">Johnathan J. King</span></p>
       <p class="engaged mono"><b>Engaged in →</b><span id="city-list">Dallas · Houston · Oakland · Granada · London · Monaco · Limassol · Istanbul · Bangkok · Singapore · Tokyo</span></p>
     </div>
   </div>
@@ -598,6 +618,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="talk-grid">
         <div class="talk-side">
           <p>Taking a product to a new market, stuck at a growth ceiling, or looking for the right partner? Send a few lines and I’ll reply within two business days.</p>
+          <p class="signoff"><svg class="crown" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17 L5.2 8.2 L9 11.8 L12 5.5 L15 11.8 L18.8 8.2 L20 17 Z" fill="var(--accent-soft)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M4.5 20 H19.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="5.1" cy="7.4" r="1.2" fill="var(--accent)"/><circle cx="12" cy="4.6" r="1.2" fill="var(--accent)"/><circle cx="18.9" cy="7.4" r="1.2" fill="var(--accent)"/></svg><span class="sig">Johnathan J. King</span></p>
           <ul class="ways mono">
             <li><span class="dim">LinkedIn</span><a href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">/in/johnathanking1 ↗</a></li>
             <li><span class="dim">QDN</span><a href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com ↗</a></li>
@@ -629,7 +650,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr">2026</span> Johnathan King</span><span class="mono">GTM · Consulting · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
+<footer><div class="foot-sig" aria-hidden="true"><svg class="crown" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17 L5.2 8.2 L9 11.8 L12 5.5 L15 11.8 L18.8 8.2 L20 17 Z" fill="var(--accent-soft)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M4.5 20 H19.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="5.1" cy="7.4" r="1.2" fill="var(--accent)"/><circle cx="12" cy="4.6" r="1.2" fill="var(--accent)"/><circle cx="18.9" cy="7.4" r="1.2" fill="var(--accent)"/></svg><span class="sig">Johnathan J. King</span></div><div class="wrap"><span>© <span id="yr">2026</span> Johnathan J. King</span><span class="mono">GTM · Consulting · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
 
 <script>
 (function(){
