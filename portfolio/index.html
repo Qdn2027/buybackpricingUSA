@@ -185,6 +185,15 @@ section.band{background:var(--paper-2)}
 .form .status{grid-column:1/-1}
 .ebook-dl{margin-top:2px}
 .form-note{font-size:14px;color:var(--ink-2);padding:10px 12px;border-radius:4px;background:var(--accent-soft)}
+.partners{display:flex;flex-wrap:wrap;gap:10px}
+.ptile{display:grid;gap:6px;align-content:center;justify-items:start;min-height:72px;padding:12px 16px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#1D1C1A;text-decoration:none;transition:transform .2s,border-color .2s}
+.ptile:hover{transform:translateY(-2px);border-color:var(--accent)}
+.ptile img{height:26px;width:auto}
+.ptile .pname{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.ptile .mono{font-size:11px;color:#6E6A62}
+.ptile.dark{background:#0D1B2A;border-color:#0D1B2A}
+.ptile.dark .mono{color:#C9D3DE}
+.partner-row{margin-top:14px}
 .client-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
 
 /* about */
@@ -494,8 +503,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 1.5V4M15 1.5V4M9 20v2.5M15 20v2.5M1.5 9H4M1.5 15H4M20 9h2.5M20 15h2.5"/></svg>
           <p class="mono dim">04 / AI &amp; automation</p>
           <h3>Automate the work that slows you down</h3>
-          <p class="body">AI automation, business systems and integrations. Together with my partner Ayhan Güngör, our team designs and deploys high-level solutions for any industry, so you spend your time on clients, not admin.</p>
-          <div class="links mono"><a href="https://ayhangungor.com" target="_blank" rel="noopener">In partnership with ayhangungor.com ↗</a></div>
+          <p class="body">AI automation, business systems and integrations. With my partners Ayhan Güngör and, in Spain, Cinkit, our team designs and deploys high-level solutions for any industry, so you spend your time on clients, not admin.</p>
+          <div class="links mono"><a href="https://ayhangungor.com" target="_blank" rel="noopener">ayhangungor.com ↗</a><a href="https://cinkit.com" target="_blank" rel="noopener">cinkit.com ↗</a></div>
         </article>
       </div>
 
@@ -511,6 +520,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div class="client-row">
           <p class="mono dim">Current clients</p>
           <div class="logos"><a href="https://myasolutions.org" target="_blank" rel="noopener" title="mYa Solutions"><img src="images/mya-logo.jpg" alt="mYa Solutions" width="264" height="264"></a><a href="https://www.wjohnsonconsulting.com" target="_blank" rel="noopener" title="W Johnson Consulting" class="wide"><img src="images/wjc-logo.png" alt="W Johnson Consulting" width="468" height="272"></a><a href="https://www.coffeyandsons.com" target="_blank" rel="noopener" title="Coffey &amp; Sons" class="wide dark"><img src="images/coffey-logo.jpg" alt="Coffey &amp; Sons" width="720" height="118"></a></div>
+        </div>
+        <div class="client-row partner-row">
+          <p class="mono dim">Partners</p>
+          <div class="partners">
+            <a href="https://ayhangungor.com" target="_blank" rel="noopener" class="ptile"><span class="pname">Ayhan Güngör</span><span class="mono dim">AI &amp; integrations</span></a>
+            <a href="https://cinkit.com" target="_blank" rel="noopener" class="ptile dark"><img src="images/cinkit-logo.svg" alt="Cinkit" width="110" height="34"><span class="mono dim">AI integration · Spain</span></a>
+            <a href="https://www.gohighlevel.com/?fp_ref=serve100" target="_blank" rel="sponsored noopener" class="ptile dark"><img src="images/hl-logo.svg" alt="HighLevel" width="172" height="38"><span class="mono">CRM &amp; automation</span></a>
+          </div>
         </div>
       </div>
     </div>
