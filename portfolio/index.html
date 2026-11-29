@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Johnathan King</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Johnathan King: tech founder, investor and advisor bridging traditional finance and blockchain-powered capital markets.">
+<meta name="description" content="Johnathan King: founder of Fingerprint (maker of Flow), investor and advisor bridging traditional finance and blockchain-powered capital markets.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Johnathan King · Tech Founder, Investor, Advisor">
 <meta property="og:description" content="Bridging the gap between tradFi and blockchain-powered capital markets.">
@@ -108,6 +108,20 @@ section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
 .logo-card img{width:min(100%,440px);mix-blend-mode:multiply}
 .logo-card::after{content:"";position:absolute;inset:auto -20% -60% -20%;height:70%;background:radial-gradient(closest-side,rgba(47,69,255,.16),transparent);pointer-events:none}
 
+.product{display:grid;gap:4px;margin-top:24px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;max-width:460px;transition:border-color .2s, transform .2s}
+.product:hover{border-color:var(--accent);transform:translateY(-2px)}
+.product .pname{font:600 26px/1.1 var(--display);letter-spacing:-.02em;margin-top:6px}
+.product:hover .arrow{transform:translate(2px,-2px)}
+.product .purl{font:500 14px var(--mono);color:var(--accent)}
+.product .pdesc{font-size:15px;margin-top:6px;justify-self:start}
+.logo-note{position:absolute;left:16px;bottom:14px;font:500 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#5B6270;z-index:1}
+.site-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:24px;aspect-ratio:16/10;max-width:100%;padding:clamp(20px,4vw,36px);border-radius:18px;background:var(--fg);color:var(--bg);text-decoration:none;overflow:hidden;transition:transform .3s}
+.site-card .label{color:color-mix(in srgb,var(--bg) 65%,transparent)}
+.site-card .domain{font:800 clamp(36px,6vw,72px)/.95 var(--display);letter-spacing:-.04em;overflow-wrap:anywhere}
+.site-card .domain span{color:var(--accent)}
+.site-card .go{position:absolute;top:clamp(20px,4vw,36px);right:clamp(20px,4vw,36px);font-size:24px;transition:transform .3s}
+.site-card:hover{transform:translateY(-3px)}
+.site-card:hover .go{transform:translate(4px,-4px)}
 .board{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0;box-shadow:0 24px 60px -32px color-mix(in srgb,var(--fg) 35%,transparent);margin:0}
 .board-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .board-top strong{font:600 16px/1.2 var(--display)}
@@ -204,7 +218,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </div>
     <figure class="portrait rise d1">
       <img src="images/johnathan-king.jpg" alt="Johnathan King in a navy blazer" width="800" height="800">
-      <figcaption><span>Founder, MAIV</span><span>ES · EU</span></figcaption>
+      <figcaption><span>Founder, Fingerprint</span><span>ES · EU</span></figcaption>
     </figure>
   </div>
 
@@ -214,13 +228,33 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
       <article class="venture">
         <div class="copy">
-          <p class="label">Founder</p>
-          <h3>MAIV</h3>
-          <p>Building infrastructure that connects traditional finance with blockchain-powered capital markets, opening private equity and cross-border payments to faster settlement and global investors. <span class="ph">Add a line on what MAIV launched or achieved.</span></p>
-          <ul class="tags"><li>Capital markets</li><li>Private equity</li><li>Cross-border payments</li><li>Blockchain</li></ul>
-          <a class="btn ghost" href="#contact">Talk about MAIV <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="label">Founder · Formerly MAIV</p>
+          <h3>Fingerprint</h3>
+          <p>A real-world asset (RWA) project that grew out of MAIV, connecting traditional finance with blockchain-powered capital markets to bring liquidity and global access to private equity and cross-border payments.</p>
+          <a class="product" href="https://flowonbase.com" target="_blank" rel="noopener">
+            <span class="label">Flagship product</span>
+            <span class="pname">Flow <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="purl">flowonbase.com</span>
+            <span class="pdesc ph">Add one sentence on what Flow does for its users.</span>
+          </a>
+          <ul class="tags"><li>Real-world assets</li><li>Private equity</li><li>Cross-border payments</li><li>Blockchain</li></ul>
+          <a class="btn ghost" href="#contact">Talk about Fingerprint <span class="arrow" aria-hidden="true">→</span></a>
         </div>
-        <div class="logo-card"><img src="images/maiv-logo.png" alt="MAIV logo" width="1400" height="349"></div>
+        <div class="logo-card"><img src="images/maiv-logo.png" alt="MAIV logo" width="1400" height="349"><span class="logo-note">MAIV, now Fingerprint</span></div>
+      </article>
+
+      <article class="venture">
+        <div class="copy">
+          <p class="label">Founder</p>
+          <h3>XB Bridge</h3>
+          <p><span class="ph">One or two sentences on what XB Bridge does, who it serves and where it stands today.</span></p>
+          <a class="btn ghost" href="https://xbbridge.com" target="_blank" rel="noopener">Visit xbbridge.com <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <a class="site-card" href="https://xbbridge.com" target="_blank" rel="noopener" aria-label="Open xbbridge.com">
+          <span class="label">Live site</span>
+          <span class="domain">xbbridge<span>.com</span></span>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
       </article>
 
       <article class="venture">
@@ -280,7 +314,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           </div>
         </div>
         <ol class="xp" aria-label="Experience and education">
-          <li><span class="when ph">Year — Now</span><div><b>Founder</b><span>MAIV</span></div></li>
+          <li><span class="when ph">Year — Now</span><div><b>Founder</b><span>Fingerprint (formerly MAIV) · maker of Flow</span></div></li>
+          <li><span class="when ph">Year — Now</span><div><b>Founder</b><span>XB Bridge</span></div></li>
           <li><span class="when">2025 — Now</span><div><b>Founder</b><span>iPhone Buyback Radar USA</span></div></li>
           <li><span class="when ph">Year — Now</span><div><b>Investor &amp; advisor</b><span class="ph">Companies you back or advise</span></div></li>
           <li><span class="when ph">Year</span><div><b class="ph">Degree</b><span>Abilene Christian University</span></div></li>
