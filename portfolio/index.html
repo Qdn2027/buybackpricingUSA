@@ -376,7 +376,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <button class="icon-btn" id="theme" type="button" aria-label="Switch light or dark theme">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
     </button>
-    <a class="btn sm" href="#contact">Book a call</a>
+    <a class="btn sm" href="#contact">Apply</a>
   </div>
 </header>
 
@@ -396,7 +396,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="hero-row rise d3">
       <p class="lede">Bring me the problem. I give you back <b>a clear plan</b> and <b>introductions to the right people</b> to make it happen. I work with founders on go-to-market, partnerships, fundraising and the barriers that stall growth, drawing on 15 years as a founder, operator and advisor across the US, Europe and Asia.</p>
       <div class="hero-cta">
-        <a class="btn" href="#contact">Book a 30 min call <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn" href="#contact">Apply for a free intro interview <span class="arr" aria-hidden="true">→</span></a>
         <a class="ul" href="#how">See how I help</a>
       </div>
       <p class="signoff" aria-label="Johnathan J. King"><svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></p>
@@ -619,12 +619,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <div class="engage">
             <p class="mono dim">How we work together</p>
             <ol>
-              <li><span class="mono acc">01</span><div><b>Intro interview</b><p>We talk through you, your business and what’s in the way. If I can help, I’ll tell you how. If I can’t, I’ll tell you that too.</p></div><span class="mono dim">Start here</span></li>
+              <li><span class="mono acc">01</span><div><b>Free intro interview</b><p>Apply below. If it looks like a fit, we talk through you, your business and what’s in the way. If I can help, I’ll tell you how. If I can’t, I’ll tell you that too.</p></div><span class="mono acc">Free · by application</span></li>
               <li><span class="mono acc">02</span><div><b>The Blueprint</b><p>A clear plan for your problem: what to do, in what order, and who to bring in. Yours to keep and run with.</p></div><span class="mono dim">One-time fee</span></li>
               <li><span class="mono acc">03</span><div><b>Execution</b><p>Want help making it happen? Hire me on a monthly engagement. Prefer to run it yourself? Add a few hours of consulting when you need it.</p></div><span class="mono dim">Monthly or hourly</span></li>
             </ol>
           </div>
-          <a class="btn" href="#contact" style="margin-top:28px">Book your intro interview <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="#contact" style="margin-top:28px">Apply for a free intro interview <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -667,7 +667,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <h2>Let’s <span>talk.</span></h2>
       <div class="talk-grid">
         <div class="talk-side">
-          <p>Tell me what you’re building and where you’re stuck: a new market, the right partner, a round to raise, or a ceiling you can’t get past. I’ll reply within two business days.</p>
+          <p>The intro interview is free. Apply with a few lines about what you’re building and where you’re stuck: a new market, the right partner, a round to raise, or a ceiling you can’t get past. I read every application and reply within two business days.</p>
           <p class="signoff"><svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></p>
           <ul class="ways mono">
             <li><span class="dim">LinkedIn</span><a href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">/in/johnathanking1 ↗</a></li>
@@ -681,6 +681,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <p class="hp"><label>Leave this empty <input name="bot-field" id="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <div class="field-in"><label class="mono" for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
           <div class="field-in"><label class="mono" for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field-in"><label class="mono" for="f-company">Company or website</label><input id="f-company" name="company" autocomplete="organization"></div>
+          <div class="field-in"><label class="mono" for="f-stage">Stage</label><select id="f-stage" name="stage"><option>Idea or pre-launch</option><option>Early revenue</option><option>Growing and scaling</option><option>Established business</option></select></div>
           <div class="field-in full"><label class="mono" for="f-topic">I’m interested in</label>
             <select id="f-topic" name="topic">
               <option>Intro interview</option>
@@ -692,8 +694,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
               <option>Speaking invitation</option>
               <option>Something else</option>
             </select></div>
-          <div class="field-in full"><label class="mono" for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea></div>
-          <button class="btn" type="submit">Send message <span class="arr" aria-hidden="true">→</span></button>
+          <div class="field-in full"><label class="mono" for="f-msg">What are you building, and where are you stuck?</label><textarea id="f-msg" name="message" required></textarea></div>
+          <button class="btn" type="submit">Send application <span class="arr" aria-hidden="true">→</span></button>
           <p class="status" id="f-status" role="status"></p>
         </form>
       </div>
@@ -795,7 +797,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     e.preventDefault();
     var btn=f.querySelector("button"); btn.disabled=true; st.className="status"; st.textContent="Sending…";
     fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
-      .then(function(r){ if(!r.ok) throw 0; f.reset(); st.className="status ok"; st.textContent="Thanks. Your message was sent and I’ll reply soon."; })
+      .then(function(r){ if(!r.ok) throw 0; f.reset(); st.className="status ok"; st.textContent="Thanks. Your application was sent. I’ll reply within two business days."; })
       .catch(function(){ st.textContent="That didn’t send. Check your connection and try again, or message me on LinkedIn."; })
       .finally(function(){ btn.disabled=false; });
   });
