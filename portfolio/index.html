@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Johnathan King</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Johnathan King builds data-driven web products. Selected work, background and contact.">
+<meta name="description" content="Johnathan King: tech founder, investor and advisor bridging traditional finance and blockchain-powered capital markets.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Johnathan King">
-<meta property="og:description" content="Selected work, background and contact.">
+<meta property="og:title" content="Johnathan King · Tech Founder, Investor, Advisor">
+<meta property="og:description" content="Bridging the gap between tradFi and blockchain-powered capital markets.">
+<meta property="og:image" content="images/johnathan-king.jpg">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#EDEFF3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1218" media="(prefers-color-scheme: dark)">
@@ -17,10 +18,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: one wide column, oversized name as the hero, work as full-width rows that open on hover, a live "price board" as the signature detail. */
+/* Layout: oversized name beside a portrait, then ventures (MAIV first), a stage photo for speaking, background, and a contact form. */
 :root{
   --bg:#EDEFF3; --surface:#F7F8FA; --fg:#14171F; --muted:#5B6270; --line:#CDD2DB;
-  --accent:#2F45FF; --accent-ink:#FFFFFF; --good:#0E8A5F;
+  --accent:#2F45FF; --accent-ink:#FFFFFF; --good:#0E8A5F; --logo-bg:#FAFAFA;
   --display:"Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
   --body:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -28,48 +29,58 @@
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0F1218; --surface:#171B23; --fg:#E9ECF2; --muted:#949BAA; --line:#2A303C;
-  --accent:#7D8CFF; --accent-ink:#0F1218; --good:#4FD39F; color-scheme:dark}}
+  --accent:#7D8CFF; --accent-ink:#0F1218; --good:#4FD39F; --logo-bg:#EEF0F3; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0F1218; --surface:#171B23; --fg:#E9ECF2; --muted:#949BAA; --line:#2A303C;
-  --accent:#7D8CFF; --accent-ink:#0F1218; --good:#4FD39F; color-scheme:dark}
+  --accent:#7D8CFF; --accent-ink:#0F1218; --good:#4FD39F; --logo-bg:#EEF0F3; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 .wrap{max-width:var(--maxw);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 @media (min-width:720px){.wrap{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px))}}
-.label{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.label{font:500 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+p{margin:0}
 
-/* placeholder chip: text you still need to replace */
+/* text still to replace */
 .ph{border-bottom:1.5px dashed var(--accent);color:var(--muted)}
 
 /* nav */
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
 .mark{font:800 18px/1 var(--display);text-decoration:none;letter-spacing:-.02em}
 .mark span{color:var(--accent)}
 nav ul{display:flex;gap:clamp(14px,3vw,32px);list-style:none;margin:0;padding:0}
 nav a{text-decoration:none;font-size:15px;color:var(--muted);transition:color .2s}
 nav a:hover{color:var(--fg)}
+@media (max-width:420px){nav li.opt{display:none}}
 
 /* hero */
-.hero{padding-block:clamp(56px,10vw,120px) clamp(40px,6vw,72px)}
+.hero{display:grid;gap:clamp(28px,5vw,56px);padding-block:clamp(48px,8vw,104px) clamp(48px,6vw,80px);align-items:end}
+@media (min-width:900px){.hero{grid-template-columns:1fr 340px}}
 .hero .label{display:flex;align-items:center;gap:10px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 0 0 var(--good);animation:pulse 2.4s infinite}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--good);flex:none;animation:pulse 2.4s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--good) 60%,transparent)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
-.name{font-weight:800;font-size:clamp(56px,13vw,184px);line-height:.88;letter-spacing:-.045em;margin-top:28px}
+.name{font-weight:800;font-size:clamp(56px,11.5vw,168px);line-height:.88;letter-spacing:-.045em;margin-top:24px}
 .name .l{display:block}
-.name .l:last-child{padding-left:clamp(0px,9vw,140px)}
+.name .l:last-child{padding-left:clamp(0px,7vw,110px)}
 .name em{font-style:normal;color:var(--accent)}
-.intro{display:grid;gap:28px;margin-top:clamp(36px,5vw,56px);align-items:end}
-@media (min-width:860px){.intro{grid-template-columns:1.4fr 1fr}}
-.intro p{margin:0;font-size:clamp(19px,2.1vw,24px);line-height:1.45;max-width:34ch}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;font:600 15px/1 var(--body);text-decoration:none;border:1px solid var(--fg);transition:transform .2s, background .2s, color .2s}
+.roles{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:28px;font:600 clamp(18px,2vw,22px)/1.2 var(--display)}
+.roles span+span::before{content:"/";color:var(--accent);margin-right:18px;font-weight:400}
+.thesis{margin-top:20px;font-size:clamp(18px,1.9vw,21px);line-height:1.5;max-width:46ch;color:var(--muted)}
+.thesis b{color:var(--fg);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.portrait{position:relative;margin:0;max-width:420px;width:100%}
+.portrait img{aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:18px;width:100%}
+.portrait figcaption{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;gap:8px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:500 12px/1.3 var(--mono);letter-spacing:.04em}
+.portrait figcaption span:last-child{color:var(--muted)}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;font:600 15px/1 var(--body);text-decoration:none;border:1px solid var(--fg);background:transparent;color:var(--fg);transition:transform .2s, background .2s, color .2s}
 .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .btn:hover{transform:translateY(-2px)}
 .btn.ghost:hover{background:var(--fg);color:var(--bg)}
@@ -80,18 +91,24 @@ section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
 .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
 .sec-head h2{font-size:clamp(34px,5vw,56px);font-weight:600;letter-spacing:-.03em}
 
-/* featured project */
-.feature{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
-@media (min-width:900px){.feature{grid-template-columns:1fr 1.05fr}}
-.feature h3{font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.02em;line-height:1.1}
-.feature p{color:var(--muted);max-width:52ch}
-.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 24px}
+/* venture blocks */
+.venture{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
+@media (min-width:900px){.venture{grid-template-columns:1fr 1.05fr}}
+.venture + .venture{margin-top:clamp(56px,8vw,96px);padding-top:clamp(56px,8vw,96px);border-top:1px dashed var(--line)}
+.venture h3{font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin-top:10px}
+.venture .copy > p:not(.label){color:var(--muted);max-width:52ch;margin-top:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
 .tags li{font:500 12px/1 var(--mono);padding:7px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0 28px;padding:0;list-style:none}
-.facts b{display:block;font:600 clamp(26px,3vw,34px)/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0 0;padding:0;list-style:none}
+.facts b{display:block;font:600 clamp(24px,3vw,34px)/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .facts span{font-size:13px;color:var(--muted)}
+.venture .btn{margin-top:28px}
 
-.board{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0;box-shadow:0 24px 60px -32px color-mix(in srgb,var(--fg) 35%,transparent)}
+.logo-card{background:var(--logo-bg);border-radius:18px;aspect-ratio:16/10;display:grid;place-items:center;padding:clamp(24px,6vw,64px);position:relative;overflow:hidden;max-width:100%}
+.logo-card img{width:min(100%,440px);mix-blend-mode:multiply}
+.logo-card::after{content:"";position:absolute;inset:auto -20% -60% -20%;height:70%;background:radial-gradient(closest-side,rgba(47,69,255,.16),transparent);pointer-events:none}
+
+.board{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0;box-shadow:0 24px 60px -32px color-mix(in srgb,var(--fg) 35%,transparent);margin:0}
 .board-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .board-top strong{font:600 16px/1.2 var(--display)}
 .rows{list-style:none;margin:0;padding:0;font-variant-numeric:tabular-nums}
@@ -104,24 +121,24 @@ section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
 @keyframes grow{from{transform:scaleX(.15)}}
 .board-foot{margin-top:12px;font:400 12px/1.4 var(--mono);color:var(--muted)}
 
-/* project list */
-.list{list-style:none;margin:clamp(48px,6vw,72px) 0 0;padding:0;border-bottom:1px solid var(--line)}
-.item{border-top:1px solid var(--line)}
-.item a{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:24px 0;text-decoration:none;align-items:baseline}
-@media (min-width:720px){.item a{grid-template-columns:90px 1fr 1.2fr auto}}
-.item .yr{font:500 13px var(--mono);color:var(--muted)}
-.item h3{font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.02em;transition:transform .3s, color .3s}
-.item p{margin:0;color:var(--muted);font-size:15px;grid-column:1/-1}
-@media (min-width:720px){.item p{grid-column:auto}}
-.item .go{font-size:22px;transition:transform .3s;color:var(--muted)}
-.item a:hover h3{transform:translateX(8px);color:var(--accent)}
-.item a:hover .go{transform:rotate(-45deg);color:var(--accent)}
+/* speaking */
+.stage{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
+@media (min-width:860px){.stage{grid-template-columns:.9fr 1.1fr}}
+.stage figure{margin:0}
+.stage img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;width:100%}
+.stage blockquote{margin:0;font:400 clamp(24px,3vw,36px)/1.25 var(--display);letter-spacing:-.015em;text-wrap:balance}
+.talks{list-style:none;margin:32px 0 0;padding:0}
+.talks li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:16px 0;border-top:1px solid var(--line)}
+.talks li:last-child{border-bottom:1px solid var(--line)}
+.talks b{font-weight:600}
+.talks span{color:var(--muted);font-size:15px}
+.talks .when{font:500 13px/1.6 var(--mono);color:var(--muted);text-align:right}
 
 /* about */
 .about{display:grid;gap:clamp(32px,5vw,72px)}
 @media (min-width:900px){.about{grid-template-columns:1fr 1fr}}
-.about .lead{font:400 clamp(22px,2.6vw,30px)/1.35 var(--display);letter-spacing:-.01em;margin:0}
-.about .lead + p{color:var(--muted);max-width:55ch}
+.about .lead{font:400 clamp(22px,2.6vw,30px)/1.35 var(--display);letter-spacing:-.01em}
+.about .lead + p{color:var(--muted);max-width:55ch;margin-top:20px}
 .xp{list-style:none;margin:0;padding:0}
 .xp li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
 .xp li:last-child{border-bottom:1px solid var(--line)}
@@ -130,27 +147,29 @@ section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
 .xp span{color:var(--muted);font-size:15px}
 .skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:28px 0 0}
 .skills li{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:14px}
+.reach{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+.reach b{display:block;font:600 28px/1 var(--display);font-variant-numeric:tabular-nums}
+.reach span{font-size:13px;color:var(--muted)}
 
 /* contact */
-.contact h2{font-size:clamp(44px,9vw,128px);font-weight:800;letter-spacing:-.045em;line-height:.92}
-.contact h2 a{text-decoration:none;background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 6px no-repeat;transition:background-size .5s}
-.contact h2 a:hover{background-size:100% 6px}
+.contact h2{font-size:clamp(44px,9vw,128px);font-weight:800;letter-spacing:-.045em;line-height:.92;margin-top:20px}
+.contact h2 em{font-style:normal;color:var(--accent)}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
 .form{display:grid;gap:16px;margin-top:48px;max-width:720px}
 @media (min-width:720px){.form{grid-template-columns:1fr 1fr}.form .full{grid-column:1/-1}}
 .field{display:grid;gap:8px;min-width:0}
 .field label{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.field input,.field textarea{width:100%;font:400 16px/1.5 var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:border-color .2s}
-.field input:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.field input,.field textarea,.field select{width:100%;font:400 16px/1.5 var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:border-color .2s}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
 .field textarea{min-height:140px;resize:vertical}
 .form .btn{justify-self:start;cursor:pointer}
-.status{margin:0;font-size:15px;color:var(--muted);align-self:center}
+.status{font-size:15px;color:var(--muted);align-self:center}
 .status.ok{color:var(--good)}
 .hp{position:absolute;left:-9999px}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:24px;font-size:14px;color:var(--muted)}
 
-/* gentle entrance from a visible resting state */
+/* entrance from a visible resting state */
 .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}
 @keyframes rise{from{transform:translateY(14px);opacity:.4}}
@@ -163,7 +182,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="wrap">
     <a class="mark" href="#top">JK<span>.</span></a>
     <nav aria-label="Main"><ul>
-      <li><a href="#work">Work</a></li>
+      <li><a href="#ventures">Ventures</a></li>
+      <li class="opt"><a href="#speaking">Speaking</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
@@ -172,35 +192,48 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <main id="top">
   <div class="wrap hero">
-    <p class="label rise"><span class="dot" aria-hidden="true"></span>Open to new projects · USA</p>
-    <h1 class="name rise d1"><span class="l">Johnathan</span><span class="l">King<em>.</em></span></h1>
-    <div class="intro rise d2">
-      <p>I build data-driven web products that help people make better decisions with their money. <span class="ph">Add your one-line pitch here.</span></p>
-      <div class="cta">
-        <a class="btn primary" href="#work">See my work <span class="arrow" aria-hidden="true">→</span></a>
+    <div>
+      <p class="label rise"><span class="dot" aria-hidden="true"></span>Granada, Spain · Hybrid &amp; remote</p>
+      <h1 class="name rise d1"><span class="l">Johnathan</span><span class="l">King<em>.</em></span></h1>
+      <p class="roles rise d2"><span>Tech founder</span><span>Investor</span><span>Advisor</span></p>
+      <p class="thesis rise d2">Bridging the gap between <b>traditional finance</b> and <b>blockchain-powered capital markets</b>, bringing liquidity, efficiency and global access to private equity and cross-border payments.</p>
+      <div class="cta rise d3">
+        <a class="btn primary" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
         <a class="btn ghost" href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
     </div>
+    <figure class="portrait rise d1">
+      <img src="images/johnathan-king.jpg" alt="Johnathan King in a navy blazer" width="800" height="800">
+      <figcaption><span>Founder, MAIV</span><span>ES · EU</span></figcaption>
+    </figure>
   </div>
 
-  <section id="work">
+  <section id="ventures">
     <div class="wrap">
-      <div class="sec-head"><h2>Selected work</h2><span class="label">2025 — 2026</span></div>
+      <div class="sec-head"><h2>Ventures</h2><p class="label">Building &amp; backing</p></div>
 
-      <article class="feature">
-        <div>
-          <p class="label">Featured · Product &amp; data</p>
+      <article class="venture">
+        <div class="copy">
+          <p class="label">Founder</p>
+          <h3>MAIV</h3>
+          <p>Building infrastructure that connects traditional finance with blockchain-powered capital markets, opening private equity and cross-border payments to faster settlement and global investors. <span class="ph">Add a line on what MAIV launched or achieved.</span></p>
+          <ul class="tags"><li>Capital markets</li><li>Private equity</li><li>Cross-border payments</li><li>Blockchain</li></ul>
+          <a class="btn ghost" href="#contact">Talk about MAIV <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="logo-card"><img src="images/maiv-logo.png" alt="MAIV logo" width="1400" height="349"></div>
+      </article>
+
+      <article class="venture">
+        <div class="copy">
+          <p class="label">Side project · Data product</p>
           <h3>iPhone Buyback Radar USA</h3>
-          <ul class="tags"><li>Python</li><li>Web scraping</li><li>GitHub Actions</li><li>Netlify</li></ul>
-          <p>A price-comparison site that shows sellers which buyback company pays the most for their iPhone, by model, storage and condition. Prices are scraped from the major buyback marketplaces and the site rebuilds and redeploys itself every week with no manual work.</p>
+          <p>A price-comparison site that shows sellers which buyback company pays the most for their iPhone, by model, storage and condition. Prices are scraped from the major marketplaces and the site rebuilds and redeploys itself every week.</p>
           <ul class="facts">
             <li><b>20+</b><span>buyers tracked</span></li>
             <li><b>Weekly</b><span>automatic refresh</span></li>
             <li><b>0</b><span>manual deploys</span></li>
           </ul>
-          <a class="btn ghost" href="#contact">Ask me about it <span class="arrow" aria-hidden="true">→</span></a>
         </div>
-
         <figure class="board" aria-label="Sample of the price board">
           <div class="board-top">
             <strong>iPhone 18 Pro Max · 256GB</strong>
@@ -210,37 +243,47 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <figcaption class="board-foot">Top offers, scrape of 9 Nov 2026</figcaption>
         </figure>
       </article>
+    </div>
+  </section>
 
-      <ul class="list">
-        <li class="item"><a href="#contact">
-          <span class="yr">2026</span><h3><span class="ph">Project name</span></h3>
-          <p>One sentence on the problem, what you built and the result.</p><span class="go" aria-hidden="true">→</span></a></li>
-        <li class="item"><a href="#contact">
-          <span class="yr">2025</span><h3><span class="ph">Project name</span></h3>
-          <p>One sentence on the problem, what you built and the result.</p><span class="go" aria-hidden="true">→</span></a></li>
-        <li class="item"><a href="#contact">
-          <span class="yr">2025</span><h3><span class="ph">Project name</span></h3>
-          <p>One sentence on the problem, what you built and the result.</p><span class="go" aria-hidden="true">→</span></a></li>
-      </ul>
+  <section id="speaking">
+    <div class="wrap">
+      <div class="sec-head"><h2>Speaking</h2><p class="label">Stages &amp; panels</p></div>
+      <div class="stage">
+        <figure><img src="images/waib-summit-monaco.jpg" alt="Johnathan King speaking on stage at WAIB Summit Monaco" width="1000" height="1500" loading="lazy"></figure>
+        <div>
+          <blockquote>I speak about tokenized private markets, liquidity, and moving money across borders.</blockquote>
+          <p class="label" style="margin-top:14px"><span class="ph">Or swap in a quote from one of your talks</span></p>
+          <ul class="talks">
+            <li><div><b>WAIB Summit Monaco</b><br><span>One Monte-Carlo · Speaker</span></div><span class="when">9–10 June</span></li>
+            <li><div><b class="ph">Event name</b><br><span>City · Panel or keynote</span></div><span class="when ph">Date</span></li>
+          </ul>
+          <a class="btn primary" href="#contact" style="margin-top:28px">Invite me to speak <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="about">
     <div class="wrap">
-      <div class="sec-head"><h2>About</h2><span class="label">Background</span></div>
+      <div class="sec-head"><h2>About</h2><p class="label">Background</p></div>
       <div class="about">
         <div>
-          <p class="lead">I like turning messy, scattered information into a clear answer people can act on.</p>
-          <p><span class="ph">Two or three sentences about you: what you do, the industries you know, and what you're looking for next. Copy the summary from your LinkedIn here.</span></p>
+          <p class="lead">I build and back companies that move capital faster, cheaper and across more borders.</p>
+          <p><span class="ph">Two or three sentences in your own words: how you got into fintech, what you invest in, and the kind of founders you advise.</span></p>
           <ul class="skills">
-            <li>Python</li><li>Data collection</li><li>Automation</li><li>Web development</li><li class="ph">Add a skill</li>
+            <li>Fintech</li><li>Tokenization</li><li>Private equity</li><li>Payments</li><li>Fundraising</li><li>Go-to-market</li>
           </ul>
+          <div class="reach">
+            <div><b>6,200+</b><span>LinkedIn followers</span></div>
+            <div><b>500+</b><span>connections</span></div>
+          </div>
         </div>
-        <ol class="xp" aria-label="Experience">
+        <ol class="xp" aria-label="Experience and education">
+          <li><span class="when ph">Year — Now</span><div><b>Founder</b><span>MAIV</span></div></li>
           <li><span class="when">2025 — Now</span><div><b>Founder</b><span>iPhone Buyback Radar USA</span></div></li>
-          <li><span class="when ph">Year — Year</span><div><b class="ph">Job title</b><span>Company · city</span></div></li>
-          <li><span class="when ph">Year — Year</span><div><b class="ph">Job title</b><span>Company · city</span></div></li>
-          <li><span class="when ph">Year</span><div><b class="ph">Degree or certificate</b><span>School</span></div></li>
+          <li><span class="when ph">Year — Now</span><div><b>Investor &amp; advisor</b><span class="ph">Companies you back or advise</span></div></li>
+          <li><span class="when ph">Year</span><div><b class="ph">Degree</b><span>Abilene Christian University</span></div></li>
         </ol>
       </div>
     </div>
@@ -249,7 +292,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <section id="contact" class="contact">
     <div class="wrap">
       <p class="label">Contact</p>
-      <h2 style="margin-top:20px">Let’s build<br>something <a href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">useful.</a></h2>
+      <h2>Let’s move capital<br>without <em>borders.</em></h2>
       <div class="links">
         <a class="btn primary" href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">Message me on LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
@@ -258,7 +301,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <p class="hp"><label>Leave this empty <input name="bot-field" id="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field full"><label for="f-msg">What can I help with?</label><textarea id="f-msg" name="message" required></textarea></div>
+        <div class="field full"><label for="f-topic">Topic</label>
+          <select id="f-topic" name="topic">
+            <option>Investment or partnership</option>
+            <option>Advisory</option>
+            <option>Speaking invitation</option>
+            <option>Something else</option>
+          </select></div>
+        <div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea></div>
         <button class="btn primary" type="submit">Send message <span class="arrow" aria-hidden="true">→</span></button>
         <p class="status" id="f-status" role="status"></p>
       </form>
@@ -278,7 +328,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     li.innerHTML='<span class="rk">'+String(i+1).padStart(2,"0")+'</span><div><div>'+o[0]+'</div><div class="bar"><i style="width:'+(o[1]/max*100).toFixed(1)+'%;animation-delay:'+(i*.07)+'s"></i></div></div><span class="px">$'+o[1]+'</span>';
     ol.appendChild(li);
   });
-  // Netlify Forms: submit in place, fall back to a normal POST if script fails
+
+  // Netlify Forms: submit in place; without script the form posts to /thanks/
   var f=document.getElementById("contact-form"), st=document.getElementById("f-status");
   f.addEventListener("submit",function(e){
     e.preventDefault();
