@@ -63,7 +63,8 @@ header.top.scrolled{border-color:var(--line)}
   .hero{position:relative}
   .hero-sig{display:flex;flex-direction:column;align-items:center;gap:14px;position:absolute;right:max(40px,env(safe-area-inset-right,0px));top:clamp(220px,20vw,250px);color:var(--ink)}
   .hero-sig .mark{width:112px;height:94px}
-  .hero-sig .name{font-size:15px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;padding-left:.34em}
+  .hero-sig .jjk{font-size:32px}
+  .hero-sig .rule{width:48px;height:1px;background:var(--line)}
   .hero-sig .mono{color:var(--ink-2)}
   .hero-row .signoff{display:none}
 }
@@ -73,6 +74,9 @@ header.top.scrolled{border-color:var(--line)}
 .foot-sig{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding-block:clamp(40px,6vw,72px) 0;color:var(--ink);overflow:hidden;text-align:center}
 .foot-sig .name{font-size:clamp(20px,3.4vw,34px);font-weight:300;letter-spacing:.32em;text-transform:uppercase;padding-left:.32em;white-space:normal}
 .foot-sig .mark{width:clamp(64px,8vw,96px);height:auto;color:var(--ink)}
+.jjk{font-family:"Jost","Helvetica Neue",Arial,sans-serif;font-weight:300;line-height:1;letter-spacing:.24em;padding-left:.24em;color:var(--ink)}
+.foot-sig .jjk{font-size:clamp(26px,3.4vw,36px);margin-top:-4px}
+.foot-sig .name{font-size:clamp(13px,1.6vw,16px)!important;font-weight:400!important;letter-spacing:.34em!important;padding-left:.34em!important;color:var(--ink-2)}
 .top nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 .top nav a{text-decoration:none;font-size:15px;color:var(--ink-2);transition:color .2s}
 .top nav a:hover{color:var(--ink)}
@@ -343,7 +347,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="hero-wrap">
   <div class="wrap hero">
     <p class="eyebrow mono rise"><span class="acc"><span>GTM strategy</span><span>Global consulting</span><span>Startups</span><span>Founder coaching</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
-    <div class="hero-sig rise d2" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span><span class="mono">Founder · Advisor · Coach</span></div>
+    <div class="hero-sig rise d2" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="jjk">JJK</span><span class="rule"></span><span class="mono">Founder · Advisor · Coach</span></div>
     <h1 class="rise d1">I take founders’ products to market, <span class="hl">across borders.</span></h1>
     <p class="see mono rise d2">See →
       <a class="ul" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">QDN</a>
@@ -651,7 +655,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </section>
 </main>
 
-<footer><div class="foot-sig" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></div><div class="wrap"><span>© <span id="yr">2026</span> Johnathan J. King</span><span class="mono">GTM · Consulting · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
+<footer><div class="foot-sig" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="jjk">JJK</span><span class="name">Johnathan J. King</span></div><div class="wrap"><span>© <span id="yr">2026</span> Johnathan J. King</span><span class="mono">GTM · Consulting · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
 
 <script>
 (function(){
