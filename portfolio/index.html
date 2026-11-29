@@ -19,17 +19,17 @@
 /* Layout: paper-toned operator portfolio. Numbered sections, two-tone headlines, a work index with a detail panel, a career timeline drawn to scale, a record grid, a photo field journal. */
 :root{
   --paper:#F4F2ED; --paper-2:#ECE9E2; --card:#FAF9F6; --ink:#1D1C1A; --ink-2:#76726A; --line:#DAD6CC;
-  --accent:#0B6E63; --accent-soft:#CFE5E0; --accent-ink:#FFFFFF; --gold:#C49A2C;
+  --accent:#0B6E63; --accent-soft:#CFE5E0; --accent-ink:#FFFFFF; --gold:#C49A2C; --violet:#6D3FD9; --violet-soft:#E7DEFB;
   --sans:"Geist", "Helvetica Neue", Arial, system-ui, sans-serif;
   --mono:"Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --maxw:1160px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --paper:#141513; --paper-2:#1A1B19; --card:#1E1F1C; --ink:#ECEAE4; --ink-2:#9A968D; --line:#2F302C;
-  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; --gold:#D6B04C; color-scheme:dark}}
+  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; --gold:#D6B04C; --violet:#B39BFF; --violet-soft:#30264F; color-scheme:dark}}
 :root[data-theme="dark"]{
   --paper:#141513; --paper-2:#1A1B19; --card:#1E1F1C; --ink:#ECEAE4; --ink-2:#9A968D; --line:#2F302C;
-  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; --gold:#D6B04C; color-scheme:dark}
+  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; --gold:#D6B04C; --violet:#B39BFF; --violet-soft:#30264F; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -96,13 +96,13 @@ header.top.scrolled{border-color:var(--line)}
 .eyebrow{display:flex;flex-wrap:wrap;gap:6px 22px}
 .eyebrow .acc span+span::before{content:"·";margin:0 .6em}
 .hero h1{font-size:clamp(40px,6.2vw,72px);line-height:1.04;margin-top:22px;letter-spacing:-.035em;max-width:16ch}
-.hl{background:linear-gradient(transparent 62%,var(--accent-soft) 62%,var(--accent-soft) 92%,transparent 92%);padding-inline:2px}
+.hl{background:linear-gradient(transparent 62%,var(--violet-soft) 62%,var(--violet-soft) 92%,transparent 92%);padding-inline:2px}
 .see{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:20px;color:var(--ink-2)}
 .see a{color:var(--ink)}
 .hero-row{display:grid;gap:32px;margin-top:36px;align-items:end}
 @media (min-width:900px){.hero-row{grid-template-columns:1fr auto}}
 .lede{font-size:clamp(18px,1.8vw,21px);line-height:1.6;color:var(--ink-2);max-width:56ch}
-.lede b{color:var(--ink);font-weight:500;background:linear-gradient(transparent 85%,var(--accent-soft) 85%)}
+.lede b{color:var(--ink);font-weight:500;background:linear-gradient(transparent 82%,var(--violet-soft) 82%)}
 .hero-cta{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 
 /* world map: full-bleed backdrop under the headline, intro card over the Pacific */
@@ -148,7 +148,7 @@ header.top.scrolled{border-color:var(--line)}
 section{padding-block:clamp(56px,8vw,96px)}
 section.band{background:var(--paper-2)}
 .kicker{display:flex;gap:8px}
-.kicker b{font-weight:500;color:var(--accent)}
+.kicker b{font-weight:500;color:var(--violet)}
 .h2{font-size:clamp(30px,4.2vw,48px);line-height:1.1;margin-top:14px;max-width:22ch}
 .h2 .dim{color:var(--ink-2)}
 .sec-top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,44px)}
@@ -270,6 +270,27 @@ section.band{background:var(--paper-2)}
 .intros-mini .nw-note{font-size:13px}
 .intros-mini .nw-req{margin-top:18px;padding:18px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* purple highlights */
+.card > .mono.dim:first-of-type{color:var(--violet)}
+.award .acc{color:var(--violet)!important}
+.why > .mono.acc{color:var(--violet)}
+.hl-copy > .mono .acc{color:var(--violet)}
+.engage li > .mono.acc:first-child,.steps li > .mono.acc{color:var(--violet)}
+.ptile:hover,.logos a:hover{border-color:var(--violet)}
+.row button[aria-pressed="true"]{border-left-color:var(--violet)}
+.panel-bar .count{color:var(--violet)}
+.pull{border-left-color:var(--violet)}
+.course{border-left-color:var(--violet)}
+.course > .mono.acc{color:var(--violet)}
+.talk h2 span{color:color-mix(in srgb,var(--violet) 55%,transparent)}
+.chip[aria-pressed="true"]{background:var(--violet);border-color:var(--violet)}
+.nw-list .pick:hover{background:var(--violet);border-color:var(--violet);color:#fff}
+.mini-head b,#nw-total{color:var(--violet)}
+::selection{background:var(--violet-soft)}
+.eyebrow > .acc{color:var(--violet)}
+.rec .num small:not(.pre){color:var(--violet)}
+.hero-sig .mono{color:var(--violet)}
 
 /* work index */
 .work{display:grid;gap:32px;align-items:start}
