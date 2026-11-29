@@ -279,6 +279,14 @@ section.band{background:var(--paper-2)}
 .formats b{font-weight:500;font-size:17px}
 .formats p{grid-column:1/-1;color:var(--ink-2);font-size:15px}
 @media (min-width:700px){.formats p{grid-column:auto}.formats li{grid-template-columns:220px 1fr auto}}
+.engage{margin-top:28px;border-top:1px solid var(--line)}
+.engage > p{padding:16px 0 4px}
+.engage ol{list-style:none;margin:0;padding:0}
+.engage li{display:grid;grid-template-columns:36px 1fr;gap:6px 14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.engage li > .dim{grid-column:2}
+@media (min-width:700px){.engage li{grid-template-columns:36px 1fr 150px}.engage li > .dim{grid-column:3;text-align:right}}
+.engage b{font-weight:500;font-size:17px}
+.engage li p{color:var(--ink-2);font-size:15px;margin-top:2px}
 .workshop{margin:28px 0 0}
 .coach .workshop img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 40%;border-radius:6px;filter:none}
 .coach .workshop figcaption{justify-content:flex-start}
@@ -597,7 +605,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <figcaption class="mono"><span>Granada · Alhambra</span><span>1:1 · Remote</span></figcaption>
         </figure>
         <div>
-          <p class="lede" style="max-width:60ch">Growth usually stalls for reasons that don’t show up on a dashboard. I’ve been the founder, the operator, the CMO and the investor, so I know where to look. Together we find what’s holding you back and build the plan to move past it.</p>
+          <p class="lede" style="max-width:60ch">Growth usually stalls for reasons that don’t show up on a dashboard. Often it’s a limiting belief. I help founders see themselves and their problem in a new way. That “aha” moment is what gets everything moving, and we use its energy straight away to build a plan that turns the idea into action.</p>
           <div class="barriers" style="margin-top:28px">
             <div class="card"><p class="mono dim">Market</p><h3>You have a product, but not a market that pulls</h3><p class="body">We sharpen positioning, pick the first market and build a go-to-market you can run.</p></div>
             <div class="card"><p class="mono dim">Partners</p><h3>The right doors aren’t opening</h3><p class="body">I map who you need to know, and introduce you through a network built across 7 countries.</p></div>
@@ -608,15 +616,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
             <img src="images/field/cruz-roja-workshop.jpg" alt="Johnathan King leading a Red Cross employment skills workshop for a room of adults" width="900" height="675" loading="lazy">
             <figcaption><span class="mono">Workshop · Cruz Roja</span><span>Leading an employment skills session for the Red Cross in Spain.</span></figcaption>
           </figure>
-          <div class="formats">
-            <p class="mono dim" style="padding:16px 0 4px">Ways to work together</p>
-            <ul>
-              <li><b>Founder coaching</b><p>Regular 1:1 sessions with accountability between calls.</p><span class="mono dim">Ongoing</span></li>
-              <li><b>GTM sprint</b><p>A focused engagement to build your positioning, channels and launch plan.</p><span class="mono dim">Project</span></li>
-              <li><b>Fractional CMO</b><p>I join your leadership team and run marketing and partnerships.</p><span class="mono dim">Part-time</span></li>
-            </ul>
+          <div class="engage">
+            <p class="mono dim">How we work together</p>
+            <ol>
+              <li><span class="mono acc">01</span><div><b>Intro interview</b><p>We talk through you, your business and what’s in the way. If I can help, I’ll tell you how. If I can’t, I’ll tell you that too.</p></div><span class="mono dim">Start here</span></li>
+              <li><span class="mono acc">02</span><div><b>The Blueprint</b><p>A clear plan for your problem: what to do, in what order, and who to bring in. Yours to keep and run with.</p></div><span class="mono dim">One-time fee</span></li>
+              <li><span class="mono acc">03</span><div><b>Execution</b><p>Want help making it happen? Hire me on a monthly engagement. Prefer to run it yourself? Add a few hours of consulting when you need it.</p></div><span class="mono dim">Monthly or hourly</span></li>
+            </ol>
           </div>
-          <a class="btn" href="#contact" style="margin-top:28px">Book a 30 min intro <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="#contact" style="margin-top:28px">Book your intro interview <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -675,10 +683,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <div class="field-in"><label class="mono" for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
           <div class="field-in full"><label class="mono" for="f-topic">I’m interested in</label>
             <select id="f-topic" name="topic">
+              <option>Intro interview</option>
+              <option>A Blueprint for my business</option>
               <option>Go-to-market strategy</option>
               <option>Partnerships or fundraising</option>
               <option>Founder coaching</option>
-              <option>Fractional CMO</option>
+              <option>Monthly engagement or fractional CMO</option>
               <option>Speaking invitation</option>
               <option>Something else</option>
             </select></div>
