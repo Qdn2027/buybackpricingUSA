@@ -203,6 +203,33 @@ section.band{background:var(--paper-2)}
 .offclock{margin-top:12px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:6px}
 .offclock ul{margin:10px 0 0;padding-left:18px;display:grid;gap:8px;color:var(--ink-2);font-size:15px}
 
+/* network search */
+.nw{margin-top:8px;display:grid;gap:14px}
+.nw-search{display:grid;gap:8px}
+.nw-search input{width:100%;font:400 18px/1.4 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.nw-search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chip{font:500 12.5px/1 var(--mono);letter-spacing:.04em;padding:8px 11px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink-2);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chip span{opacity:.6;margin-left:4px}
+.nw-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.nw-list li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.nw-list .who b{display:block;font-weight:500;font-size:16px}
+.nw-list .who span{color:var(--ink-2);font-size:15px}
+.nw-list .tags{grid-column:1;display:flex;flex-wrap:wrap;gap:6px}
+.nw-list .tags i{font:400 11.5px/1 var(--mono);font-style:normal;color:var(--ink-2);padding:5px 7px;border-radius:3px;background:var(--paper-2)}
+.nw-list .pick{grid-row:1/3;grid-column:2;font:500 14px/1 var(--sans);padding:10px 14px;border-radius:4px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;white-space:nowrap}
+.nw-list .pick:hover{background:var(--accent);color:var(--accent-ink)}
+.nw-list .pick:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nw-more{justify-self:start;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;color:var(--ink);padding:0 0 2px}
+.nw-note{font-size:14px;color:var(--ink-2);max-width:70ch}
+.nw-req{margin-top:28px;display:grid;gap:24px;padding:24px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+@media (min-width:900px){.nw-req{grid-template-columns:300px 1fr}}
+.nw-picked{display:grid;gap:8px;align-content:start}
+.nw-picked #nw-picked-text{font-size:18px;font-weight:500}
+.nw-picked button{justify-self:start;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;color:var(--ink-2);padding:0 0 2px}
+
 /* work index */
 .work{display:grid;gap:32px;align-items:start}
 @media (min-width:980px){.work{grid-template-columns:1.15fr 1fr}}
@@ -374,6 +401,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <nav aria-label="Main"><ul>
       <li><a href="#how">How I help</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#intros">Intros</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#highlights">Highlights</a></li>
       <li><a href="#coaching">Coaching</a></li>
@@ -493,11 +521,54 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </div>
   </section>
 
+  <section id="intros">
+    <div class="wrap">
+      <p class="kicker mono"><b>03</b><span class="dim">/ Introductions</span></p>
+      <div class="sec-top">
+        <div>
+          <h2 class="h2">Find the person you need. <span class="dim">Your first introduction is on me.</span></h2>
+          <p class="lede" style="margin-top:14px;max-width:62ch">Search my network of <b id="nw-total">5,500+</b> founders, investors and operators by role, company or industry. Pick the one person you most want to meet and I’ll make <b>one free, personal introduction</b>.</p>
+        </div>
+      </div>
+      <div class="nw">
+        <div class="nw-search">
+          <label class="mono dim" for="nw-q">Search by role, company or industry</label>
+          <input id="nw-q" type="search" placeholder="e.g. family office, head of partnerships, payments, Dubai" autocomplete="off">
+          <div class="chips" id="nw-chips" role="group" aria-label="Filter by category"></div>
+        </div>
+        <p class="nw-count mono dim" id="nw-count" aria-live="polite">Loading my network…</p>
+        <ul class="nw-list" id="nw-list"></ul>
+        <button type="button" class="ul nw-more mono" id="nw-more" hidden>Show more</button>
+        <p class="nw-note">Names and contact details stay private. You’ll see each person’s role and company, and I make every introduction personally, with their permission.</p>
+      </div>
+
+      <div class="nw-req" id="nw-req" hidden>
+        <div class="nw-picked">
+          <p class="mono acc">Your free introduction</p>
+          <p id="nw-picked-text"></p>
+          <button type="button" class="ul mono" id="nw-change">Choose someone else</button>
+        </div>
+        <form class="form" name="introduction" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" id="intro-form">
+          <input type="hidden" name="form-name" value="introduction">
+          <input type="hidden" name="connection-id" id="i-cid">
+          <input type="hidden" name="connection" id="i-conn">
+          <p class="hp"><label>Leave this empty <input name="bot-field" id="i-bot" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field-in"><label class="mono" for="i-name">Your name</label><input id="i-name" name="name" autocomplete="name" required></div>
+          <div class="field-in"><label class="mono" for="i-email">Email</label><input id="i-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field-in full"><label class="mono" for="i-company">Company or website</label><input id="i-company" name="company" autocomplete="organization" required></div>
+          <div class="field-in full"><label class="mono" for="i-why">Why this person, and what would a great outcome look like?</label><textarea id="i-why" name="why" required></textarea></div>
+          <button class="btn" type="submit">Request my introduction <span class="arr" aria-hidden="true">→</span></button>
+          <p class="status" id="i-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <section id="work" style="border-top:1px solid var(--line)">
     <div class="wrap">
       <div class="sec-top">
         <div>
-          <p class="kicker mono"><b>03</b><span class="dim">/ Work</span></p>
+          <p class="kicker mono"><b>04</b><span class="dim">/ Work</span></p>
           <h2 class="h2">The proof. <span class="dim">Companies I’ve built, and companies I’ve helped grow.</span></h2>
         </div>
       </div>
@@ -541,7 +612,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="highlights" class="band">
     <div class="wrap">
-      <p class="kicker mono"><b>04</b><span class="dim">/ Highlights</span></p>
+      <p class="kicker mono"><b>05</b><span class="dim">/ Highlights</span></p>
       <h2 class="h2" style="margin-bottom:12px">Highlights. <span class="dim">Where the work happened.</span></h2>
       <div class="hls">
         <article class="hl-item">
@@ -610,7 +681,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="coaching">
     <div class="wrap">
-      <p class="kicker mono"><b>05</b><span class="dim">/ Coaching</span></p>
+      <p class="kicker mono"><b>06</b><span class="dim">/ Coaching</span></p>
       <h2 class="h2" style="margin-bottom:40px">Founder coaching. <span class="dim">For when growth has stalled and you’re not sure why.</span></h2>
       <div class="coach">
         <figure>
@@ -647,7 +718,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="wrap">
       <div class="sec-top">
         <div>
-          <p class="kicker mono"><b>06</b><span class="dim">/ Field notes</span></p>
+          <p class="kicker mono"><b>07</b><span class="dim">/ Field notes</span></p>
           <h2 class="h2">Field notes. <span class="dim">Workshops, stages and the places in between.</span></h2>
         </div>
       </div>
@@ -676,7 +747,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="contact" class="talk">
     <div class="wrap">
-      <p class="kicker mono"><b>07</b><span class="dim">/ Contact</span></p>
+      <p class="kicker mono"><b>08</b><span class="dim">/ Contact</span></p>
       <h2>Let’s <span>talk.</span></h2>
       <div class="talk-grid">
         <div class="talk-side">
@@ -810,6 +881,57 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     if(innerWidth<980) $(".panel").scrollIntoView({behavior:"smooth",block:"nearest"});
   }
   btns.forEach(function(b){b.addEventListener("click",function(){show(+b.dataset.i)})});
+
+  // network search + one free introduction
+  (function(){
+    var q=$("#nw-q"), list=$("#nw-list"), count=$("#nw-count"), more=$("#nw-more"), chips=$("#nw-chips");
+    var req=$("#nw-req"), picked=$("#nw-picked-text"), iform=$("#intro-form"), ist=$("#i-status");
+    var DATA=null, CAT={}, active=null, shown=24, results=[];
+    function norm(x){return String(x).toLowerCase()}
+    function render(){
+      var terms=norm(q.value).split(/[\s,]+/).filter(Boolean);
+      results=DATA.rows.filter(function(r){
+        if(active && r.k.indexOf(active)<0) return false;
+        var hay=norm(r.c+" "+r.t+" "+r.k.map(function(k){return CAT[k]||""}).join(" "));
+        for(var i=0;i<terms.length;i++){ if(hay.indexOf(terms[i])<0) return false; }
+        return true;
+      });
+      results.sort(function(a,b){return b.s-a.s});
+      count.textContent=results.length.toLocaleString("en-US")+(results.length===1?" person":" people")+" match"+(terms.length||active?"":" · showing senior roles first");
+      list.innerHTML=results.slice(0,shown).map(function(r){
+        return '<li><div class="who"><b>'+esc(r.t)+'</b><span>'+esc(r.c)+'</span></div><div class="tags">'+r.k.slice(0,3).map(function(k){return '<i>'+esc(CAT[k]||"")+'</i>'}).join("")+'</div><button type="button" class="pick" data-id="'+r.i+'">Request intro</button></li>';
+      }).join("");
+      more.hidden=results.length<=shown;
+    }
+    function load(){
+      if(DATA) return;
+      fetch("network.json").then(function(r){return r.json()}).then(function(d){
+        DATA=d; d.meta.cats.forEach(function(c){CAT[c.k]=c.n});
+        $("#nw-total").textContent=d.meta.total.toLocaleString("en-US");
+        chips.innerHTML=d.meta.cats.map(function(c){return '<button type="button" class="chip" aria-pressed="false" data-k="'+c.k+'">'+esc(c.n)+'<span>'+c.count.toLocaleString("en-US")+'</span></button>'}).join("");
+        render();
+      }).catch(function(){ count.textContent="The network list couldn’t load. Refresh the page to try again."; });
+    }
+    var t; q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(function(){shown=24;if(DATA)render()},120)});
+    q.addEventListener("focus",load);
+    chips.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;active=active===b.dataset.k?null:b.dataset.k;
+      chips.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",String(c.dataset.k===active))});shown=24;render();});
+    more.addEventListener("click",function(){shown+=24;render()});
+    list.addEventListener("click",function(e){var b=e.target.closest(".pick");if(!b)return;
+      var r=DATA.rows.find(function(x){return x.i===+b.dataset.id});
+      $("#i-cid").value=r.i; $("#i-conn").value=r.t+" at "+r.c;
+      picked.textContent=r.t+" · "+r.c; req.hidden=false; ist.textContent="";
+      req.scrollIntoView({behavior:"smooth",block:"start"}); setTimeout(function(){$("#i-name").focus({preventScroll:true})},400);});
+    $("#nw-change").addEventListener("click",function(){req.hidden=true;q.focus();});
+    iform.addEventListener("submit",function(e){
+      e.preventDefault();
+      var btn=iform.querySelector("button[type=submit]"); btn.disabled=true; ist.className="status"; ist.textContent="Sending…";
+      fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(iform)).toString()})
+        .then(function(r){ if(!r.ok) throw 0; ist.className="status ok"; ist.textContent="Request received. I’ll check in with them and reply within two business days."; try{localStorage.setItem("jk-intro","1")}catch(x){} })
+        .catch(function(){ ist.textContent="That didn’t send. Check your connection and try again."; btn.disabled=false; });
+    });
+    if("IntersectionObserver" in window){ new IntersectionObserver(function(en,o){ if(en[0].isIntersecting){load();o.disconnect();} },{rootMargin:"600px"}).observe($("#intros")); } else load();
+  })();
 
   // Netlify Forms: submit in place; without script the form posts to /thanks/
   var f=$("#contact-form"), st=$("#f-status");
