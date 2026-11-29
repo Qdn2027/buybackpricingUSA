@@ -728,7 +728,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <p class="kicker mono"><b>07</b><span class="dim">/ Test drive</span></p>
       <div class="mini-head">
         <h2>Test drive my network.</h2>
-        <p>Get instant value before we ever work together. Search <b id="nw-total">5,500+</b> of my connections by role, company or industry, and pick the person you most want to meet. If you qualify, I’ll make the introduction at no cost.</p>
+        <p>Get instant value before we ever work together. Search <b id="nw-total">5,500+</b> of my connections by role, company or industry and pick the person you most want to meet. Download my free ebook, and I’ll facilitate a personal introduction at no cost.</p>
       </div>
       <div class="nw">
         <div class="nw-search">
@@ -739,12 +739,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <p class="nw-count mono dim" id="nw-count" aria-live="polite">Loading my network…</p>
         <ul class="nw-list" id="nw-list"></ul>
         <button type="button" class="ul nw-more mono" id="nw-more" hidden>Show more</button>
-        <p class="nw-note">Names and contact details stay private. I review every request, and if it’s a fit for both sides, I make the introduction personally, with their permission.</p>
+        <p class="nw-note">Names and contact details stay private. One introduction per ebook download. I review every request and make the introduction personally, with their permission, when it’s a fit for both sides.</p>
       </div>
 
       <div class="nw-req" id="nw-req" hidden>
         <div class="nw-picked">
-          <p class="mono acc">Your test-drive introduction</p>
+          <p class="mono acc">Free ebook + your introduction</p>
           <p id="nw-picked-text"></p>
           <button type="button" class="ul mono" id="nw-change">Choose someone else</button>
         </div>
@@ -752,12 +752,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <input type="hidden" name="form-name" value="introduction">
           <input type="hidden" name="connection-id" id="i-cid">
           <input type="hidden" name="connection" id="i-conn">
+          <input type="hidden" name="ebook" value="yes">
           <p class="hp"><label>Leave this empty <input name="bot-field" id="i-bot" tabindex="-1" autocomplete="off"></label></p>
           <div class="field-in"><label class="mono" for="i-name">Your name</label><input id="i-name" name="name" autocomplete="name" required></div>
           <div class="field-in"><label class="mono" for="i-email">Email</label><input id="i-email" name="email" type="email" autocomplete="email" required></div>
           <div class="field-in full"><label class="mono" for="i-company">Company or website</label><input id="i-company" name="company" autocomplete="organization" required></div>
           <div class="field-in full"><label class="mono" for="i-why">Why this person, and what would a great outcome look like?</label><textarea id="i-why" name="why" required></textarea></div>
-          <button class="btn" type="submit">Request this introduction <span class="arr" aria-hidden="true">→</span></button>
+          <button class="btn" type="submit">Get the ebook &amp; request this intro <span class="arr" aria-hidden="true">→</span></button>
           <p class="status" id="i-status" role="status"></p>
         </form>
       </div>
@@ -946,7 +947,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       e.preventDefault();
       var btn=iform.querySelector("button[type=submit]"); btn.disabled=true; ist.className="status"; ist.textContent="Sending…";
       fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(iform)).toString()})
-        .then(function(r){ if(!r.ok) throw 0; ist.className="status ok"; ist.textContent="Request received. I’ll review it, check in with them, and reply within two business days."; try{localStorage.setItem("jk-intro","1")}catch(x){} })
+        .then(function(r){ if(!r.ok) throw 0; ist.className="status ok"; ist.textContent="Done. Your ebook is on its way to your inbox, and I’ll check in with your connection and reply within two business days."; try{localStorage.setItem("jk-intro","1")}catch(x){} })
         .catch(function(){ ist.textContent="That didn’t send. Check your connection and try again."; btn.disabled=false; });
     });
     if("IntersectionObserver" in window){ new IntersectionObserver(function(en,o){ if(en[0].isIntersecting){load();o.disconnect();} },{rootMargin:"600px"}).observe($("#intros")); } else load();
