@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Johnathan J. King</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Johnathan King: go-to-market strategist, global and startup consultant, founder coach. Founder & CEO of QDN, founder of XB Bridge.">
+<meta name="description" content="Johnathan J. King helps founders of tech, fintech and Web3 companies break into new markets: go-to-market strategy, partnerships and fundraising, and founder coaching.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Johnathan J. King · GTM, consulting and founder coaching">
-<meta property="og:description" content="I help founders take products to market across borders, and break through the barriers they can't see.">
+<meta property="og:description" content="Go-to-market strategy, partnerships and fundraising, and founder coaching for tech, fintech and Web3 founders.">
 <meta property="og:image" content="images/johnathan-king.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -61,7 +61,7 @@ header.top.scrolled{border-color:var(--line)}
 .hero-sig{display:none}
 @media (min-width:900px){
   .hero{position:relative}
-  .hero-sig{display:flex;flex-direction:column;align-items:center;gap:14px;position:absolute;right:max(40px,env(safe-area-inset-right,0px));top:clamp(220px,20vw,250px);color:var(--ink)}
+  .hero-sig{display:flex;flex-direction:column;align-items:center;gap:14px;position:absolute;right:max(40px,env(safe-area-inset-right,0px));top:clamp(150px,13vw,175px);color:var(--ink);z-index:3}
   .hero-sig .mark{width:112px;height:94px}
   .hero-sig .jjk{font-size:32px}
   .hero-sig .rule{width:48px;height:1px;background:var(--line)}
@@ -172,6 +172,10 @@ section.band{background:var(--paper-2)}
 .logos a.wide img{padding:4px 8px}
 .logos a.dark{background:#1B1A18}
 .logos{flex-wrap:wrap}
+
+.why{margin-top:clamp(40px,6vw,64px)}
+.why .rec{margin-top:12px}
+.client-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
 
 /* work index */
 .work{display:grid;gap:32px;align-items:start}
@@ -329,11 +333,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <span class="name">Johnathan J. King</span>
     </a>
     <nav aria-label="Main"><ul>
+      <li><a href="#how">How I help</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#highlights">Highlights</a></li>
       <li><a href="#coaching">Coaching</a></li>
-      <li><a href="#capabilities">Capabilities</a></li>
-      <li><a href="#record">Record</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul></nav>
     <span class="mono clock" id="clock" title="Local time in Granada, Spain">GRX --:--</span>
     <button class="icon-btn" id="theme" type="button" aria-label="Switch light or dark theme">
@@ -346,16 +350,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <main id="top">
   <div class="hero-wrap">
   <div class="wrap hero">
-    <p class="eyebrow mono rise"><span class="acc"><span>GTM strategy</span><span>Global consulting</span><span>Startups</span><span>Founder coaching</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
+    <p class="eyebrow mono rise"><span class="acc"><span>For tech, fintech &amp; Web3 founders</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
     <div class="hero-sig rise d2" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="jjk">JJK</span><span class="rule"></span><span class="mono">Founder · Advisor · Coach</span></div>
-    <h1 class="rise d1">I take founders’ products to market, <span class="hl">across borders.</span></h1>
-    <p class="see mono rise d2">See →
-      <a class="ul" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">QDN</a>
-      <a class="ul" href="https://xbbridge.com" target="_blank" rel="noopener">XB Bridge</a>
-      <a class="ul" href="https://flowonbase.com" target="_blank" rel="noopener">Flow</a>
-      <a class="ul" href="https://www.canow-jp.com/en" target="_blank" rel="noopener">canow</a>
-      <a class="ul" href="https://www.youtube.com/channel/UCfSUArK2lxoUQsfx5ou41IQ" target="_blank" rel="noopener">The J King Show</a>
-    </p>
+    <h1 class="rise d1">I help founders break into new markets <span class="hl">and grow past the ceiling.</span></h1>
   </div>
   <div class="stage">
   <div class="map" id="map" aria-hidden="true">
@@ -364,10 +361,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
   <div class="wrap overlay">
     <div class="hero-row rise d3">
-      <p class="lede">Go-to-market strategist, consultant and founder. <b>15 years</b> building and advising companies across the US, Europe and Asia, <b>7 in Web3</b>. I’ve built companies, raised money, invested in crypto and tech, and sold franchises. Now I help founders find the market, the partners and the clarity to scale.</p>
+      <p class="lede">I work with founders of early and growth-stage companies. I build your <b>go-to-market</b>, open doors to the right <b>partners and investors</b>, and <b>coach you</b> through whatever is holding growth back. 15 years as a founder, operator and advisor across the US, Europe and Asia.</p>
       <div class="hero-cta">
         <a class="btn" href="#contact">Book a 30 min call <span class="arr" aria-hidden="true">→</span></a>
-        <a class="ul" href="#work">See the work</a>
+        <a class="ul" href="#how">See how I help</a>
       </div>
       <p class="signoff" aria-label="Johnathan J. King"><svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></p>
       <p class="engaged mono"><b>Engaged in →</b><span id="city-list">Dallas · Houston · Oakland · Granada · London · Monaco · Limassol · Istanbul · Bangkok · Singapore · Tokyo</span></p>
@@ -378,31 +375,41 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="how" style="padding-top:0">
     <div class="wrap">
-      <p class="kicker mono"><b>01</b><span class="dim">/ Now</span></p>
-      <h2 class="h2" style="font-size:24px;margin-bottom:22px">How I work.</h2>
+      <p class="kicker mono"><b>01</b><span class="dim">/ How I help</span></p>
+      <h2 class="h2" style="margin-bottom:28px">Three ways I can help. <span class="dim">Pick one, or combine them.</span></h2>
       <div class="flow3">
         <article class="card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
-          <p class="mono dim">01 / Consult</p>
-          <h3>Global and startup consulting: go-to-market, partnerships and launch strategy</h3>
-          <p class="body">From TGE launches in Tokyo to PR programs for Web3 brands, I design the plan and open the doors.</p>
-          <div class="clients"><p class="mono dim">Current clients</p><div class="logos"><a href="https://myasolutions.org" target="_blank" rel="noopener" title="mYa Solutions"><img src="images/mya-logo.jpg" alt="mYa Solutions" width="264" height="264"></a><a href="https://www.wjohnsonconsulting.com" target="_blank" rel="noopener" title="W Johnson Consulting" class="wide"><img src="images/wjc-logo.png" alt="W Johnson Consulting" width="468" height="272"></a><a href="https://www.coffeyandsons.com" target="_blank" rel="noopener" title="Coffey &amp; Sons" class="wide dark"><img src="images/coffey-logo.jpg" alt="Coffey &amp; Sons" width="720" height="118"></a></div></div>
-          <div class="links mono"><a href="https://flowonbase.com" target="_blank" rel="noopener">Flow ↗</a><a href="https://www.canow-jp.com/en" target="_blank" rel="noopener">canow ↗</a><a href="#work">PolyGrowth</a></div>
+          <p class="mono dim">01 / Go-to-market</p>
+          <h3>Get your product into the right market</h3>
+          <p class="body">Positioning, the first market to win, and a launch plan your team can actually run. As a focused project or as your fractional CMO.</p>
         </article>
         <article class="card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg>
-          <p class="mono dim">02 / Build</p>
-          <h3>I found and run companies that move value back into people’s hands</h3>
-          <p class="body">A decentralized device buyback network, and a matching hub for cross-border payments.</p>
-          <div class="links mono"><a href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">QDN ↗</a><a href="https://xbbridge.com" target="_blank" rel="noopener">XB Bridge ↗</a></div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="16" r="3"/><path d="M10.5 10.5l3 3M16 5h3v3M8 19H5v-3"/></svg>
+          <p class="mono dim">02 / Partnerships &amp; fundraising</p>
+          <h3>Get in front of the right partners and investors</h3>
+          <p class="body">Warm introductions to distribution partners, payment providers and investors, through a network I’ve built across 7 countries.</p>
         </article>
         <article class="card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg>
-          <p class="mono dim">03 / Coach</p>
-          <h3>I coach founders who are ready to scale through the barriers they can’t see</h3>
-          <p class="body">Positioning, team, habits and the stories we tell ourselves. Found, named and worked through.</p>
-          <p class="stats-inline mono"><span><b>$40B+</b> volume opportunity</span><span><b>17</b> companies</span><span><b>7</b> countries</span></p>
+          <p class="mono dim">03 / Founder coaching</p>
+          <h3>Break through the barriers you can’t see</h3>
+          <p class="body">1:1 coaching on the blind spots, habits and team patterns that stall growth. Direct, practical and confidential.</p>
+          <div class="links mono"><a href="#coaching">How coaching works ↓</a></div>
         </article>
+      </div>
+
+      <div class="why">
+        <p class="mono acc">Why founders work with me</p>
+        <div class="rec">
+          <div><p class="num">15<small>yrs</small></p><p>I’ve founded and run companies, raised money and sold a business. My advice comes from doing it, not from theory.</p></div>
+          <div><p class="num">40<small>B+</small></p><p>In processing volume opportunity created for MAIV, on infrastructure I built behind Flow.</p></div>
+          <div><p class="num">7</p><p>Countries where I’ve worked, across the US, Europe and Asia. Fluent in English and Spanish.</p></div>
+        </div>
+        <div class="client-row">
+          <p class="mono dim">Current clients</p>
+          <div class="logos"><a href="https://myasolutions.org" target="_blank" rel="noopener" title="mYa Solutions"><img src="images/mya-logo.jpg" alt="mYa Solutions" width="264" height="264"></a><a href="https://www.wjohnsonconsulting.com" target="_blank" rel="noopener" title="W Johnson Consulting" class="wide"><img src="images/wjc-logo.png" alt="W Johnson Consulting" width="468" height="272"></a><a href="https://www.coffeyandsons.com" target="_blank" rel="noopener" title="Coffey &amp; Sons" class="wide dark"><img src="images/coffey-logo.jpg" alt="Coffey &amp; Sons" width="720" height="118"></a></div>
+        </div>
       </div>
     </div>
   </section>
@@ -411,8 +418,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="wrap">
       <div class="sec-top">
         <div>
-          <p class="kicker mono"><b>02</b><span class="dim">/ Selected work</span></p>
-          <h2 class="h2">Companies I founded, scaled and advised. <span class="dim">Real roles, real markets.</span></h2>
+          <p class="kicker mono"><b>02</b><span class="dim">/ Work</span></p>
+          <h2 class="h2">The proof. <span class="dim">Companies I’ve built, and companies I’ve helped grow.</span></h2>
         </div>
       </div>
       <div class="work">
@@ -456,7 +463,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <section id="highlights" class="band">
     <div class="wrap">
       <p class="kicker mono"><b>03</b><span class="dim">/ Highlights</span></p>
-      <h2 class="h2" style="margin-bottom:12px">Where the work happened. <span class="dim">Companies, cities and the rooms in between.</span></h2>
+      <h2 class="h2" style="margin-bottom:12px">Highlights. <span class="dim">Where the work happened.</span></h2>
       <div class="hls">
         <article class="hl-item">
           <div class="hl-copy">
@@ -525,14 +532,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <section id="coaching">
     <div class="wrap">
       <p class="kicker mono"><b>04</b><span class="dim">/ Coaching</span></p>
-      <h2 class="h2" style="margin-bottom:40px">For founders who’ve hit a ceiling <span class="dim">they can’t see yet.</span></h2>
+      <h2 class="h2" style="margin-bottom:40px">Founder coaching. <span class="dim">For when growth has stalled and you’re not sure why.</span></h2>
       <div class="coach">
         <figure>
           <img src="images/granada-alhambra.jpg" alt="Johnathan King in a cream sweater in a Granada garden, the Alhambra behind him" width="900" height="1453" loading="lazy">
           <figcaption class="mono"><span>Granada · Alhambra</span><span>1:1 · Remote</span></figcaption>
         </figure>
         <div>
-          <p class="lede" style="max-width:60ch">Growth usually stalls for reasons that don’t show up on a dashboard. I’ve been the founder, the operator, the CMO and the investor, so I know where those barriers hide. We find them, name them and build the plan to move past them.</p>
+          <p class="lede" style="max-width:60ch">Growth usually stalls for reasons that don’t show up on a dashboard. I’ve been the founder, the operator, the CMO and the investor, so I know where to look. Together we find what’s holding you back and build the plan to move past it.</p>
           <div class="barriers" style="margin-top:28px">
             <div class="card"><p class="mono dim">Market</p><h3>You have a product, but not a market that pulls</h3><p class="body">We sharpen positioning, pick the first market and build a go-to-market you can run.</p></div>
             <div class="card"><p class="mono dim">Partners</p><h3>The right doors aren’t opening</h3><p class="body">I map who you need to know, and introduce you through a network built across 7 countries.</p></div>
@@ -540,6 +547,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
             <div class="card"><p class="mono dim">Founder</p><h3>The barrier is in how you see it</h3><p class="body">Habits, fears and blind spots. With empathy and directness, we work on the founder, not just the company.</p></div>
           </div>
           <div class="formats">
+            <p class="mono dim" style="padding:16px 0 4px">Ways to work together</p>
             <ul>
               <li><b>Founder coaching</b><p>Regular 1:1 sessions with accountability between calls.</p><span class="mono dim">Ongoing</span></li>
               <li><b>GTM sprint</b><p>A focused engagement to build your positioning, channels and launch plan.</p><span class="mono dim">Project</span></li>
@@ -552,52 +560,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </div>
   </section>
 
-  <section id="capabilities" class="band">
-    <div class="wrap">
-      <p class="kicker mono"><b>05</b><span class="dim">/ Capabilities</span></p>
-      <h2 class="h2" style="margin-bottom:36px">What I cover, <span class="dim">and where I’ve done it.</span></h2>
-      <div class="caps">
-        <div class="cap"><p class="mono acc">Strategy</p><h3>Go-to-market strategy</h3><p>Positioning, market entry, channel plans and launch sequencing.</p><p class="where mono">mYa · WJC · Coffey &amp; Sons · canow · QDN · Flow</p></div>
-        <div class="cap"><p class="mono acc">Consulting</p><h3>Global consulting</h3><p>Cross-border growth for companies operating across the US, Europe and Asia.</p><p class="where mono">Tokyo · Bangkok · Cyprus · Istanbul</p></div>
-        <div class="cap"><p class="mono acc">Consulting</p><h3>Startup consulting</h3><p>Early-stage strategy, operations and business model work with founders.</p><p class="where mono">mYa Solutions · W Johnson Consulting · Coffey &amp; Sons</p></div>
-        <div class="cap"><p class="mono acc">Growth</p><h3>Partnerships &amp; business development</h3><p>I’m the guy who always has a guy: the right introduction at the right time.</p><p class="where mono">mYa · WJC · XB Bridge · Flow</p></div>
-        <div class="cap"><p class="mono acc">Capital</p><h3>Fundraising &amp; investor relations</h3><p>Finding aligned investors and strategic partners, and closing rounds.</p><p class="where mono">mYa · WJC · Mad Metaverse · Urbie</p></div>
-        <div class="cap"><p class="mono acc">Brand</p><h3>PR, content &amp; Web3 marketing</h3><p>Placements in Forbes, Inc., Entrepreneur, Cointelegraph and CoinDesk.</p><p class="where mono">PolyGrowth · BlockGroup · SERVE</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="record">
-    <div class="wrap">
-      <p class="kicker mono"><b>06</b><span class="dim">/ Record</span></p>
-      <h2 class="h2" style="margin-bottom:36px">Numbers from real work, <span class="dim">not from pitch decks.</span></h2>
-      <div class="rec-group">
-        <p class="mono acc">Consulting &amp; GTM</p>
-        <div class="rec">
-          <div><p class="num">40<small>B+</small></p><p>Processing volume opportunity created for MAIV, on infrastructure I built behind Flow</p><p class="src mono">USD · Payments &amp; FX</p></div>
-          <div><p class="num">17</p><p>Companies founded, run, advised or backed across fintech, Web3, AI, retail and hardware</p><p class="src mono">Since 2011</p></div>
-          <div><p class="num">7</p><p>Countries where I’ve held roles: US, Spain, Cyprus, Türkiye, Japan, Thailand and Singapore</p><p class="src mono">Global</p></div>
-        </div>
-      </div>
-      <div class="rec-group">
-        <p class="mono acc">Operating</p>
-        <div class="rec">
-          <div><p class="num">110<small>%</small></p><p>Growth in revenue and returns in one season as owner of a Liberty Tax franchise</p><p class="src mono">Frisco, TX · 2012</p></div>
-          <div><p class="num">40<small>%</small></p><p>Revenue growth the following year, with sales up 30%, before selling the business</p><p class="src mono">Frisco, TX · 2013</p></div>
-          <div><p class="num">6,200<small>+</small></p><p>Founders, investors and operators following along on LinkedIn</p><p class="src mono">Network</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section id="field" class="band">
     <div class="wrap">
       <div class="sec-top">
         <div>
-          <p class="kicker mono"><b>07</b><span class="dim">/ Field notes</span></p>
-          <h2 class="h2">Deals happen in rooms. <span class="dim">Here are some of them.</span></h2>
+          <p class="kicker mono"><b>05</b><span class="dim">/ Field notes</span></p>
+          <h2 class="h2">Field notes. <span class="dim">Stages, sessions and cities.</span></h2>
         </div>
-        <p class="mono dim">Stages · Sessions · Cities</p>
       </div>
       <div class="field">
         <figure><img src="images/field/granada-alhambra-2.jpg" alt="Johnathan King holding sunglasses in a garden below the Alhambra" width="800" height="1251" loading="lazy"><figcaption class="mono">Granada</figcaption></figure>
@@ -619,11 +588,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
   <section id="contact" class="talk">
     <div class="wrap">
-      <p class="kicker mono"><b>08</b><span class="dim">/ Contact</span></p>
+      <p class="kicker mono"><b>06</b><span class="dim">/ Contact</span></p>
       <h2>Let’s <span>talk.</span></h2>
       <div class="talk-grid">
         <div class="talk-side">
-          <p>Taking a product to a new market, stuck at a growth ceiling, or looking for the right partner? Send a few lines and I’ll reply within two business days.</p>
+          <p>Tell me what you’re building and where you’re stuck: a new market, the right partner, a round to raise, or a ceiling you can’t get past. I’ll reply within two business days.</p>
           <p class="signoff"><svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></p>
           <ul class="ways mono">
             <li><span class="dim">LinkedIn</span><a href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">/in/johnathanking1 ↗</a></li>
@@ -639,11 +608,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <div class="field-in"><label class="mono" for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
           <div class="field-in full"><label class="mono" for="f-topic">I’m interested in</label>
             <select id="f-topic" name="topic">
-              <option>Founder coaching</option>
               <option>Go-to-market strategy</option>
-              <option>Global or startup consulting</option>
+              <option>Partnerships or fundraising</option>
+              <option>Founder coaching</option>
               <option>Fractional CMO</option>
-              <option>QDN or XB Bridge partnership</option>
               <option>Speaking invitation</option>
               <option>Something else</option>
             </select></div>
@@ -656,7 +624,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </section>
 </main>
 
-<footer><div class="foot-sig" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="jjk">JJK</span><span class="name">Johnathan J. King</span></div><div class="wrap"><span>© <span id="yr">2026</span> Johnathan J. King</span><span class="mono">GTM · Consulting · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
+<footer><div class="foot-sig" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="jjk">JJK</span><span class="name">Johnathan J. King</span></div><div class="wrap"><span>© <span id="yr">2026</span> Johnathan J. King</span><span class="mono">Go-to-market · Partnerships · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
 
 <script>
 (function(){
