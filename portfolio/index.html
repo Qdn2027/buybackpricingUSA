@@ -14,22 +14,22 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Jost:wght@300;400;500&display=swap">
 <style>
 /* Layout: paper-toned operator portfolio. Numbered sections, two-tone headlines, a work index with a detail panel, a career timeline drawn to scale, a record grid, a photo field journal. */
 :root{
   --paper:#F4F2ED; --paper-2:#ECE9E2; --card:#FAF9F6; --ink:#1D1C1A; --ink-2:#76726A; --line:#DAD6CC;
-  --accent:#0B6E63; --accent-soft:#CFE5E0; --accent-ink:#FFFFFF;
+  --accent:#0B6E63; --accent-soft:#CFE5E0; --accent-ink:#FFFFFF; --gold:#C49A2C;
   --sans:"Geist", "Helvetica Neue", Arial, system-ui, sans-serif;
   --mono:"Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --maxw:1160px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --paper:#141513; --paper-2:#1A1B19; --card:#1E1F1C; --ink:#ECEAE4; --ink-2:#9A968D; --line:#2F302C;
-  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; color-scheme:dark}}
+  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; --gold:#D6B04C; color-scheme:dark}}
 :root[data-theme="dark"]{
   --paper:#141513; --paper-2:#1A1B19; --card:#1E1F1C; --ink:#ECEAE4; --ink-2:#9A968D; --line:#2F302C;
-  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; color-scheme:dark}
+  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; --gold:#D6B04C; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -53,25 +53,26 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;backgroun
 header.top.scrolled{border-color:var(--line)}
 .top .wrap{display:flex;align-items:center;gap:20px;padding-block:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px;letter-spacing:-.01em;margin-right:auto}
-.brand svg{width:26px;height:26px}
-.sig{font-family:"Pinyon Script","Brush Script MT","Segoe Script",cursive;font-weight:400;letter-spacing:0;line-height:1;text-transform:none}
-.brand .sig{font-size:24px;margin-top:2px;white-space:nowrap}
+.brand .mark{width:30px;height:25px;color:var(--ink);flex:none}
+.name{font-family:"Jost","Helvetica Neue",Arial,sans-serif;line-height:1;white-space:nowrap}
+.brand .name{font-size:14px;font-weight:400;letter-spacing:.3em;text-transform:uppercase}
 .btn.sm{white-space:nowrap}
-@media (max-width:440px){.top .btn.sm{display:none}.brand .sig{font-size:21px}}
+@media (max-width:440px){.top .btn.sm{display:none}.brand .name{font-size:12px;letter-spacing:.24em}}
 .hero-sig{display:none}
 @media (min-width:900px){
   .hero{position:relative}
-  .hero-sig{display:flex;flex-direction:column;align-items:center;gap:6px;position:absolute;right:max(40px,env(safe-area-inset-right,0px));top:clamp(250px,23vw,290px);transform:rotate(-5deg);color:var(--ink)}
-  .hero-sig .sig{font-size:clamp(38px,4.2vw,56px)}
-  .hero-sig .mono{color:var(--ink-2);transform:rotate(6deg)}
+  .hero-sig{display:flex;flex-direction:column;align-items:center;gap:14px;position:absolute;right:max(40px,env(safe-area-inset-right,0px));top:clamp(220px,20vw,250px);color:var(--ink)}
+  .hero-sig .mark{width:112px;height:94px}
+  .hero-sig .name{font-size:15px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;padding-left:.34em}
+  .hero-sig .mono{color:var(--ink-2)}
   .hero-row .signoff{display:none}
 }
-.signoff{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--ink)}
-.signoff .sig{font-size:34px}
-.signoff svg{width:28px;height:28px;color:var(--ink)}
-.foot-sig{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,20px);padding-block:clamp(36px,6vw,64px) 0;color:var(--ink);overflow:hidden}
-.foot-sig .sig{font-size:clamp(40px,8vw,104px);white-space:nowrap}
-.foot-sig svg{width:clamp(36px,5vw,60px);height:auto;color:var(--ink)}
+.signoff{display:flex;align-items:center;gap:14px;margin-top:22px;color:var(--ink)}
+.signoff .name{font-size:22px;font-weight:300;letter-spacing:.02em}
+.signoff .mark{width:34px;height:28px;color:var(--ink)}
+.foot-sig{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding-block:clamp(40px,6vw,72px) 0;color:var(--ink);overflow:hidden;text-align:center}
+.foot-sig .name{font-size:clamp(20px,3.4vw,34px);font-weight:300;letter-spacing:.32em;text-transform:uppercase;padding-left:.32em;white-space:normal}
+.foot-sig .mark{width:clamp(64px,8vw,96px);height:auto;color:var(--ink)}
 .top nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 .top nav a{text-decoration:none;font-size:15px;color:var(--ink-2);transition:color .2s}
 .top nav a:hover{color:var(--ink)}
@@ -320,8 +321,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <header class="top" id="hdr">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Johnathan J. King, home">
-      <svg class="crown" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 23 L2.5 9.5 C6 13 8.5 14 11 12.5 L16 4.5 L21 12.5 C23.5 14 26 13 29.5 9.5 L28 23 Z" fill="currentColor"/><rect x="4" y="25" width="24" height="3" rx="1" fill="currentColor"/><circle cx="2.5" cy="8" r="1.7" fill="var(--accent)"/><circle cx="16" cy="3" r="1.7" fill="var(--accent)"/><circle cx="29.5" cy="8" r="1.7" fill="var(--accent)"/><path d="M16 15.5 L17.6 18 L16 20.5 L14.4 18 Z" fill="var(--paper)"/></svg>
-      <span class="sig">Johnathan J. King</span>
+      <svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg>
+      <span class="name">Johnathan J. King</span>
     </a>
     <nav aria-label="Main"><ul>
       <li><a href="#work">Work</a></li>
@@ -342,7 +343,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="hero-wrap">
   <div class="wrap hero">
     <p class="eyebrow mono rise"><span class="acc"><span>GTM strategy</span><span>Global consulting</span><span>Startups</span><span>Founder coaching</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
-    <div class="hero-sig rise d2" aria-hidden="true"><span class="sig">Johnathan J. King</span><span class="mono">Founder · Advisor · Coach</span></div>
+    <div class="hero-sig rise d2" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span><span class="mono">Founder · Advisor · Coach</span></div>
     <h1 class="rise d1">I take founders’ products to market, <span class="hl">across borders.</span></h1>
     <p class="see mono rise d2">See →
       <a class="ul" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">QDN</a>
@@ -364,7 +365,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <a class="btn" href="#contact">Book a 30 min call <span class="arr" aria-hidden="true">→</span></a>
         <a class="ul" href="#work">See the work</a>
       </div>
-      <p class="signoff" aria-label="Signed, Johnathan J. King"><span class="sig">Johnathan J. King</span></p>
+      <p class="signoff" aria-label="Johnathan J. King"><svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></p>
       <p class="engaged mono"><b>Engaged in →</b><span id="city-list">Dallas · Houston · Oakland · Granada · London · Monaco · Limassol · Istanbul · Bangkok · Singapore · Tokyo</span></p>
     </div>
   </div>
@@ -618,7 +619,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="talk-grid">
         <div class="talk-side">
           <p>Taking a product to a new market, stuck at a growth ceiling, or looking for the right partner? Send a few lines and I’ll reply within two business days.</p>
-          <p class="signoff"><svg class="crown" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 23 L2.5 9.5 C6 13 8.5 14 11 12.5 L16 4.5 L21 12.5 C23.5 14 26 13 29.5 9.5 L28 23 Z" fill="currentColor"/><rect x="4" y="25" width="24" height="3" rx="1" fill="currentColor"/><circle cx="2.5" cy="8" r="1.7" fill="var(--accent)"/><circle cx="16" cy="3" r="1.7" fill="var(--accent)"/><circle cx="29.5" cy="8" r="1.7" fill="var(--accent)"/><path d="M16 15.5 L17.6 18 L16 20.5 L14.4 18 Z" fill="var(--paper)"/></svg><span class="sig">Johnathan J. King</span></p>
+          <p class="signoff"><svg class="mark sm" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="13"/><circle cx="60" cy="24" r="8" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></p>
           <ul class="ways mono">
             <li><span class="dim">LinkedIn</span><a href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">/in/johnathanking1 ↗</a></li>
             <li><span class="dim">QDN</span><a href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com ↗</a></li>
@@ -650,7 +651,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </section>
 </main>
 
-<footer><div class="foot-sig" aria-hidden="true"><svg class="crown" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 23 L2.5 9.5 C6 13 8.5 14 11 12.5 L16 4.5 L21 12.5 C23.5 14 26 13 29.5 9.5 L28 23 Z" fill="currentColor"/><rect x="4" y="25" width="24" height="3" rx="1" fill="currentColor"/><circle cx="2.5" cy="8" r="1.7" fill="var(--accent)"/><circle cx="16" cy="3" r="1.7" fill="var(--accent)"/><circle cx="29.5" cy="8" r="1.7" fill="var(--accent)"/><path d="M16 15.5 L17.6 18 L16 20.5 L14.4 18 Z" fill="var(--paper)"/></svg><span class="sig">Johnathan J. King</span></div><div class="wrap"><span>© <span id="yr">2026</span> Johnathan J. King</span><span class="mono">GTM · Consulting · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
+<footer><div class="foot-sig" aria-hidden="true"><svg class="mark lg" viewBox="12 16 96 80" aria-hidden="true"><path d="M18 82 L30 50 L46 70 L60 38 L74 70 L90 50 L102 82" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M18 90 H102" stroke="currentColor" stroke-width="2.6"/><path d="M60 38 V90" stroke="var(--gold)" stroke-width="7"/><circle cx="60" cy="27" r="4.2" fill="var(--gold)"/></svg><span class="name">Johnathan J. King</span></div><div class="wrap"><span>© <span id="yr">2026</span> Johnathan J. King</span><span class="mono">GTM · Consulting · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
 
 <script>
 (function(){
