@@ -5,419 +5,597 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Johnathan King</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Johnathan King: Founder &amp; CEO of Quality Device Network (QDN), founder of MAIV (now Fingerprint) and XB Bridge, investor and advisor.">
+<meta name="description" content="Johnathan King: go-to-market strategist, global and startup consultant, founder coach. Founder & CEO of QDN, founder of XB Bridge.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Johnathan King · Founder &amp; CEO, QDN">
-<meta property="og:description" content="Keeping devices out of drawers and value in people’s hands.">
+<meta property="og:title" content="Johnathan King · GTM, consulting and founder coaching">
+<meta property="og:description" content="I help founders take products to market across borders, and break through the barriers they can't see.">
 <meta property="og:image" content="images/johnathan-king.jpg">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#EDEFF3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0F1218" media="(prefers-color-scheme: dark)">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: oversized name beside a portrait, then ventures (QDN first), investing & advisory rows, a stage photo, background timeline, contact form. */
+/* Layout: paper-toned operator portfolio. Numbered sections, two-tone headlines, a work index with a detail panel, a career timeline drawn to scale, a record grid, a photo field journal. */
 :root{
-  --bg:#EDEFF3; --surface:#F7F8FA; --fg:#14171F; --muted:#5B6270; --line:#CDD2DB;
-  --accent:#2F45FF; --accent-ink:#FFFFFF; --good:#0E8A5F; --logo-bg:#FAFAFA;
-  --display:"Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
-  --body:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-  --maxw:1180px;
+  --paper:#F4F2ED; --paper-2:#ECE9E2; --card:#FAF9F6; --ink:#1D1C1A; --ink-2:#76726A; --line:#DAD6CC;
+  --accent:#0B6E63; --accent-soft:#CFE5E0; --accent-ink:#FFFFFF;
+  --sans:"Geist", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --mono:"Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --maxw:1160px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0F1218; --surface:#171B23; --fg:#E9ECF2; --muted:#949BAA; --line:#2A303C;
-  --accent:#7D8CFF; --accent-ink:#0F1218; --good:#4FD39F; --logo-bg:#EEF0F3; color-scheme:dark}}
+  --paper:#141513; --paper-2:#1A1B19; --card:#1E1F1C; --ink:#ECEAE4; --ink-2:#9A968D; --line:#2F302C;
+  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0F1218; --surface:#171B23; --fg:#E9ECF2; --muted:#949BAA; --line:#2A303C;
-  --accent:#7D8CFF; --accent-ink:#0F1218; --good:#4FD39F; --logo-bg:#EEF0F3; color-scheme:dark}
+  --paper:#141513; --paper-2:#1A1B19; --card:#1E1F1C; --ink:#ECEAE4; --ink-2:#9A968D; --line:#2F302C;
+  --accent:#4CC2AE; --accent-soft:#1D3A35; --accent-ink:#0F1110; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--paper)}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:600;text-wrap:balance;letter-spacing:-.025em}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 .wrap{max-width:var(--maxw);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-@media (min-width:720px){.wrap{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px))}}
-.label{font:500 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
-h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
-p{margin:0}
+@media (min-width:760px){.wrap{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px))}}
+.mono{font:400 12.5px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.acc{color:var(--accent)}
+.dim{color:var(--ink-2)}
+.ul{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .2s,color .2s}
+.ul:hover{border-color:var(--accent);color:var(--accent)}
 
-/* text still to replace */
-.ph{border-bottom:1.5px dashed var(--accent);color:var(--muted)}
-
-/* nav */
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
-.mark{font:800 18px/1 var(--display);text-decoration:none;letter-spacing:-.02em}
-.mark span{color:var(--accent)}
-nav ul{display:flex;gap:clamp(14px,3vw,32px);list-style:none;margin:0;padding:0}
-nav a{text-decoration:none;font-size:15px;color:var(--muted);transition:color .2s}
-nav a:hover{color:var(--fg)}
-@media (max-width:420px){nav li.opt{display:none}}
+/* header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.top.scrolled{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px;letter-spacing:-.01em;margin-right:auto}
+.brand svg{width:24px;height:24px}
+.top nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.top nav a{text-decoration:none;font-size:15px;color:var(--ink-2);transition:color .2s}
+.top nav a:hover{color:var(--ink)}
+.clock{color:var(--ink-2)}
+.icon-btn{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
+.icon-btn svg{width:16px;height:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:4px;font:500 15px/1 var(--sans);text-decoration:none;background:var(--accent);color:var(--accent-ink);border:0;cursor:pointer;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn.sm{padding:10px 14px;font-size:14px}
+.btn .arr{transition:transform .2s}.btn:hover .arr{transform:translateX(3px)}
+@media (max-width:980px){.top nav,.clock{display:none}}
 
 /* hero */
-.hero{display:grid;gap:clamp(28px,5vw,56px);padding-block:clamp(48px,8vw,104px) clamp(48px,6vw,80px);align-items:end}
-@media (min-width:900px){.hero{grid-template-columns:1fr 340px}}
-.hero .label{display:flex;align-items:center;gap:10px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--good);flex:none;animation:pulse 2.4s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--good) 60%,transparent)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
-.name{font-weight:800;font-size:clamp(56px,11.5vw,168px);line-height:.88;letter-spacing:-.045em;margin-top:24px}
-.name .l{display:block}
-.name .l:last-child{padding-left:clamp(0px,7vw,110px)}
-.name em{font-style:normal;color:var(--accent)}
-.roles{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:28px;font:600 clamp(18px,2vw,22px)/1.2 var(--display)}
-.roles span+span::before{content:"/";color:var(--accent);margin-right:18px;font-weight:400}
-.thesis{margin-top:20px;font-size:clamp(18px,1.9vw,21px);line-height:1.5;max-width:46ch;color:var(--muted)}
-.thesis b{color:var(--fg);font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.portrait{position:relative;margin:0;max-width:420px;width:100%}
-.portrait img{aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:18px;width:100%}
-.portrait figcaption{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;gap:8px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:500 12px/1.3 var(--mono);letter-spacing:.04em}
-.portrait figcaption span:last-child{color:var(--muted)}
-
-.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;font:600 15px/1 var(--body);text-decoration:none;border:1px solid var(--fg);background:transparent;color:var(--fg);transition:transform .2s, background .2s, color .2s}
-.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.btn:hover{transform:translateY(-2px)}
-.btn.ghost:hover{background:var(--fg);color:var(--bg)}
-.arrow{transition:transform .2s}.btn:hover .arrow{transform:translateX(3px)}
+.hero{padding-block:clamp(40px,7vw,72px) clamp(48px,7vw,88px)}
+.eyebrow{display:flex;flex-wrap:wrap;gap:6px 22px}
+.eyebrow .acc span+span::before{content:"·";margin:0 .6em}
+.hero h1{font-size:clamp(40px,6.2vw,72px);line-height:1.04;margin-top:22px;letter-spacing:-.035em;max-width:16ch}
+.hl{background:linear-gradient(transparent 62%,var(--accent-soft) 62%,var(--accent-soft) 92%,transparent 92%);padding-inline:2px}
+.see{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:20px;color:var(--ink-2)}
+.see a{color:var(--ink)}
+.hero-row{display:grid;gap:32px;margin-top:36px;align-items:end}
+@media (min-width:900px){.hero-row{grid-template-columns:1fr auto}}
+.lede{font-size:clamp(18px,1.8vw,21px);line-height:1.6;color:var(--ink-2);max-width:56ch}
+.lede b{color:var(--ink);font-weight:500;background:linear-gradient(transparent 85%,var(--accent-soft) 85%)}
+.hero-cta{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 
 /* sections */
-section{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
-.sec-head h2{font-size:clamp(34px,5vw,56px);font-weight:600;letter-spacing:-.03em}
+section{padding-block:clamp(56px,8vw,96px)}
+section.band{background:var(--paper-2)}
+.kicker{display:flex;gap:8px}
+.kicker b{font-weight:500;color:var(--accent)}
+.h2{font-size:clamp(30px,4.2vw,48px);line-height:1.1;margin-top:14px;max-width:22ch}
+.h2 .dim{color:var(--ink-2)}
+.sec-top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,44px)}
 
-/* venture blocks */
-.venture{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
-@media (min-width:900px){.venture{grid-template-columns:1fr 1.05fr}}
-.venture + .venture{margin-top:clamp(56px,8vw,96px);padding-top:clamp(56px,8vw,96px);border-top:1px dashed var(--line)}
-.venture h3{font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin-top:10px}
-.venture .copy > p:not(.label){color:var(--muted);max-width:52ch;margin-top:16px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
-.tags li{font:500 12px/1 var(--mono);padding:7px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0 0;padding:0;list-style:none}
-.facts b{display:block;font:600 clamp(24px,3vw,34px)/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.facts span{font-size:13px;color:var(--muted)}
-.venture .btn{margin-top:28px}
+/* how I work */
+.flow3{display:grid;gap:16px}
+@media (min-width:900px){.flow3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card svg{width:22px;height:22px;color:var(--ink)}
+.card h3{font-size:18px;line-height:1.35;letter-spacing:-.01em}
+.card p.body{color:var(--ink-2);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:auto;padding-top:6px}
+.links a{text-decoration:none;border-bottom:1px solid var(--line)}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+.stats-inline{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:auto;padding-top:6px}
+.stats-inline b{color:var(--accent);font-weight:500}
 
-.logo-card{background:var(--logo-bg);border-radius:18px;aspect-ratio:16/10;display:grid;place-items:center;padding:clamp(24px,6vw,64px);position:relative;overflow:hidden;max-width:100%}
-.logo-card img{width:min(100%,440px)}
-.logo-card::after{content:"";position:absolute;inset:auto -20% -60% -20%;height:70%;background:radial-gradient(closest-side,rgba(47,69,255,.16),transparent);pointer-events:none}
+/* work index */
+.work{display:grid;gap:32px;align-items:start}
+@media (min-width:980px){.work{grid-template-columns:1.15fr 1fr}}
+.group-label{display:flex;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.rows{list-style:none;margin:0 0 36px;padding:0}
+.row{border-bottom:1px solid var(--line)}
+.row button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:38px 1fr auto;gap:4px 14px;width:100%;padding:16px 12px 16px 10px;cursor:pointer;border-left:2px solid transparent;transition:background .2s,border-color .2s}
+.row button:hover{background:color-mix(in srgb,var(--card) 70%,transparent)}
+.row button[aria-pressed="true"]{background:var(--card);border-left-color:var(--accent)}
+.row button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.row .n{font:400 13px/1.9 var(--mono);color:var(--ink-2)}
+.row h3{font-size:19px;letter-spacing:-.015em}
+.row .what{color:var(--ink-2);font-size:15px;grid-column:2}
+.row .meta{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px}
+.row .meta .acc{color:var(--accent)}
+.row .chev{grid-row:1/4;grid-column:3;align-self:center;color:var(--ink-2)}
+@media (min-width:640px){
+  .row button{grid-template-columns:38px 1fr auto 18px}
+  .row .meta{grid-column:3;grid-row:1/3;flex-direction:column;align-items:flex-end;text-align:right;margin-top:2px}
+  .row .what{grid-column:2}
+  .row .chev{grid-column:4}
+}
+.panel{position:sticky;top:calc(env(safe-area-inset-top,0px) + 84px);background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+.panel-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.panel-bar i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.panel-bar .url{margin-left:8px;color:var(--ink-2)}
+.panel-bar .count{margin-left:auto}
+.panel-media{aspect-ratio:16/9;background:var(--paper-2);display:grid;place-items:center;overflow:hidden;max-width:100%}
+.panel-media img{width:100%;height:100%;object-fit:cover}
+.panel-media img.contain{object-fit:contain;padding:9% 30%;background:#FAFAFA}
+.panel-media .type{font:600 clamp(30px,4vw,44px)/1 var(--sans);letter-spacing:-.03em;padding:24px;text-align:center}
+.panel-body{padding:20px 22px 24px;display:grid;gap:10px}
+.panel-body h3{font-size:26px}
+.panel-body .tagline{color:var(--ink-2)}
+.panel-body ul{margin:4px 0 0;padding-left:18px;color:var(--ink-2);font-size:15px;display:grid;gap:4px}
+.panel-body .go{justify-self:start;margin-top:6px}
+.fade{animation:fade .35s ease both}
+@keyframes fade{from{opacity:.3;transform:translateY(4px)}}
+@media (max-width:979px){.panel{position:static}}
 
-.product{display:grid;gap:4px;margin-top:24px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;max-width:460px;transition:border-color .2s, transform .2s}
-.product:hover{border-color:var(--accent);transform:translateY(-2px)}
-.product .pname{font:600 26px/1.1 var(--display);letter-spacing:-.02em;margin-top:6px}
-.product:hover .arrow{transform:translate(2px,-2px)}
-.product .purl{font:500 14px var(--mono);color:var(--accent)}
-.product .pdesc{font-size:15px;margin-top:6px;justify-self:start}
-.logo-note{position:absolute;left:16px;bottom:14px;font:500 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#5B6270;z-index:1}
-.site-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:24px;aspect-ratio:16/10;max-width:100%;padding:clamp(20px,4vw,36px);border-radius:18px;background:var(--fg);color:var(--bg);text-decoration:none;overflow:hidden;transition:transform .3s}
-.site-card .label{color:color-mix(in srgb,var(--bg) 65%,transparent)}
-.site-card .domain{font:800 clamp(36px,6vw,72px)/.95 var(--display);letter-spacing:-.04em;overflow-wrap:anywhere}
-.site-card .domain span{color:var(--accent)}
-.site-card .go{position:absolute;top:clamp(20px,4vw,36px);right:clamp(20px,4vw,36px);font-size:24px;transition:transform .3s}
-.site-card:hover{transform:translateY(-3px)}
-.site-card:hover .go{transform:translate(4px,-4px)}
+/* path timeline */
+.tl{border-top:1px solid var(--line)}
+.tl-head,.tl-row{display:grid;grid-template-columns:1fr;gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
+@media (min-width:820px){.tl-head,.tl-row{grid-template-columns:300px 1fr}}
+.tl-head{padding-block:10px;color:var(--ink-2)}
+.tl-head .lbl{display:none}
+@media (min-width:820px){.tl-head .lbl{display:block}}
+.tl-who{display:grid;grid-template-columns:1fr auto;gap:2px 12px}
+.tl-who b{font-weight:500;font-size:16px}
+.tl-who span.role{grid-column:1/-1;color:var(--ink-2);font-size:14px}
+.tl-who .yrs{color:var(--ink-2);font:400 12px/1.9 var(--mono)}
+.track{position:relative;height:28px}
+.track::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--line)}
+.track .tick{position:absolute;top:4px;bottom:4px;border-left:1px solid var(--line)}
+.track .mark{position:absolute;top:0;bottom:0;border-left:1px dashed color-mix(in srgb,var(--accent) 60%,transparent)}
+.bar{position:absolute;top:50%;height:10px;transform:translateY(-50%);border-radius:2px;background:color-mix(in srgb,var(--accent) 35%,transparent)}
+.bar.past{background:color-mix(in srgb,var(--ink-2) 35%,transparent)}
+.bar.now{background:var(--accent)}
+.bar.now::after{content:"";position:absolute;right:-6px;top:50%;width:10px;height:10px;transform:translateY(-50%);border-radius:50%;background:var(--paper);border:2px solid var(--accent)}
+.axis{position:relative;height:30px}
+.axis span{position:absolute;bottom:2px;transform:translateX(-50%);font:400 12px var(--mono);color:var(--ink-2)}
+.axis span:last-child{transform:translateX(-100%);color:var(--accent)}
+.axis .web3{bottom:auto;top:-6px;transform:none;color:var(--accent);white-space:nowrap;padding-left:6px;border-left:1px dashed var(--accent)}
+.edu{display:grid;gap:12px 32px;margin-top:28px;padding:22px 24px;background:var(--card);border:1px solid var(--line);border-left:2px solid var(--ink);border-radius:4px}
+@media (min-width:820px){.edu{grid-template-columns:160px 1fr 1fr}}
+.edu b{font-weight:500;font-size:18px;display:block}
+.edu span{color:var(--ink-2);font-size:15px}
 
-/* speaking */
-.stage{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
-@media (min-width:860px){.stage{grid-template-columns:.9fr 1.1fr}}
-.stage figure{margin:0}
-.stage img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;width:100%}
-.stage blockquote{margin:0;font:400 clamp(24px,3vw,36px)/1.25 var(--display);letter-spacing:-.015em;text-wrap:balance}
-.talks{list-style:none;margin:32px 0 0;padding:0}
-.talks li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:16px 0;border-top:1px solid var(--line)}
-.talks li:last-child{border-bottom:1px solid var(--line)}
-.talks b{font-weight:600}
-.talks span{color:var(--muted);font-size:15px}
-.talks .when{font:500 13px/1.6 var(--mono);color:var(--muted);text-align:right}
+/* coaching */
+.coach{display:grid;gap:clamp(28px,4vw,56px);align-items:start}
+@media (min-width:920px){.coach{grid-template-columns:380px 1fr}}
+.coach figure{margin:0;position:relative}
+.coach figure img{border-radius:6px;width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .6s}
+.coach figure:hover img{filter:none}
+.coach figcaption{display:flex;justify-content:space-between;margin-top:10px;color:var(--ink-2)}
+.barriers{display:grid;gap:14px}
+@media (min-width:700px){.barriers{grid-template-columns:1fr 1fr}}
+.barriers .card h3{font-size:17px}
+.formats{margin-top:28px;border-top:1px solid var(--line)}
+.formats li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.formats ul{list-style:none;margin:0;padding:0}
+.formats b{font-weight:500;font-size:17px}
+.formats p{grid-column:1/-1;color:var(--ink-2);font-size:15px}
+@media (min-width:700px){.formats p{grid-column:auto}.formats li{grid-template-columns:220px 1fr auto}}
+.quote{margin-top:28px;font-size:clamp(20px,2.2vw,26px);line-height:1.35;letter-spacing:-.015em;max-width:34ch}
+.quote span{color:var(--ink-2)}
 
-/* about */
-.about{display:grid;gap:clamp(32px,5vw,72px)}
-@media (min-width:900px){.about{grid-template-columns:1fr 1fr}}
-.about .lead{font:400 clamp(22px,2.6vw,30px)/1.35 var(--display);letter-spacing:-.01em}
-.about .lead + p{color:var(--muted);max-width:55ch;margin-top:20px}
-.xp{list-style:none;margin:0;padding:0}
-.xp li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
-.xp li:last-child{border-bottom:1px solid var(--line)}
-.xp .when{font:500 13px/1.6 var(--mono);color:var(--muted)}
-.xp b{display:block;font-weight:600}
-.xp span{color:var(--muted);font-size:15px}
-.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:28px 0 0}
-.skills li{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:14px}
-.reach{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
-.reach b{display:block;font:600 28px/1 var(--display);font-variant-numeric:tabular-nums}
-.reach span{font-size:13px;color:var(--muted)}
+/* capabilities */
+.caps{display:grid;gap:0;border-top:1px solid var(--line)}
+@media (min-width:760px){.caps{grid-template-columns:1fr 1fr}}
+@media (min-width:1040px){.caps{grid-template-columns:repeat(3,1fr)}}
+.cap{padding:22px 22px 24px 0;border-bottom:1px solid var(--line);min-width:0}
+@media (min-width:760px){.cap{padding-left:22px;border-right:1px solid var(--line)}}
+.cap h3{font-size:18px;margin-top:8px}
+.cap p{color:var(--ink-2);font-size:15px;margin-top:6px}
+.cap .where{margin-top:12px;color:var(--ink-2)}
+
+/* record */
+.rec-group{margin-top:36px}
+.rec-group:first-of-type{margin-top:0}
+.rec{display:grid;border-top:1px solid var(--line);margin-top:12px}
+@media (min-width:760px){.rec{grid-template-columns:repeat(3,1fr)}}
+.rec div{padding:24px 24px 26px 0;border-bottom:1px solid var(--line);min-width:0}
+@media (min-width:760px){.rec div{padding-left:24px;border-right:1px solid var(--line)}.rec div:nth-child(3n){border-right:0}.rec div:nth-child(3n+1){padding-left:0}}
+.rec .num{color:var(--ink);font:500 clamp(44px,5.4vw,64px)/1 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.rec .num small{font-size:.42em;color:var(--accent);letter-spacing:-.01em;margin-left:4px}
+.rec p{color:var(--ink-2);font-size:15px;margin-top:12px;max-width:34ch}
+.rec .src{margin-top:10px;color:var(--ink-2)}
+
+/* field journal */
+.field{columns:2 180px;column-gap:12px}
+@media (min-width:900px){.field{columns:4}}
+.field figure{margin:0 0 12px;break-inside:avoid;position:relative;border-radius:4px;overflow:hidden;background:var(--paper-2)}
+.field img{width:100%;transition:transform .6s}
+.field figure:hover img{transform:scale(1.03)}
+.field figcaption{position:absolute;left:8px;bottom:8px;padding:5px 8px;border-radius:3px;background:color-mix(in srgb,var(--paper) 88%,transparent);color:var(--ink)}
 
 /* contact */
-.contact h2{font-size:clamp(44px,9vw,128px);font-weight:800;letter-spacing:-.045em;line-height:.92;margin-top:20px}
-.contact h2 em{font-style:normal;color:var(--accent)}
-.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
-.form{display:grid;gap:16px;margin-top:48px;max-width:720px}
-@media (min-width:720px){.form{grid-template-columns:1fr 1fr}.form .full{grid-column:1/-1}}
-.field{display:grid;gap:8px;min-width:0}
-.field label{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.field input,.field textarea,.field select{width:100%;font:400 16px/1.5 var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:border-color .2s}
-.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
-.field textarea{min-height:140px;resize:vertical}
-.form .btn{justify-self:start;cursor:pointer}
-.status{font-size:15px;color:var(--muted);align-self:center}
-.status.ok{color:var(--good)}
+.talk h2{font-size:clamp(64px,13vw,168px);line-height:.95;letter-spacing:-.05em;font-weight:600;margin-top:18px}
+.talk h2 span{color:color-mix(in srgb,var(--ink-2) 45%,transparent)}
+.talk-grid{display:grid;gap:40px;margin-top:40px}
+@media (min-width:900px){.talk-grid{grid-template-columns:1fr 1.2fr}}
+.talk-side p{color:var(--ink-2);max-width:40ch}
+.ways{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line)}
+.ways li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ways a{text-decoration:none}
+.ways a:hover{color:var(--accent)}
+.form{display:grid;gap:14px}
+@media (min-width:640px){.form{grid-template-columns:1fr 1fr}.form .full{grid-column:1/-1}}
+.field-in{display:grid;gap:6px;min-width:0}
+.field-in label{color:var(--ink-2)}
+.field-in input,.field-in textarea,.field-in select{width:100%;font:400 16px/1.5 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:11px 13px}
+.field-in input:focus,.field-in textarea:focus,.field-in select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.field-in textarea{min-height:130px;resize:vertical}
+.form .btn{justify-self:start}
+.status{font-size:15px;color:var(--ink-2);align-self:center}
+.status.ok{color:var(--accent)}
 .hp{position:absolute;left:-9999px}
+
 footer{border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:24px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:26px;color:var(--ink-2);font-size:14px}
 
-/* QDN drawer card: the 5 billion figure is the signature detail */
-.drawer{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:clamp(22px,4vw,40px);border-radius:18px;background:var(--fg);color:var(--bg);overflow:hidden;min-width:0}
-.drawer .label{color:color-mix(in srgb,var(--bg) 65%,transparent)}
-.drawer .big{font:800 clamp(30px,5vw,62px)/.95 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
-.drawer .big span{color:var(--accent)}
-.drawer p.sub{font-size:16px;color:color-mix(in srgb,var(--bg) 75%,transparent);max-width:36ch}
-.loop{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.loop li{font:500 12px/1 var(--mono);padding:8px 11px;border-radius:999px;border:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
-.loop li:first-child{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-
-.vlogo{width:96px;margin-bottom:18px;padding:10px;border-radius:14px;background:var(--logo-bg)}
-.shot{display:block;border-radius:18px;overflow:hidden;transition:transform .3s;box-shadow:0 24px 60px -32px color-mix(in srgb,var(--fg) 45%,transparent)}
-.shot:hover{transform:translateY(-3px)}
-.venture .copy .tags + .btn, .venture .copy .facts + .btn{margin-top:28px}
-
-/* investing & advisory rows */
-.roles-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
-.roles-list li{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
-@media (min-width:760px){.roles-list li{grid-template-columns:130px 1.1fr 1fr 150px}}
-.roles-list .yr{font:500 13px var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
-.roles-list h3{font-size:clamp(20px,2.2vw,26px);font-weight:600;letter-spacing:-.015em}
-.roles-list .role{color:var(--muted);font-size:15px}
-.roles-list .city{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-@media (min-width:760px){.roles-list .city{text-align:right}}
-.roles-list .note{grid-column:1/-1;font-size:15px;color:var(--muted);max-width:70ch}
-@media (min-width:760px){.roles-list .note{grid-column:2/4}}
-.roles-list a{text-decoration-color:var(--line);text-underline-offset:3px}
-.roles-list a:hover{text-decoration-color:var(--accent)}
-
-/* superpowers */
-.powers{display:grid;gap:20px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.powers div{padding-top:14px;border-top:2px solid var(--fg)}
-.powers b{font:600 18px/1.2 var(--display);display:block}
-.powers p{color:var(--muted);font-size:15px;margin-top:6px}
-.powers a{color:var(--accent)}
-
-/* entrance from a visible resting state */
-.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
-.rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}
-@keyframes rise{from{transform:translateY(14px);opacity:.4}}
+.rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.rise.d1{animation-delay:.06s}.rise.d2{animation-delay:.12s}.rise.d3{animation-delay:.18s}
+@keyframes rise{from{transform:translateY(10px);opacity:.4}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+</head>
 <body>
 
-<header class="top">
+<header class="top" id="hdr">
   <div class="wrap">
-    <a class="mark" href="#top">JK<span>.</span></a>
+    <a class="brand" href="#top" aria-label="Johnathan King, home">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 18 L12 4 L20 18" stroke="currentColor" stroke-width="1.6"/><path d="M8 18 L12 11 L16 18" stroke="var(--accent)" stroke-width="1.6"/><circle cx="12" cy="4" r="1.8" fill="var(--accent)"/></svg>
+      Johnathan King
+    </a>
     <nav aria-label="Main"><ul>
-      <li><a href="#ventures">Ventures</a></li>
-      <li class="opt"><a href="#investing">Investing</a></li>
-      <li class="opt"><a href="#speaking">Speaking</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#path">Path</a></li>
+      <li><a href="#coaching">Coaching</a></li>
+      <li><a href="#capabilities">Capabilities</a></li>
+      <li><a href="#record">Record</a></li>
     </ul></nav>
+    <span class="mono clock" id="clock" title="Local time in Granada, Spain">GRX --:--</span>
+    <button class="icon-btn" id="theme" type="button" aria-label="Switch light or dark theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+    <a class="btn sm" href="#contact">Book a call</a>
   </div>
 </header>
 
 <main id="top">
   <div class="wrap hero">
-    <div>
-      <p class="label rise"><span class="dot" aria-hidden="true"></span>Granada, Spain · Dallas, Texas</p>
-      <h1 class="name rise d1"><span class="l">Johnathan</span><span class="l">King<em>.</em></span></h1>
-      <p class="roles rise d2"><span>Founder &amp; CEO</span><span>Investor</span><span>Advisor</span></p>
-      <p class="thesis rise d2">On a mission to keep devices <b>out of drawers</b> and value <b>in people’s hands</b>. Fair payouts for what you sell, certified quality with a warranty for what you buy. Circular tech, built on trust.</p>
-      <div class="cta rise d3">
-        <a class="btn primary" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">Visit QDN <span class="arrow" aria-hidden="true">↗</span></a>
-        <a class="btn ghost" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+    <p class="eyebrow mono rise"><span class="acc"><span>GTM strategy</span><span>Global consulting</span><span>Startups</span><span>Founder coaching</span></span><span class="dim">Granada · Dallas</span><span class="dim">English / Español</span></p>
+    <h1 class="rise d1">I take founders’ products to market, <span class="hl">across borders.</span></h1>
+    <p class="see mono rise d2">See →
+      <a class="ul" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">QDN</a>
+      <a class="ul" href="https://xbbridge.com" target="_blank" rel="noopener">XB Bridge</a>
+      <a class="ul" href="https://flowonbase.com" target="_blank" rel="noopener">Flow</a>
+      <a class="ul" href="https://www.canow-jp.com/en" target="_blank" rel="noopener">canow</a>
+      <a class="ul" href="https://www.youtube.com/channel/UCfSUArK2lxoUQsfx5ou41IQ" target="_blank" rel="noopener">The J King Show</a>
+    </p>
+    <div class="hero-row rise d3">
+      <p class="lede">Go-to-market strategist, consultant and founder. <b>15 years</b> building and advising companies across the US, Europe and Asia, <b>7 in Web3</b>. I’ve built companies, raised money, invested in crypto and tech, and sold franchises. Now I help founders find the market, the partners and the clarity to scale.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#contact">Book a 30 min call <span class="arr" aria-hidden="true">→</span></a>
+        <a class="ul" href="#work">See the work</a>
       </div>
     </div>
-    <figure class="portrait rise d1">
-      <img src="images/johnathan-king.jpg" alt="Johnathan King in a navy blazer" width="800" height="800">
-      <figcaption><span>Founder &amp; CEO, QDN</span><span>US · ES</span></figcaption>
-    </figure>
   </div>
 
-  <section id="ventures">
+  <section id="how" style="padding-top:0">
     <div class="wrap">
-      <div class="sec-head"><h2>Ventures</h2><p class="label">Founded &amp; leading</p></div>
-
-      <article class="venture">
-        <div class="copy">
-          <img class="vlogo" src="images/qdn-logo.png" alt="QDN, Quality Device Network" width="360" height="330">
-          <p class="label">Founder &amp; CEO · Since March 2023</p>
-          <h3>Quality Device Network</h3>
-          <p>QDN (Quiero Dinero Now!) is the world’s first decentralized device recycling and buyback network. It gives people a global network of points of sale where an idle device becomes cash, and uses blockchain to create new income streams, support charitable donations and produce the data that drives real sustainability in tech.</p>
-          <p>Now QDN is launching the <b>Lifecycle Store</b>: we partner with the best independent phone stores and hand them the inventory, systems and products to own a customer’s whole device life. QDN carries the inventory risk. The store keeps the customer.</p>
-          <p>Customers can buy <b>QDN Certified</b> iPhones, unlocked and backed by a 12-month warranty, or sell an old phone for an instant quote and get paid in cash at a local store.</p>
-          <ul class="facts">
-            <li><b>12-mo</b><span>warranty on certified iPhones</span></li>
-            <li><b>~5%</b><span>more than other buyback sites</span></li>
-            <li><b>100-pt</b><span>inspection on every phone</span></li>
-          </ul>
-          <a class="btn ghost" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com <span class="arrow" aria-hidden="true">↗</span></a>
-        </div>
-        <div class="drawer">
-          <p class="label">Sitting unused in drawers today</p>
-          <p class="big" id="count">5,000,000,000<span>+</span></p>
-          <p class="sub">The Lifecycle Store puts every stage of a device’s life under one roof:</p>
-          <ul class="loop"><li>Buyback</li><li>Certified renewed</li><li>Repair</li><li>Protection</li><li>Accessories</li></ul>
-        </div>
-      </article>
-
-      <article class="venture">
-        <div class="copy">
-          <p class="label">Founder · Now Fingerprint</p>
-          <h3>MAIV</h3>
-          <p>MAIV connected traditional finance with blockchain-powered capital markets, bringing liquidity and global access to private equity and cross-border payments. Its main product was Flow. MAIV has since become Fingerprint, a real-world asset (RWA) project.</p>
-          <a class="product" href="https://flowonbase.com" target="_blank" rel="noopener">
-            <span class="label">Flagship product</span>
-            <span class="pname">Flow <span class="arrow" aria-hidden="true">↗</span></span>
-            <span class="purl">flowonbase.com</span>
-            <span class="pdesc">FX and liquidity operations for global businesses: multi-currency banking, payment processing, card issuance, digital asset access and on-chain cross-border payments on Base.</span>
-          </a>
-          <ul class="tags"><li>FX &amp; liquidity</li><li>Cross-border payments</li><li>On-chain settlement</li><li>Base</li></ul>
-        </div>
-        <div class="logo-card"><img src="images/maiv-logo.png" alt="MAIV logo" width="1400" height="349"><span class="logo-note">MAIV · now Fingerprint</span></div>
-      </article>
-
-      <article class="venture">
-        <div class="copy">
-          <p class="label">Founder</p>
-          <h3>XB Bridge</h3>
-          <p>A neutral matching hub for mid-market companies that move money across borders. Companies describe their corridors and volume, and XB Bridge introduces them to the best-fit provider in its network, with pricing and onboarding speed they couldn’t get by going direct.</p>
-          <ul class="facts">
-            <li><b>15</b><span>currencies covered</span></li>
-            <li><b>4</b><span>hard-to-serve regions</span></li>
-            <li><b>1</b><span>warm intro per match</span></li>
-          </ul>
-          <ul class="tags"><li>LatAm</li><li>Africa</li><li>Southeast Asia</li><li>Eastern Europe</li></ul>
-          <a class="btn ghost" href="https://xbbridge.com" target="_blank" rel="noopener">Visit xbbridge.com <span class="arrow" aria-hidden="true">↗</span></a>
-        </div>
-        <a class="shot" href="https://xbbridge.com" target="_blank" rel="noopener"><img src="images/xb-bridge.jpg" alt="XB Bridge: Global banking solutions, matched. The rate you get shouldn’t depend on negotiating alone." width="1200" height="630" loading="lazy"></a>
-      </article>
+      <p class="kicker mono"><b>01</b><span class="dim">/ Now</span></p>
+      <h2 class="h2" style="font-size:24px;margin-bottom:22px">How I work.</h2>
+      <div class="flow3">
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
+          <p class="mono dim">01 / Consult</p>
+          <h3>Global and startup consulting: go-to-market, partnerships and launch strategy</h3>
+          <p class="body">From TGE launches in Tokyo to PR programs for Web3 brands, I design the plan and open the doors.</p>
+          <div class="links mono"><a href="https://flowonbase.com" target="_blank" rel="noopener">Flow ↗</a><a href="https://www.canow-jp.com/en" target="_blank" rel="noopener">canow ↗</a><a href="#work">PolyGrowth</a></div>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg>
+          <p class="mono dim">02 / Build</p>
+          <h3>I found and run companies that move value back into people’s hands</h3>
+          <p class="body">A decentralized device buyback network, and a matching hub for cross-border payments.</p>
+          <div class="links mono"><a href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">QDN ↗</a><a href="https://xbbridge.com" target="_blank" rel="noopener">XB Bridge ↗</a></div>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg>
+          <p class="mono dim">03 / Coach</p>
+          <h3>I coach founders who are ready to scale through the barriers they can’t see</h3>
+          <p class="body">Positioning, team, habits and the stories we tell ourselves. Found, named and worked through.</p>
+          <p class="stats-inline mono"><span><b>$40B+</b> volume opportunity</span><span><b>14</b> companies</span><span><b>7</b> countries</span></p>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section id="investing">
+  <section id="work" style="border-top:1px solid var(--line)">
     <div class="wrap">
-      <div class="sec-head"><h2>Investing &amp; advisory</h2><p class="label">Web3 · Fintech · Hardware</p></div>
-      <ul class="roles-list">
-        <li><span class="yr">2021 — Now</span><h3>PolyGrowth</h3><span class="role">Head of Business Strategy</span><span class="city">Cyprus</span>
-          <p class="note">PR, content and guaranteed placements that help blockchain startups and brands build reputation and attract investment, in outlets like Forbes, Inc., Entrepreneur, Yahoo Finance, Cointelegraph and CoinDesk.</p></li>
-        <li><span class="yr">2021 — 2025</span><h3>Urbie Inc.</h3><span class="role">Lead Investor &amp; Advisor</span><span class="city">Istanbul</span>
-          <p class="note">A 4-in-1 indoor micro-climate that purifies air, regulates humidity, self-waters plants and removes odours. Private round closed Q4 2022; first orders shipped Q2 2023.</p></li>
-        <li><span class="yr">2023 — 2025</span><h3><a href="https://www.canow-jp.com/en" target="_blank" rel="noopener">canow Co., Ltd.</a></h3><span class="role">Chief Marketing Officer</span><span class="city">Tokyo</span>
-          <p class="note">Built the partnerships and go-to-market strategy around the TGE for a platform that lets people earn from the personal data they own (SSID/DID).</p></li>
-        <li><span class="yr">2023 — 2024</span><h3>Yoki Finance</h3><span class="role">Advisor</span><span class="city">Bangkok</span></li>
-        <li><span class="yr">2020 — 2024</span><h3><a href="https://www.highwire.ventures/who-we-are" target="_blank" rel="noopener">Highwire Ventures</a></h3><span class="role">Partner</span><span class="city">Granada</span></li>
-        <li><span class="yr">2022 — 2023</span><h3>Mad Metaverse</h3><span class="role">Head of Investor Relations</span><span class="city">Singapore</span>
-          <p class="note">Helped fundraise by finding strategic partners and investors aligned with the project’s vision.</p></li>
-        <li><span class="yr">Ongoing</span><h3>Rome3</h3><span class="role">Boutique Web3 marketing agency</span><span class="city">Global</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="speaking">
-    <div class="wrap">
-      <div class="sec-head"><h2>Speaking</h2><p class="label">Stages &amp; panels</p></div>
-      <div class="stage">
-        <figure><img src="images/waib-summit-monaco.jpg" alt="Johnathan King speaking on stage at WAIB Summit Monaco" width="1000" height="1500" loading="lazy"></figure>
+      <div class="sec-top">
         <div>
-          <blockquote>I speak about circular tech, Web3 go-to-market, and building networks that put value back in people’s hands.</blockquote>
-          <ul class="talks">
-            <li><div><b>WAIB Summit Monaco</b><br><span>One Monte-Carlo · Speaker</span></div><span class="when">9–10 June</span></li>
-          </ul>
-          <a class="btn primary" href="#contact" style="margin-top:28px">Invite me to speak <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="kicker mono"><b>02</b><span class="dim">/ Selected work</span></p>
+          <h2 class="h2">Companies I founded, scaled and advised. <span class="dim">Real roles, real markets.</span></h2>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap">
-      <div class="sec-head"><h2>About</h2><p class="label">Background</p></div>
-      <div class="about">
+      <div class="work">
         <div>
-          <p class="lead">I’m the guy who always has a guy. I connect purpose-driven people with the people and organizations that can help them.</p>
-          <p>I’m from New Orleans, based between Granada and Dallas, and I’ve spent my career attacking problems across industries: I’ve built companies, raised money, invested in crypto and tech, and sold franchises. Today I lead a set of businesses that complement each other, from QDN to advising Web3 projects, with one goal: help people share what they create with the world.</p>
-          <div class="powers">
-            <div><b>Connection</b><p>An international network, and I make it my business to know what each person does well.</p></div>
-            <div><b>Empathy</b><p>There’s always a reason behind things. Slowing down to understand it leads to better outcomes.</p></div>
-            <div><b>Impact</b><p>I use my work to improve other people’s lives and help their plans come true.</p></div>
-            <div><b>Food &amp; travel</b><p>Food is the best connector. I started <a href="https://www.youtube.com/channel/UCfSUArK2lxoUQsfx5ou41IQ" target="_blank" rel="noopener">The J King Show</a> in Granada, inspired by Anthony Bourdain.</p></div>
-          </div>
-          <ul class="skills">
-            <li>Early-stage ventures</li><li>Business ownership</li><li>Team management</li><li>Fundraising</li><li>Go-to-market</li><li>English &amp; Spanish</li>
-          </ul>
-          <div class="reach">
-            <div><b>6,200+</b><span>LinkedIn followers</span></div>
-            <div><b>500+</b><span>connections</span></div>
-          </div>
+          <p class="group-label mono"><span class="acc">A</span><span>Ventures</span><span class="dim">Founded or lead</span></p>
+          <ol class="rows" id="rows-a">
+            <li class="row"><button type="button" data-i="0" aria-pressed="true"><span class="n">01</span><h3>Quality Device Network</h3><span class="meta mono"><span class="acc">Circular tech × Retail</span><span class="dim">Live · US + Spain</span></span><span class="what">Founder &amp; CEO. Device buyback network and Lifecycle Stores</span><span class="chev" aria-hidden="true">›</span></button></li>
+            <li class="row"><button type="button" data-i="1" aria-pressed="false"><span class="n">02</span><h3>XB Bridge</h3><span class="meta mono"><span class="acc">Payments × Matching</span><span class="dim">Live</span></span><span class="what">Founder. Cross-border payment providers, matched</span><span class="chev" aria-hidden="true">›</span></button></li>
+            <li class="row"><button type="button" data-i="2" aria-pressed="false"><span class="n">03</span><h3>The J King Show</h3><span class="meta mono"><span class="acc">Food × Travel</span><span class="dim">YouTube</span></span><span class="what">Creator. Food and culture, started in Granada</span><span class="chev" aria-hidden="true">›</span></button></li>
+          </ol>
+          <p class="group-label mono"><span class="acc">B</span><span>Consulting &amp; advisory</span><span class="dim">Client and partner roles</span></p>
+          <ol class="rows" id="rows-b" start="4">
+            <li class="row"><button type="button" data-i="3" aria-pressed="false"><span class="n">04</span><h3>MAIV · Flow</h3><span class="meta mono"><span class="acc">FX × Onchain</span><span class="dim">$40B+ opportunity</span></span><span class="what">Consultant &amp; fractional CMO. Built the infrastructure behind Flow</span><span class="chev" aria-hidden="true">›</span></button></li>
+            <li class="row"><button type="button" data-i="4" aria-pressed="false"><span class="n">05</span><h3>canow Co., Ltd.</h3><span class="meta mono"><span class="acc">Data × Web3</span><span class="dim">Tokyo · TGE</span></span><span class="what">Chief Marketing Officer. Partnerships and GTM around launch</span><span class="chev" aria-hidden="true">›</span></button></li>
+            <li class="row"><button type="button" data-i="5" aria-pressed="false"><span class="n">06</span><h3>PolyGrowth</h3><span class="meta mono"><span class="acc">PR × Web3</span><span class="dim">Cyprus · Now</span></span><span class="what">Head of Business Strategy. Reputation and reach for founders</span><span class="chev" aria-hidden="true">›</span></button></li>
+            <li class="row"><button type="button" data-i="6" aria-pressed="false"><span class="n">07</span><h3>Urbie Inc.</h3><span class="meta mono"><span class="acc">Hardware × Proptech</span><span class="dim">Istanbul</span></span><span class="what">Lead investor &amp; advisor. Indoor micro-climate device</span><span class="chev" aria-hidden="true">›</span></button></li>
+            <li class="row"><button type="button" data-i="7" aria-pressed="false"><span class="n">08</span><h3>Mad Metaverse</h3><span class="meta mono"><span class="acc">Investor relations</span><span class="dim">Singapore</span></span><span class="what">Head of IR. Strategic partners and investors</span><span class="chev" aria-hidden="true">›</span></button></li>
+          </ol>
         </div>
-        <ol class="xp" aria-label="Earlier career and education">
-          <li><span class="when">2019 — 2020</span><div><b>Chief Operations Officer</b><span>BlockGroup, building blockchain brands · Granada</span></div></li>
-          <li><span class="when">2017 — 2021</span><div><b>CEO</b><span>SERVE Consultants, social lead-generation agency · Dallas</span></div></li>
-          <li><span class="when">2014 — 2015</span><div><b>Franchisee</b><span>Dr. Smart Phones · Carrollton, TX</span></div></li>
-          <li><span class="when">2011 — 2015</span><div><b>Owner &amp; Partner</b><span>Liberty Tax Service · Frisco, TX. Top first-year location, revenue up 110% in 2012, sold in 2015.</span></div></li>
-          <li><span class="when">2006 — 2010</span><div><b>BBA, Marketing &amp; Management</b><span>Abilene Christian University</span></div></li>
-        </ol>
+
+        <aside class="panel" aria-live="polite">
+          <div class="panel-bar mono"><i></i><i></i><i></i><span class="url" id="p-url">qualitydevicenetwork.com</span><span class="count acc" id="p-count">01 / 08</span></div>
+          <div id="p-inner">
+            <div class="panel-media"><img class="contain" src="images/qdn-logo.png" alt="QDN logo" width="360" height="330"></div>
+            <div class="panel-body">
+              <p class="mono"><span class="acc">Circular tech × Retail</span> <span class="dim">· Live · US + Spain</span></p>
+              <h3>Quality Device Network</h3>
+              <p class="tagline">The world’s first decentralized device recycling and buyback network. Over 5 billion phones sit unused in drawers; QDN turns them into cash and puts certified devices back into circulation.</p>
+              <ul><li>Lifecycle Store: buyback, certified renewed, repair, protection and accessories in partner stores</li><li>QDN Certified iPhones with a 12-month warranty</li><li>Buyback across the US and the original network in Spain</li></ul>
+              <a class="ul go mono" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">Visit qualitydevicenetwork.com ↗</a>
+            </div>
+          </div>
+        </aside>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="contact">
+  <section id="path" class="band">
     <div class="wrap">
-      <p class="label">Contact</p>
-      <h2>Let’s put value back<br>in people’s <em>hands.</em></h2>
-      <div class="links">
-        <a class="btn primary" href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">Message me on LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
-        <a class="btn ghost" href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com <span class="arrow" aria-hidden="true">↗</span></a>
+      <p class="kicker mono"><b>03</b><span class="dim">/ Path</span></p>
+      <h2 class="h2" style="margin-bottom:36px">15 years, <span class="dim">from a tax franchise in Texas to onchain payment rails.</span></h2>
+      <div class="tl" id="tl">
+        <div class="tl-head"><span class="lbl mono">Company · role</span><div class="axis" id="axis"></div></div>
       </div>
-      <form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" id="contact-form">
-        <input type="hidden" name="form-name" value="contact">
-        <p class="hp"><label>Leave this empty <input name="bot-field" id="bot-field" tabindex="-1" autocomplete="off"></label></p>
-        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field full"><label for="f-topic">Topic</label>
-          <select id="f-topic" name="topic">
-            <option>QDN partnership or Lifecycle Store</option>
-            <option>Investment</option>
-            <option>Advisory</option>
-            <option>Speaking invitation</option>
-            <option>Something else</option>
-          </select></div>
-        <div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea></div>
-        <button class="btn primary" type="submit">Send message <span class="arrow" aria-hidden="true">→</span></button>
-        <p class="status" id="f-status" role="status"></p>
-      </form>
+      <div class="edu">
+        <span class="mono acc">Education</span>
+        <div><b>Abilene Christian University</b><span>BBA, Marketing &amp; Management · 2006–2010</span></div>
+        <div><b>Languages</b><span>English and Spanish, native or bilingual</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="coaching">
+    <div class="wrap">
+      <p class="kicker mono"><b>04</b><span class="dim">/ Coaching</span></p>
+      <h2 class="h2" style="margin-bottom:40px">For founders who’ve hit a ceiling <span class="dim">they can’t see yet.</span></h2>
+      <div class="coach">
+        <figure>
+          <img src="images/field/keynote.jpg" alt="Johnathan King speaking with a microphone, wearing a white suit" width="426" height="640" loading="lazy">
+          <figcaption class="mono"><span>Founder coaching</span><span>1:1 · Remote</span></figcaption>
+        </figure>
+        <div>
+          <p class="lede" style="max-width:60ch">Growth usually stalls for reasons that don’t show up on a dashboard. I’ve been the founder, the operator, the CMO and the investor, so I know where those barriers hide. We find them, name them and build the plan to move past them.</p>
+          <div class="barriers" style="margin-top:28px">
+            <div class="card"><p class="mono dim">Market</p><h3>You have a product, but not a market that pulls</h3><p class="body">We sharpen positioning, pick the first market and build a go-to-market you can run.</p></div>
+            <div class="card"><p class="mono dim">Partners</p><h3>The right doors aren’t opening</h3><p class="body">I map who you need to know, and introduce you through a network built across 7 countries.</p></div>
+            <div class="card"><p class="mono dim">Team</p><h3>Everything still runs through you</h3><p class="body">We design the team, roles and rhythms that let the company scale without you in every decision.</p></div>
+            <div class="card"><p class="mono dim">Founder</p><h3>The barrier is in how you see it</h3><p class="body">Habits, fears and blind spots. With empathy and directness, we work on the founder, not just the company.</p></div>
+          </div>
+          <div class="formats">
+            <ul>
+              <li><b>Founder coaching</b><p>Regular 1:1 sessions with accountability between calls.</p><span class="mono dim">Ongoing</span></li>
+              <li><b>GTM sprint</b><p>A focused engagement to build your positioning, channels and launch plan.</p><span class="mono dim">Project</span></li>
+              <li><b>Fractional CMO</b><p>I join your leadership team and run marketing and partnerships.</p><span class="mono dim">Part-time</span></li>
+            </ul>
+          </div>
+          <a class="btn" href="#contact" style="margin-top:28px">Book a 30 min intro <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="capabilities" class="band">
+    <div class="wrap">
+      <p class="kicker mono"><b>05</b><span class="dim">/ Capabilities</span></p>
+      <h2 class="h2" style="margin-bottom:36px">What I cover, <span class="dim">and where I’ve done it.</span></h2>
+      <div class="caps">
+        <div class="cap"><p class="mono acc">Strategy</p><h3>Go-to-market strategy</h3><p>Positioning, market entry, channel plans and launch sequencing.</p><p class="where mono">canow · QDN · Flow</p></div>
+        <div class="cap"><p class="mono acc">Consulting</p><h3>Global consulting</h3><p>Cross-border growth for companies operating across the US, Europe and Asia.</p><p class="where mono">Tokyo · Bangkok · Cyprus · Istanbul</p></div>
+        <div class="cap"><p class="mono acc">Consulting</p><h3>Startup consulting</h3><p>Early-stage strategy, operations and business model work with founders.</p><p class="where mono">Highwire Ventures · Yoki Finance</p></div>
+        <div class="cap"><p class="mono acc">Growth</p><h3>Partnerships &amp; business development</h3><p>I’m the guy who always has a guy: the right introduction at the right time.</p><p class="where mono">XB Bridge · Flow · Rome3</p></div>
+        <div class="cap"><p class="mono acc">Capital</p><h3>Fundraising &amp; investor relations</h3><p>Finding aligned investors and strategic partners, and closing rounds.</p><p class="where mono">Mad Metaverse · Urbie</p></div>
+        <div class="cap"><p class="mono acc">Brand</p><h3>PR, content &amp; Web3 marketing</h3><p>Placements in Forbes, Inc., Entrepreneur, Cointelegraph and CoinDesk.</p><p class="where mono">PolyGrowth · BlockGroup · SERVE</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="record">
+    <div class="wrap">
+      <p class="kicker mono"><b>06</b><span class="dim">/ Record</span></p>
+      <h2 class="h2" style="margin-bottom:36px">Numbers from real work, <span class="dim">not from pitch decks.</span></h2>
+      <div class="rec-group">
+        <p class="mono acc">Consulting &amp; GTM</p>
+        <div class="rec">
+          <div><p class="num">40<small>B+</small></p><p>Processing volume opportunity created for MAIV, on infrastructure I built behind Flow</p><p class="src mono">USD · Payments &amp; FX</p></div>
+          <div><p class="num">14</p><p>Companies founded, run, advised or backed across fintech, Web3, retail and hardware</p><p class="src mono">Since 2011</p></div>
+          <div><p class="num">7</p><p>Countries where I’ve held roles: US, Spain, Cyprus, Türkiye, Japan, Thailand and Singapore</p><p class="src mono">Global</p></div>
+        </div>
+      </div>
+      <div class="rec-group">
+        <p class="mono acc">Operating</p>
+        <div class="rec">
+          <div><p class="num">110<small>%</small></p><p>Growth in revenue and returns in one season as owner of a Liberty Tax franchise</p><p class="src mono">Frisco, TX · 2012</p></div>
+          <div><p class="num">40<small>%</small></p><p>Revenue growth the following year, with sales up 30%, before selling the business</p><p class="src mono">Frisco, TX · 2013</p></div>
+          <div><p class="num">6,200<small>+</small></p><p>Founders, investors and operators following along on LinkedIn</p><p class="src mono">Network</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="field" class="band">
+    <div class="wrap">
+      <div class="sec-top">
+        <div>
+          <p class="kicker mono"><b>07</b><span class="dim">/ Field notes</span></p>
+          <h2 class="h2">Deals happen in rooms. <span class="dim">Here are some of them.</span></h2>
+        </div>
+        <p class="mono dim">Stages · Sessions · Cities</p>
+      </div>
+      <div class="field">
+        <figure><img src="images/waib-summit-monaco.jpg" alt="Speaking on stage at WAIB Summit Monaco" width="1000" height="1500" loading="lazy"><figcaption class="mono">WAIB Summit · Monaco</figcaption></figure>
+        <figure><img src="images/field/whiteboard.jpg" alt="Mapping a plan on a whiteboard in a meeting room" width="640" height="550" loading="lazy"><figcaption class="mono">Strategy session</figcaption></figure>
+        <figure><img src="images/field/tokyo.jpg" alt="Night street crossing in Tokyo" width="640" height="480" loading="lazy"><figcaption class="mono">Tokyo</figcaption></figure>
+        <figure><img src="images/field/fireside.jpg" alt="Fireside conversation on stage" width="640" height="480" loading="lazy"><figcaption class="mono">Fireside</figcaption></figure>
+        <figure><img src="images/field/blue-suit.jpg" alt="Johnathan King in a navy suit" width="480" height="640" loading="lazy"></figure>
+        <figure><img src="images/field/summit-london.jpg" alt="Two people in front of a summit sign in London" width="640" height="480" loading="lazy"><figcaption class="mono">London</figcaption></figure>
+        <figure><img src="images/field/conference.jpg" alt="Selfie with conference attendees" width="640" height="480" loading="lazy"></figure>
+        <figure><img src="images/field/rome.jpg" alt="Selfie in front of the Colosseum" width="481" height="640" loading="lazy"><figcaption class="mono">Rome</figcaption></figure>
+        <figure><img src="images/field/strategy-session.jpg" alt="Two people discussing at a whiteboard" width="640" height="480" loading="lazy"></figure>
+        <figure><img src="images/field/blockgroup.jpg" alt="BlockGroup sign at a coworking space" width="480" height="640" loading="lazy"><figcaption class="mono">BlockGroup</figcaption></figure>
+        <figure><img src="images/field/beijing.jpg" alt="Tiananmen gate lit up at night" width="640" height="480" loading="lazy"><figcaption class="mono">Beijing</figcaption></figure>
+        <figure><img src="images/field/monochrome.jpg" alt="Johnathan King in a light suit, black and white" width="427" height="640" loading="lazy"></figure>
+        <figure><img src="images/field/team-dinner.jpg" alt="Team dinner around a table" width="640" height="480" loading="lazy"></figure>
+        <figure><img src="images/field/florence.jpg" alt="Portrait by the river in Florence" width="640" height="480" loading="lazy"><figcaption class="mono">Florence</figcaption></figure>
+        <figure><img src="images/field/meeting.jpg" alt="Smiling with a business contact" width="640" height="480" loading="lazy"></figure>
+        <figure><img src="images/field/brussels.jpg" alt="The Atomium in Brussels" width="480" height="640" loading="lazy"><figcaption class="mono">Brussels</figcaption></figure>
+        <figure><img src="images/field/expo.jpg" alt="Standing beside a classic car at an exhibition" width="640" height="480" loading="lazy"></figure>
+        <figure><img src="images/field/plaza.jpg" alt="Johnathan King in a light suit on a palm-lined plaza" width="480" height="640" loading="lazy"></figure>
+        <figure><img src="images/field/london.jpg" alt="Horse Guards riders in London" width="640" height="360" loading="lazy"><figcaption class="mono">London</figcaption></figure>
+        <figure><img src="images/field/vatican.jpg" alt="Spiral staircase seen from above" width="640" height="480" loading="lazy"><figcaption class="mono">Vatican City</figcaption></figure>
+        <figure><img src="images/field/conference-2.jpg" alt="Selfie with a colleague outside a tower" width="480" height="640" loading="lazy"></figure>
+        <figure><img src="images/field/harbor.jpg" alt="Walking along a harbor with yachts" width="480" height="640" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="talk">
+    <div class="wrap">
+      <p class="kicker mono"><b>08</b><span class="dim">/ Contact</span></p>
+      <h2>Let’s <span>talk.</span></h2>
+      <div class="talk-grid">
+        <div class="talk-side">
+          <p>Taking a product to a new market, stuck at a growth ceiling, or looking for the right partner? Send a few lines and I’ll reply within two business days.</p>
+          <ul class="ways mono">
+            <li><span class="dim">LinkedIn</span><a href="https://www.linkedin.com/in/johnathanking1" target="_blank" rel="noopener">/in/johnathanking1 ↗</a></li>
+            <li><span class="dim">QDN</span><a href="https://qualitydevicenetwork.com" target="_blank" rel="noopener">qualitydevicenetwork.com ↗</a></li>
+            <li><span class="dim">XB Bridge</span><a href="https://xbbridge.com" target="_blank" rel="noopener">xbbridge.com ↗</a></li>
+            <li><span class="dim">Based in</span><span>Granada, Spain · Dallas, TX</span></li>
+          </ul>
+        </div>
+        <form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" id="contact-form">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp"><label>Leave this empty <input name="bot-field" id="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field-in"><label class="mono" for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field-in"><label class="mono" for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field-in full"><label class="mono" for="f-topic">I’m interested in</label>
+            <select id="f-topic" name="topic">
+              <option>Founder coaching</option>
+              <option>Go-to-market strategy</option>
+              <option>Global or startup consulting</option>
+              <option>Fractional CMO</option>
+              <option>QDN or XB Bridge partnership</option>
+              <option>Speaking invitation</option>
+              <option>Something else</option>
+            </select></div>
+          <div class="field-in full"><label class="mono" for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea></div>
+          <button class="btn" type="submit">Send message <span class="arr" aria-hidden="true">→</span></button>
+          <p class="status" id="f-status" role="status"></p>
+        </form>
+      </div>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr">2026</span> Johnathan King</span><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Johnathan King</span><span class="mono">GTM · Consulting · Coaching</span><a href="#top" class="ul">Back to top ↑</a></div></footer>
 
 <script>
 (function(){
-  // Count up the idle-device figure once; the final number is already in the HTML.
-  var el=document.getElementById("count"), target=5e9;
-  if(el && !matchMedia("(prefers-reduced-motion: reduce)").matches){
-    var t0=null, plus=el.querySelector("span").outerHTML;
-    function step(t){ if(!t0)t0=t; var k=Math.min((t-t0)/1600,1), e=1-Math.pow(1-k,3);
-      el.innerHTML=Math.round(target*e).toLocaleString("en-US")+plus; if(k<1)requestAnimationFrame(step); }
-    requestAnimationFrame(step);
+  var $=function(s){return document.querySelector(s)};
+
+  // theme toggle (remembered per viewer when storage is available)
+  var root=document.documentElement;
+  try{var saved=localStorage.getItem("jk-theme"); if(saved) root.setAttribute("data-theme",saved);}catch(e){}
+  $("#theme").addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")==="dark" || (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    var next=dark?"light":"dark"; root.setAttribute("data-theme",next);
+    try{localStorage.setItem("jk-theme",next);}catch(e){}
+  });
+
+  // Granada clock
+  function tick(){ try{ $("#clock").textContent="GRX "+new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Madrid"}).format(new Date()); }catch(e){} }
+  tick(); setInterval(tick,30000);
+  addEventListener("scroll",function(){ $("#hdr").classList.toggle("scrolled",scrollY>8); },{passive:true});
+
+  // work index -> detail panel
+  var W=[
+    {url:"qualitydevicenetwork.com",href:"https://qualitydevicenetwork.com",img:"images/qdn-logo.png",contain:1,tags:"Circular tech × Retail",st:"Live · US + Spain",t:"Quality Device Network",d:"The world’s first decentralized device recycling and buyback network. Over 5 billion phones sit unused in drawers; QDN turns them into cash and puts certified devices back into circulation.",b:["Lifecycle Store: buyback, certified renewed, repair, protection and accessories in partner stores","QDN Certified iPhones with a 12-month warranty","Buyback across the US and the original network in Spain"]},
+    {url:"xbbridge.com",href:"https://xbbridge.com",img:"images/xb-bridge.jpg",tags:"Payments × Matching",st:"Live",t:"XB Bridge",d:"A neutral hub for mid-market companies moving money across borders. One warm introduction to the best-fit provider in the network, with pricing and onboarding speed companies can’t get going direct.",b:["Coverage across LatAm, Africa, Southeast Asia and Eastern Europe","15 currencies across the provider network","A matching service, not a payments provider"]},
+    {url:"youtube.com",href:"https://www.youtube.com/channel/UCfSUArK2lxoUQsfx5ou41IQ",img:"images/field/florence.jpg",tags:"Food × Travel",st:"YouTube",t:"The J King Show",d:"A show about food and culture I started before the pandemic in Granada, inspired by Anthony Bourdain. Food is the greatest connector and often the best storyteller.",b:["Authentic food and cultural experiences","Filmed while traveling"]},
+    {url:"flowonbase.com",href:"https://flowonbase.com",img:"images/flow-logo.png",contain:1,tags:"FX × Onchain",st:"$40B+ opportunity",t:"MAIV · Flow",d:"As consultant and fractional CMO at MAIV, I built the infrastructure behind Flow and helped create over $40 billion in processing volume opportunity. MAIV has since become Fingerprint, a real-world asset project.",b:["FX and liquidity operations for global businesses","Multi-currency banking, payment processing and card issuance","On-chain cross-border payments on Base"]},
+    {url:"canow-jp.com",href:"https://www.canow-jp.com/en",img:"images/field/tokyo.jpg",tags:"Data × Web3",st:"Tokyo · 2023–2025",t:"canow Co., Ltd.",d:"Chief Marketing Officer. I created the partnerships and the go-to-market strategy around the token generation event for a platform that lets people earn from the personal data they own.",b:["Partnerships and GTM around TGE","Self-sovereign identity (SSID/DID) model"]},
+    {url:"polygrowth",img:"",type:"PolyGrowth",tags:"PR × Web3",st:"Cyprus · 2021–now",t:"PolyGrowth",d:"Head of Business Strategy. Strategic advice, content and guaranteed placements that help blockchain startups, entrepreneurs and companies build reputation and attract investment.",b:["Forbes, Inc., Entrepreneur, Yahoo Finance","Cointelegraph, CoinDesk, Investing.com and more"]},
+    {url:"urbie",img:"",type:"Urbie",tags:"Hardware × Proptech",st:"Istanbul · 2021–2025",t:"Urbie Inc.",d:"Lead investor and advisor. A 4-in-1 indoor micro-climate that purifies the air, regulates humidity, self-waters plants and removes odours, for Airbnb properties, apartments and hotels.",b:["Private round closed Q4 2022","First orders shipped Q2 2023"]},
+    {url:"madmetaverse.com",img:"",type:"Mad Metaverse",tags:"Investor relations",st:"Singapore · 2022–2023",t:"Mad Metaverse",d:"Head of Investor Relations. Helped fundraise by finding strategic partners and investors aligned with the project’s vision.",b:["Investor pipeline and partner strategy"]}
+  ];
+  var inner=$("#p-inner"), btns=document.querySelectorAll(".row button");
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function show(i){
+    var w=W[i];
+    btns.forEach(function(b){b.setAttribute("aria-pressed",String(+b.dataset.i===i))});
+    $("#p-url").textContent=w.url; $("#p-count").textContent=String(i+1).padStart(2,"0")+" / "+String(W.length).padStart(2,"0");
+    var media=w.img?'<img'+(w.contain?' class="contain"':'')+' src="'+w.img+'" alt="'+esc(w.t)+'">':'<span class="type">'+esc(w.type)+'</span>';
+    inner.innerHTML='<div class="fade"><div class="panel-media">'+media+'</div><div class="panel-body"><p class="mono"><span class="acc">'+esc(w.tags)+'</span> <span class="dim">· '+esc(w.st)+'</span></p><h3>'+esc(w.t)+'</h3><p class="tagline">'+esc(w.d)+'</p><ul>'+w.b.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ul>'+(w.href?'<a class="ul go mono" href="'+w.href+'" target="_blank" rel="noopener">Visit '+esc(w.url)+' ↗</a>':'')+'</div></div>';
+    if(innerWidth<980) $(".panel").scrollIntoView({behavior:"smooth",block:"nearest"});
   }
+  btns.forEach(function(b){b.addEventListener("click",function(){show(+b.dataset.i)})});
+
+  // career timeline, drawn to one scale
+  var START=2011, END=2026.95, WEB3=2019;
+  var P=[
+    {n:"Quality Device Network",r:"Founder & CEO",a:2023.17,b:null},
+    {n:"PolyGrowth",r:"Head of Business Strategy",a:2021.42,b:null},
+    {n:"canow Co., Ltd.",r:"Chief Marketing Officer",a:2023.58,b:2025.0},
+    {n:"Yoki Finance",r:"Advisor",a:2023.5,b:2024.8},
+    {n:"Urbie Inc.",r:"Lead investor & advisor",a:2021.75,b:2025.5},
+    {n:"Mad Metaverse",r:"Head of Investor Relations",a:2022.42,b:2023.5},
+    {n:"Highwire Ventures",r:"Partner",a:2020.67,b:2024.4},
+    {n:"BlockGroup",r:"Chief Operations Officer",a:2019.67,b:2020.5},
+    {n:"SERVE Consultants",r:"CEO, social lead-generation agency",a:2017.25,b:2021.9},
+    {n:"Dr. Smart Phones",r:"Franchisee",a:2014.25,b:2015.7},
+    {n:"Liberty Tax Service",r:"Owner & partner, sold 2015",a:2011.83,b:2015.3}
+  ];
+  function x(y){return ((y-START)/(END-START)*100).toFixed(2)+"%"}
+  var years=[2011,2014,2017,2020,2023], axis=$("#axis");
+  axis.innerHTML=years.map(function(y){return'<span style="left:'+x(y)+'">'+y+'</span>'}).join("")+'<span class="web3" style="left:'+x(WEB3)+'">Web3 since 2019</span><span style="left:100%">Now</span>';
+  var ticks=years.map(function(y){return'<span class="tick" style="left:'+x(y)+'"></span>'}).join("")+'<span class="mark" style="left:'+x(WEB3)+'"></span>';
+  var tl=$("#tl");
+  P.forEach(function(p){
+    var end=p.b||END, cls=p.b?(p.a>=WEB3?"":"past"):"now";
+    var yrs=Math.floor(p.a)+" · "+(p.b?Math.floor(p.b):"Now");
+    var row=document.createElement("div"); row.className="tl-row";
+    row.innerHTML='<div class="tl-who"><b>'+esc(p.n)+'</b><span class="yrs">'+yrs+'</span><span class="role">'+esc(p.r)+'</span></div><div class="track" aria-hidden="true">'+ticks+'<span class="bar '+cls+'" style="left:'+x(p.a)+';width:calc('+x(end)+' - '+x(p.a)+')"></span></div>';
+    tl.appendChild(row);
+  });
 
   // Netlify Forms: submit in place; without script the form posts to /thanks/
-  var f=document.getElementById("contact-form"), st=document.getElementById("f-status");
+  var f=$("#contact-form"), st=$("#f-status");
   f.addEventListener("submit",function(e){
     e.preventDefault();
     var btn=f.querySelector("button"); btn.disabled=true; st.className="status"; st.textContent="Sending…";
@@ -426,7 +604,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       .catch(function(){ st.textContent="That didn’t send. Check your connection and try again, or message me on LinkedIn."; })
       .finally(function(){ btn.disabled=false; });
   });
-  document.getElementById("yr").textContent=new Date().getFullYear();
+  $("#yr").textContent=new Date().getFullYear();
 })();
 </script>
 </body>
